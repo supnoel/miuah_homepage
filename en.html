@@ -77,12 +77,12 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="header-inner shell">
-      <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#products">Products</a><a href="#fragrance">Fragrance</a><a href="#contact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <a class="header-buy" href="#shop">Where to buy</a>
+      <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
+      <button class="menu-toggle" type="button" aria-label="Main navigation" aria-controls="header-menu" aria-expanded="false"></button>
+      <div class="header-menu" id="header-menu">
+        <nav aria-label="Main navigation">
+          <a href="#about">About</a><a href="#products">Products</a><a href="#fragrance">Fragrance</a><a href="#contact">Contact</a>
+        </nav>
         <details class="languages">
           <summary aria-label="Site language">English</summary>
           <div class="language-options"><a href="index.html" hreflang="ja" lang="ja">日本語</a>
@@ -91,8 +91,10 @@
             <a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div>
         </details>
       </div>
+      <a class="header-buy" href="#shop">Where to buy</a>
     </div>
   </header>
+  <script src="js/header.js" defer></script>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
@@ -259,7 +261,7 @@ if ('IntersectionObserver' in window && 'animate' in Element.prototype && !motio
   <footer class="footer" id="contact" aria-labelledby="contact-title">
     <div class="footer-inner shell">
       <div class="footer-brand">
-        <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
+        <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
         <p>Operated by TYCHE LLC</p>
       </div>
       <div class="footer-contact">

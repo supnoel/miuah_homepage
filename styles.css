@@ -1,10 +1,17 @@
 :root {
-    --ivory: #f8f5ef;
+    --beige: #ede8df;
+    --content-width: 1280px;
+    --section-space: clamp(4.5rem, 9vw, 10rem);
+    --title-size: clamp(2rem, 3.5vw, 3rem);
+    --label-size: 0.75rem;
+    --button-height: 3.25rem;
+    --button-radius: 0.25rem;
+    --ivory: #f8f6f0;
     --greige: #c9c8c2;
-    --ink: #22211f;
-    --butter: #e2d581;
+    --ink: #252422;
+    --butter: #f3e79b;
     --rose: #d8a69c;
-    --muted: #5d5750;
+    --muted: #625e58;
     --line: #d5cec3;
     --serif: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", "MS PMincho", serif;
     --sans: "Helvetica Neue", "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
@@ -39,6 +46,7 @@ img {
     display: block;
     max-width: 100%;
 }
+button:focus-visible,
 a:focus-visible,
 summary:focus-visible {
     outline: 2px solid var(--ink);
@@ -50,7 +58,7 @@ section[id],
     scroll-margin-top: 5.5rem;
 }
 .shell {
-    width: min(100% - 6rem, 1248px);
+    width: min(100% - 6rem, var(--content-width));
     margin-inline: auto;
 }
 .skip {
@@ -153,7 +161,7 @@ section[id],
 }
 .language-options a:hover,
 .language-options a[aria-current] {
-    background: #ebe7dd;
+    background: var(--beige);
 }
 
 .hero {
@@ -169,14 +177,14 @@ section[id],
     padding: clamp(3rem, 8vw, 8rem) clamp(1.4rem, 3vw, 3rem) clamp(3rem, 8vw, 8rem) clamp(2.25rem, 5vw, 6rem);
 }
 .label {
-    font-size: 0.875rem;
+    font-size: var(--label-size);
     font-weight: 700;
     line-height: 1.5;
     letter-spacing: 0.14em;
     text-transform: uppercase;
 }
 .hero-label {
-    font-size: 0.875rem;
+    font-size: var(--label-size);
     font-weight: 600;
     letter-spacing: 0.13em;
     text-transform: none;
@@ -194,11 +202,12 @@ h1 {
     line-height: 1.32;
 }
 h2 {
-    font-size: clamp(2rem, 3.8vw, 3.45rem);
+    text-wrap: balance;
+    font-size: var(--title-size);
     line-height: 1.35;
 }
 h3 {
-    font-size: clamp(1.25rem, 2.15vw, 1.85rem);
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
     line-height: 1.38;
 }
 .hero-description {
@@ -206,13 +215,14 @@ h3 {
     color: var(--muted);
 }
 .hero h1 {
-    font-size: clamp(2.75rem, 4.8vw, 4.6rem);
+    font-size: clamp(2.25rem, 4.8vw, 4.75rem);
     line-height: 1.23;
     letter-spacing: 0.025em;
 }
 .button {
     display: inline-flex;
-    min-height: 3.25rem;
+    min-height: var(--button-height);
+    border-radius: var(--button-radius);
     min-width: 11rem;
     align-items: center;
     justify-content: center;
@@ -244,7 +254,7 @@ h3 {
 }
 
 .brand {
-    background: #f1ede4;
+    background: var(--beige);
     border-block: 1px solid var(--line);
 }
 .brand-inner {
@@ -252,7 +262,7 @@ h3 {
     grid-template-columns: 1fr 1fr;
     gap: clamp(2rem, 6vw, 6rem);
     align-items: center;
-    padding-block: clamp(3rem, 8vw, 7.5rem);
+    padding-block: var(--section-space);
 }
 .section-heading .label,
 .fragrance .label {
@@ -264,7 +274,7 @@ h3 {
     color: var(--muted);
 }
 .section {
-    padding-block: clamp(3.7rem, 8vw, 7rem);
+    padding-block: var(--section-space);
 }
 .section-heading {
     max-width: 43rem;
@@ -348,6 +358,7 @@ h3 {
     max-width: 55rem;
 }
 .duo-labels h2 {
+    text-wrap: balance;
     font-size: clamp(1.35rem, 3vw, 2rem);
     margin-bottom: 0.7rem;
 }
@@ -405,6 +416,9 @@ details p {
     background: var(--butter);
 }
 
+#fragrance-title > span {
+    display: inline-block;
+}
 .fragrance {
     background: #e7ded4;
     border-block: 1px solid var(--line);
@@ -414,7 +428,7 @@ details p {
     grid-template-columns: 1.14fr 0.86fr;
     gap: clamp(2rem, 6vw, 6rem);
     align-items: center;
-    padding-block: clamp(3.7rem, 8vw, 7rem);
+    padding-block: var(--section-space);
 }
 .fragrance figure {
     position: relative;
@@ -506,7 +520,7 @@ details p {
     margin: 0;
 }
 .duo-grid h1 {
-    font-size: clamp(2rem, 4vw, 3.45rem);
+    font-size: var(--title-size);
 }
 .duo-grid h1 + p {
     margin-top: 0.8rem;
@@ -607,13 +621,17 @@ details p {
 
 @media (max-width: 1100px) {
     .shell {
-        width: min(100% - 4.5rem, 1248px);
+        width: min(100% - 4.5rem, var(--content-width));
     }
     .desktop-break {
         display: none;
     }
 }
 @media (max-width: 760px) {
+    :root {
+        --title-size: clamp(1.625rem, 7.4vw, 2rem);
+        --button-height: 3rem;
+    }
     .shell {
         width: calc(100% - 2.5rem);
     }
@@ -673,7 +691,7 @@ details p {
     }
     h1,
     .hero h1 {
-        font-size: clamp(2rem, 7.4vw, 3.35rem);
+        font-size: clamp(1.875rem, 8.7vw, 2.5rem);
     }
     .hero-image {
         width: min(100%, 480px);

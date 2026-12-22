@@ -617,60 +617,72 @@ details p {
     display: inline-block;
 }
 .fragrance {
-    background: #e7ded4;
-    border-block: 1px solid var(--line);
+    text-align: center;
+    background: #faf4ee;
 }
-.fragrance-inner {
-    display: grid;
-    grid-template-columns: 1.14fr 0.86fr;
-    gap: clamp(2rem, 6vw, 6rem);
-    align-items: center;
-    padding-block: var(--section-space);
+.fragrance h2 + p {
+    max-width: 36rem;
+    margin-inline: auto;
+    text-wrap: balance;
 }
-.fragrance figure {
-    min-width: 0;
-    position: relative;
-}
-/* .fragrance figure img {
-    width: 100%;
-    height: auto;
-} */
-.fragrance figcaption {
-    margin-top: 0.4rem;
-    color: var(--muted);
-    font-size: 0.8125rem;
-}
-.fragrance .label {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-}
-.fragrance .label::before {
-    content: "";
-    width: 1.75rem;
-    height: 3px;
-    background: var(--rose);
+.fragrance:lang(ko) {
+    word-break: keep-all;
 }
 .notes {
-    margin-top: 1.4rem;
-}
-.notes div {
     display: grid;
-    grid-template-columns: 4.3rem 1fr;
-    gap: 0.65rem;
-    padding: 0.6rem 0;
-    border-top: 1px solid #c9c0b2;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1rem, 2vw, 2rem);
+    margin-top: clamp(2rem, 4vw, 3.5rem);
 }
-.notes div:last-child {
-    border-bottom: 1px solid #c9c0b2;
+/* Each square shows one third of the shared panoramic photograph. */
+.notes img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center;
 }
-.notes dt {
-    font-size: 0.875rem;
-    font-weight: 700;
-    line-height: 2.1;
+.notes > div:first-child img {
+    object-position: left;
+}
+.notes > div:last-child img {
+    object-position: right;
+}
+.notes dt span {
+    display: block;
+    margin: 1.4rem 0 0.35rem;
+    font: 600 clamp(1.2rem, 1.65vw, 1.5rem)/1.5 var(--serif);
 }
 .notes dd {
     color: var(--muted);
+    text-wrap: balance;
+}
+@media (max-width: 760px) {
+    .notes {
+        grid-template-columns: 1fr;
+        text-align: left;
+        margin-inline: auto;
+        max-width: 32rem;
+    }
+    .notes > div {
+        display: grid;
+        grid-template-columns: 34% 1fr;
+        column-gap: 1.25rem;
+    }
+    .notes dt {
+        display: contents;
+    }
+    .notes img {
+        grid-row: 1 / 3;
+        align-self: center;
+    }
+    .notes dt span {
+        align-self: end;
+        margin-top: 0;
+    }
+    .notes dd {
+        font-size: 0.9375rem;
+    }
 }
 .shop {
     padding-bottom: clamp(3rem, 6vw, 5rem);
@@ -1055,7 +1067,6 @@ body:has(.shop-dialog[open]) {
     #shop {
         scroll-margin-top: 5rem;
     }
-    .fragrance-inner,
     .faq,
     .duo-grid,
     .footer-inner {
@@ -1094,9 +1105,6 @@ body:has(.shop-dialog[open]) {
     .hero-label::before {
         display: none;
     }
-    .fragrance-inner {
-        gap: 1rem;
-    }
     .product-grid {
         grid-template-columns: 1fr;
         gap: 1.4rem;
@@ -1113,9 +1121,6 @@ body:has(.shop-dialog[open]) {
     }
     .duo-grid .product-art img {
         max-height: 290px;
-    }
-    .fragrance-inner figure {
-        grid-row: 2;
     }
     .shop-grid {
         grid-template-columns: 1fr;

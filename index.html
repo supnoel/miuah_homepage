@@ -248,86 +248,34 @@
       </div>
     </section>
 
-    <section class="fragrance" id="fragrance" aria-labelledby="fragrance-title">
-      <div class="fragrance-inner shell">
-        <figure>
-          <img class="img_apricot" data-reveal src="/images/fragrance/apricot.jpg" alt="アプリコットとローズの香りをイメージした写真"
-            loading="lazy">
-          <img class="img_musk" data-reveal src="/images/fragrance/musk.jpg" alt="アプリコットとローズの香りをイメージした写真"
-            loading="lazy">
-          <img class="img_rose" data-reveal src="/images/fragrance/rose.jpg" alt="アプリコットとローズの香りをイメージした写真"
-            loading="lazy">
-          <figcaption>香りのイメージ</figcaption>
-        </figure>
-        <style>
-          #fragrance figure {
-            position: relative;
-            width: 100%;
-            height: 500px;
-            /* ★ 높이 고정 (반응형이 필요하면 aspect-ratio: 16 / 9; 사용) */
-            overflow: hidden;
-          }
-
-          /* 세 이미지 공통 스타일: 전체 영역을 차지하도록 겹쳐둠 */
-          #fragrance figure img {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            z-index: 1;
-
-            /* clip-path만 부드럽게 전환, z-index는 마우스 뗄 때 0.35초 뒤에 복귀하여 자연스럽게 덮임 */
-            transition: clip-path 0.35s cubic-bezier(0.25, 1, 0.5, 1), z-index 0s 0.35s;
-            will-change: clip-path;
-          }
-
-          /* 1. 왼쪽 (a): 1열 영역만 남기고 오른쪽 2/3 자름 (gap 20px 반영) */
-          .img_apricot {
-            object-position: left center;
-            clip-path: inset(0 calc(66.666% + 6.67px) 0 0);
-          }
-
-          /* 2. 오른쪽 위 (b): 2~3열, 1행 영역만 남기고 왼쪽과 아래쪽 자름 */
-          .img_musk {
-            object-position: right top;
-            clip-path: inset(0 0 calc(50% + 10px) calc(33.333% + 13.33px));
-          }
-
-          /* 3. 오른쪽 아래 (c): 2~3열, 2행 영역만 남기고 왼쪽과 위쪽 자름 */
-          .img_rose {
-            /* transform: rotateX(0.5turn); */
-            object-position: right bottom;
-            clip-path: inset(calc(50% + 10px) 0 0 calc(33.333% + 13.33px));
-          }
-
-          /* 마우스를 올린 이미지만 맨 위로 올리고(z-index: 10), 가려진 영역을 모두 품 */
-          #fragrance figure img:hover {
-            z-index: 10;
-            clip-path: inset(0 0 0 0);
-            /* 올릴 때는 z-index가 즉시 10이 되도록 지연 시간(0s) 설정 */
-            transition: clip-path 0.35s cubic-bezier(0.25, 1, 0.5, 1), z-index 0s 0s;
-          }
-        </style>
-        <div>
-          <p class="label">Fragrance</p>
-          <h2 id="fragrance-title"><span>ローズフルーティ</span>の香り</h2>
-          <p>みずみずしい果実の香りにやわらかなローズが重なります。余韻にはムスクとアンバーが香ります。</p>
-          <dl class="notes">
-            <div>
-              <dt>トップ</dt>
-              <dd>アプリコット・グリーンアップル・ペアー</dd>
-            </div>
-            <div>
-              <dt>ミドル</dt>
-              <dd>ローズ・ミュゲ・ジャスミン</dd>
-            </div>
-            <div>
-              <dt>ベース</dt>
-              <dd>ムスク・オリス・アンバー</dd>
-            </div>
-          </dl>
-        </div>
+    <section class="fragrance section" id="fragrance" aria-labelledby="fragrance-title">
+      <div class="shell">
+        <p class="label" lang="en">Fragrance</p>
+        <h2 id="fragrance-title"><span>ローズフルーティ</span>の香り</h2>
+        <p>みずみずしい果実の香りにやわらかなローズが重なります。余韻にはムスクとアンバーが香ります。</p>
+        <dl class="notes">
+          <div>
+            <dt>
+              <img src="images/fragrance/notes.jpg" width="2172" height="724" alt="" loading="lazy" decoding="async">
+              <span>トップ</span>
+            </dt>
+            <dd>アプリコット・グリーンアップル・ペアー</dd>
+          </div>
+          <div>
+            <dt>
+              <img src="images/fragrance/notes.jpg" width="2172" height="724" alt="" loading="lazy" decoding="async">
+              <span>ミドル</span>
+            </dt>
+            <dd>ローズ・ミュゲ・ジャスミン</dd>
+          </div>
+          <div>
+            <dt>
+              <img src="images/fragrance/notes.jpg" width="2172" height="724" alt="" loading="lazy" decoding="async">
+              <span>ベース</span>
+            </dt>
+            <dd>ムスク・オリス・アンバー</dd>
+          </div>
+        </dl>
       </div>
     </section>
 

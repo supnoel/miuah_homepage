@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://miuah.jp/sitemap.xml

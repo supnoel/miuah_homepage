@@ -555,6 +555,64 @@ details p {
     background: var(--butter);
 }
 
+.formula {
+    background: #f2efe8;
+}
+.formula h2 {
+    margin-block: 0.7rem clamp(1.75rem, 4vw, 3.5rem);
+}
+.formula:lang(ko) {
+    word-break: keep-all;
+}
+.care-steps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1.5rem, 4vw, 4rem);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.care-steps img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.85;
+    object-fit: cover;
+}
+.care-steps .label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-block: 1.6rem 0.7rem;
+}
+.care-steps .label::before {
+    content: "";
+    width: 2rem;
+    height: 4px;
+    background: var(--butter);
+}
+.care-steps h3 + p {
+    margin-top: 0.75rem;
+    color: var(--muted);
+    max-width: 34rem;
+    text-wrap: pretty;
+}
+.texture-note {
+    margin-top: 2rem;
+    color: var(--muted);
+    font-size: 0.8125rem;
+}
+@media (max-width: 760px) {
+    .care-steps {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+    .care-steps img {
+        aspect-ratio: 1.6;
+    }
+    .care-steps .label {
+        margin-top: 1rem;
+    }
+}
 #fragrance-title > span {
     display: inline-block;
 }

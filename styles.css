@@ -203,16 +203,33 @@ section[id],
 }
 
 .hero {
-    background: linear-gradient(90deg, var(--ivory) 53%, #dfdbd0 53%);
+    background: #f9f3eb;
 }
 .hero-inner.shell {
+    position: relative;
+    isolation: isolate;
+    width: min(100%, 1920px);
+    min-height: min(50vw, 960px);
     display: grid;
-    grid-template-columns: 53fr 47fr;
     align-items: center;
-    width: min(100%, 1540px);
 }
 .hero-copy {
-    padding: clamp(3rem, 8vw, 8rem) clamp(1.4rem, 3vw, 3rem) clamp(3rem, 8vw, 8rem) clamp(2.25rem, 5vw, 6rem);
+    padding-block: 2rem;
+    margin-left: 7%;
+    width: 48%;
+}
+.hero-copy:lang(ko),
+.brand-inner:lang(ko) {
+    word-break: keep-all;
+}
+.hero-label::before {
+    content: "";
+    display: inline-block;
+    width: 2rem;
+    height: 4px;
+    margin-right: 0.9rem;
+    vertical-align: middle;
+    background: var(--butter);
 }
 .label {
     font-size: var(--label-size);
@@ -253,7 +270,7 @@ h3 {
     color: var(--muted);
 }
 .hero h1 {
-    font-size: clamp(2.25rem, 4.8vw, 4.75rem);
+    font-size: clamp(2rem, 4.65vw, 4.75rem);
     line-height: 1.23;
     letter-spacing: 0.025em;
 }
@@ -277,37 +294,56 @@ h3 {
     color: var(--ink);
 }
 .hero-figure {
-    align-self: stretch;
-    display: grid;
-    place-items: center;
-    background: #dfdbd0;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
 }
 .hero-image {
-    width: min(100%, 570px);
+    height: 100%;
     overflow: hidden;
 }
 .hero-image img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
+    object-position: 67% center;
 }
-
-.brand {
-    background: var(--beige);
-    border-block: 1px solid var(--line);
+.hero .button {
+    gap: 1.75rem;
+    font-weight: 600;
+}
+.hero .button::after {
+    content: "";
+    width: 1.35rem;
+    height: 0.7rem;
+    background: currentColor;
+    clip-path: polygon(0 44%, 87% 44%, 65% 0, 74% 0, 100% 50%, 74% 100%, 65% 100%, 87% 56%, 0 56%);
 }
 .brand-inner {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: clamp(2rem, 6vw, 6rem);
-    align-items: center;
     padding-block: var(--section-space);
+    text-align: center;
+}
+.brand-inner .label {
+    letter-spacing: 0.2em;
+    margin-bottom: 1.3rem;
+}
+.brand-inner h2 {
+    line-height: 1.5;
+}
+.brand-photo {
+    width: min(100%, 1920px);
+    margin-inline: auto;
+    height: auto;
+    object-fit: cover;
 }
 .section-heading .label,
 .fragrance .label {
     margin-bottom: 0.7rem;
 }
-.brand-inner > p {
-    max-width: 32rem;
+.brand-inner > p:not(.label) {
+    margin: 1.65rem auto 0;
+    text-wrap: balance;
+    max-width: 36rem;
     line-height: 2.15;
     color: var(--muted);
 }
@@ -778,19 +814,31 @@ details p {
     #shop {
         scroll-margin-top: 5rem;
     }
-    .hero-inner.shell,
-    .brand-inner,
     .fragrance-inner,
     .faq,
     .duo-grid,
     .footer-inner {
         grid-template-columns: 1fr;
     }
-    .hero {
-        background: var(--ivory);
-    }
     .hero-copy {
-        padding: 2.7rem 1.25rem 2rem;
+        width: 100%;
+        margin: 0;
+        padding: 2rem 1rem 0;
+        text-align: center;
+    }
+    .hero-figure {
+        position: static;
+        height: min(100vw, 460px);
+        width: min(100%, 460px);
+        margin-inline: auto;
+        mask-image: linear-gradient(transparent, black 10%);
+    }
+    .hero-image img {
+        object-position: right center;
+    }
+    .brand-photo {
+        aspect-ratio: 1.45;
+        object-position: 65% center;
     }
     .hero-label {
         margin-bottom: 0.65rem;
@@ -802,10 +850,9 @@ details p {
     .hero h1 {
         font-size: clamp(1.875rem, 8.7vw, 2.5rem);
     }
-    .hero-image {
-        width: min(100%, 480px);
+    .hero-label::before {
+        display: none;
     }
-    .brand-inner,
     .fragrance-inner {
         gap: 1rem;
     }
@@ -864,6 +911,11 @@ details p {
         gap: 1.35rem;
     }
 }
+@media (min-width: 461px) and (max-width: 760px) {
+    .hero-image {
+        mask-image: linear-gradient(90deg, transparent, black 15% 85%, transparent);
+    }
+}
 @media (max-width: 360px) {
     .shell {
         width: calc(100% - 1.5rem);
@@ -877,9 +929,6 @@ details p {
 @media (prefers-reduced-motion: no-preference) {
     .hero-copy {
         animation: hero-copy-in 0.72s cubic-bezier(0.22, 0.61, 0.36, 1) both;
-    }
-    .hero-image img {
-        animation: hero-photo-in 1.15s cubic-bezier(0.22, 0.61, 0.36, 1) both;
     }
     .header-buy,
     .button-primary,
@@ -898,15 +947,5 @@ details p {
     to {
         opacity: 1;
         transform: translateY(0);
-    }
-}
-@keyframes hero-photo-in {
-    from {
-        opacity: 0.7;
-        transform: scale(0.982);
-    }
-    to {
-        opacity: 1;
-        transform: scale(1);
     }
 }

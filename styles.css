@@ -504,6 +504,10 @@ h3 {
     letter-spacing: 0.08em;
     text-transform: none;
 }
+.products:lang(ko) {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
 .product-info h3 {
     text-wrap: balance;
     overflow-wrap: anywhere;
@@ -680,59 +684,92 @@ details p {
 .formula {
     background: #f2efe8;
 }
+.formula .shell > .label,
 .formula h2 {
-    margin-block: 0.7rem clamp(1.75rem, 4vw, 3.5rem);
+    text-align: center;
+}
+.formula h2 {
+    margin-block: 0.7rem clamp(2rem, 5vw, 4.5rem);
 }
 .formula:lang(ko) {
     word-break: keep-all;
 }
 .care-steps {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(1.5rem, 4vw, 4rem);
     list-style: none;
     padding: 0;
     margin: 0;
+    display: grid;
+    gap: clamp(2.75rem, 6vw, 5rem);
+}
+.care-steps li {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2rem, 7vw, 7rem);
+    align-items: center;
 }
 .care-steps img {
     width: 100%;
     height: auto;
-    aspect-ratio: 1.85;
+    aspect-ratio: 1.35;
     object-fit: cover;
 }
-.care-steps .label {
+.care-steps li:nth-child(even) img {
+    grid-area: 1 / 2;
+}
+.care-copy {
+    max-width: 29rem;
+}
+.care-steps li:nth-child(even) .care-copy {
+    justify-self: end;
+}
+.care-copy .label {
     display: flex;
     align-items: center;
-    gap: 0.75rem;
-    margin-block: 1.6rem 0.7rem;
+    gap: 0.8rem;
 }
-.care-steps .label::before {
+.care-copy .label::before {
     content: "";
     width: 2rem;
     height: 4px;
     background: var(--butter);
 }
-.care-steps h3 + p {
-    margin-top: 0.75rem;
+.ingredient {
+    font: italic 400 clamp(4.25rem, 7.5vw, 7.25rem)/1.1 Georgia, "Times New Roman", serif;
+    letter-spacing: -0.045em;
+    color: #795b42;
+    margin: 0.5rem 0 1.35rem;
+}
+.care-copy h3 + p {
+    margin-top: 0.7rem;
     color: var(--muted);
-    max-width: 34rem;
     text-wrap: pretty;
 }
 .texture-note {
-    margin-top: 2rem;
+    margin-top: 1.5rem;
     color: var(--muted);
     font-size: 0.8125rem;
+    text-align: right;
 }
 @media (max-width: 760px) {
-    .care-steps {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
+    .care-steps li {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.4rem;
+    }
+    .care-steps li:nth-child(even) img {
+        grid-area: auto;
+    }
+    .care-steps li:nth-child(even) .care-copy {
+        justify-self: stretch;
     }
     .care-steps img {
-        aspect-ratio: 1.6;
+        aspect-ratio: 1.8;
     }
-    .care-steps .label {
-        margin-top: 1rem;
+    .ingredient {
+        font-size: clamp(3.25rem, 14vw, 4.5rem);
+        margin: 0.35rem 0 0.8rem;
+    }
+    .texture-note {
+        text-align: left;
     }
 }
 #fragrance-title > span {
@@ -960,7 +997,27 @@ details p {
     }
 }
 .shop {
-    padding-bottom: clamp(3rem, 6vw, 5rem);
+    margin-top: clamp(2rem, 4vw, 4rem);
+    padding-top: 2rem;
+    border-top: 1px solid var(--line);
+}
+.shop .section-heading {
+    margin-bottom: 1rem;
+}
+.shop .shop-notes {
+    font-size: 0.875rem;
+}
+.shop .retailers {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+.shop .retailers a {
+    justify-content: center;
+    padding-inline: 0.2rem;
+    font-size: 0.9rem;
+    min-height: 50px;
+
 }
 .shop-grid {
     display: grid;
@@ -1077,16 +1134,20 @@ body:has(.shop-dialog[open]) {
 @media (min-width: 761px) {
     .shop .shop-picker {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: minmax(18rem, 2fr) 3fr;
         gap: 1.5rem;
         align-items: end;
     }
-    .shop .selection {
-        margin: 0;
+}
+@media (min-width: 961px) and (max-width: 1120px) {
+    .header nav {
+        gap: 1rem;
     }
-    .shop .retailers {
-        grid-column: 1 / -1;
-        grid-template-columns: repeat(3, 1fr);
+    .header-inner, .header-menu {
+        gap: 0.75rem;
+    }
+    .header-buy {
+        padding-inline: 1rem;
     }
 }
 @media (max-width: 760px) {

@@ -7,7 +7,7 @@
     }));
     const shop = document.querySelector('.shop');
     const header = document.querySelector('.header-buy');
-    const title = shop.querySelector('h2').textContent;
+    const title = shop.querySelector('#shop-title').textContent;
     const dialog = document.createElement('dialog');
     if (!dialog.showModal) return;
 
@@ -33,10 +33,11 @@
     });
 
     // Both views use the same product links as the no-script cards.
-    function picker() {
+    function picker(withPreview) {
         const view = document.createElement('div');
         view.className = 'shop-picker';
         view.innerHTML = '<label><span></span><select></select></label><div class="selection"><img alt=""><strong></strong></div><div class="retailers"></div>';
+        if (!withPreview) view.querySelector('.selection').remove();
         view.querySelector('span').textContent = choose;
         const select = view.querySelector('select');
         products.forEach(({name}, index) => select.add(new Option(name, index)));
@@ -44,14 +45,14 @@
         return view;
     }
 
-    const inline = picker();
-    const popup = picker();
+    const inline = picker(false);
+    const popup = picker(true);
     function selectProduct(index) {
         const { stores, label, image } = products[index];
+        popup.querySelector('img').src = image.src;
+        popup.querySelector('strong').textContent = label;
         for (const view of [inline, popup]) {
             view.querySelector('select').selectedIndex = index;
-            view.querySelector('img').src = image.src;
-            view.querySelector('strong').textContent = label;
             const links = Array.from(stores.querySelectorAll('a'), link => link.cloneNode(true));
             view.querySelector('.retailers').replaceChildren(...links);
         }
@@ -60,7 +61,7 @@
     dialog.append(popup, shop.querySelector('.section-heading p').cloneNode(true),
         shop.querySelector('.shop-notes').cloneNode(true));
     document.body.append(dialog);
-    shop.querySelector('.shop-grid').replaceWith(inline);
+    shop.querySelector('.section-heading').after(inline);
 
     function openShop() {
         dialog.showModal();

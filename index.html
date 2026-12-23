@@ -84,7 +84,7 @@
         aria-expanded="false"></button>
       <div class="header-menu" id="header-menu">
         <nav aria-label="メインナビゲーション">
-          <a href="#about">ブランド</a><a href="#products">商品</a><a href="#fragrance">香り</a><a href="#contact">お問い合わせ</a>
+          <a href="#about">ブランド</a><a href="#formula">成分と使い方</a><a href="#fragrance">香り</a><a href="#products">商品</a><a href="#contact">お問い合わせ</a>
         </nav>
         <details class="languages">
           <summary aria-label="サイトの言語">日本語</summary>
@@ -127,54 +127,33 @@
       <script src="js/day.js" defer></script>
     </section>
 
-    <section class="products section shell" id="products" aria-labelledby="product-title">
-      <div class="section-heading">
-        <p class="label">Products</p>
-        <h2 id="product-title">ケラルーン モイスト</h2>
-        <p>ダメージケアは髪を洗うときから。シャンプーとトリートメントの2ステップで毛先まで整えます。</p>
-      </div>
-      <div class="product-grid">
-        <article class="product featured-duo">
-          <div class="product-art"><img data-reveal src="images/keralune_moist/set.png" width="1100" height="1254" alt="シャンプーとトリートメント 各1本のセット" loading="lazy"></div>
-          <div class="product-info">
-            <p class="label">Duo · 400mL + 400g</p>
-            <h3><a class="product-title-link" href="duo.html">シャンプー＆<wbr>トリートメント<wbr>セット</a></h3>
-            <p>シャンプーとトリートメントを各1本。洗うときも毛先を整えるときも同じ香りを楽しめます。</p>
-            <div class="product-stores" role="group" aria-label="セットの購入先"><a
-                href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML%EF%BC%8B400G-%E5%90%841%E6%9C%AC-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221673505">Qoo10</a>
-              <a href="https://www.amazon.co.jp/dp/B0HT7FKJC2">Amazon</a>
-              <a href="https://item.rakuten.co.jp/neocosme/miu-km-st-01-400/">楽天市場</a>
+    <section class="formula section" id="formula" aria-labelledby="formula-title">
+      <div class="shell">
+        <p class="label" lang="en">Formula &amp; Care</p>
+        <h2 id="formula-title">毎日のヘアケア、2つのステップ</h2>
+        <ol class="care-steps">
+          <li data-reveal>
+            <img src="images/keralune_moist/foam.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
+            <div class="care-copy">
+              <p class="label" lang="en">01 / Shampoo</p>
+              <p class="ingredient" lang="en">Keratin</p>
+              <h3>泡で髪と頭皮を洗う</h3>
+              <p>羊毛とカシミヤヤギ由来の加水分解ケラチンを毛髪補修成分として配合。シャンプーの泡で髪と頭皮を洗います。</p>
             </div>
-          </div>
-        </article>
-        <article class="product">
-          <div class="product-art"><span class="step" lang="en">01 / Wash</span><img data-reveal src="images/keralune_moist/shampoo.png" width="550" height="1254" alt="シャンプー 400mLのボトル" loading="lazy"></div>
-          <div class="product-info">
-            <p class="label">Shampoo · 400mL</p>
-            <h3>シャンプー</h3>
-            <p>ケラチン系の毛髪補修成分を配合。泡で髪と頭皮を洗います。</p>
-            <div class="product-stores" role="group" aria-label="シャンプーの購入先"><a
-                href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
-              <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
-              <a href="https://item.rakuten.co.jp/neocosme/miu-km-sh-01-400/">楽天市場</a>
+          </li>
+          <li data-reveal>
+            <img src="images/keralune_moist/cream.jpg" width="1254" height="1254" alt="" loading="lazy"
+              decoding="async">
+            <div class="care-copy">
+              <p class="label" lang="en">02 / Treatment</p>
+              <p class="ingredient" lang="en">Silk</p>
+              <h3>毛先までなじませる</h3>
+              <p>毛髪補修成分として、加水分解シルクとイソステアロイル加水分解シルクを配合。乾燥や指通りが気になる毛先を中心にケアします。</p>
             </div>
-          </div>
-        </article>
-        <article class="product">
-          <div class="product-art"><span class="step" lang="en">02 / Treat</span><img data-reveal src="images/keralune_moist/treatment.png" width="550" height="1254" alt="トリートメント 400gのボトル" loading="lazy"></div>
-          <div class="product-info">
-            <p class="label">Treatment · 400g</p>
-            <h3>トリートメント</h3>
-            <p>シルク由来の毛髪補修成分を配合。パサつきや指通りが気になる毛先のケアに。</p>
-            <div class="product-stores" role="group" aria-label="トリートメントの購入先"><a
-                href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
-              <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
-              <a href="https://item.rakuten.co.jp/neocosme/miu-km-tr-01-400/">楽天市場</a>
-            </div>
-          </div>
-        </article>
-      </div>
-      <div class="product-reference">
+          </li>
+        </ol>
+        <p class="texture-note">泡とクリームの画像はAIによるイメージです。</p>
+        <div class="product-reference">
         <details class="product-label">
           <summary>使用方法</summary>
           <dl>
@@ -215,28 +194,6 @@
           </dl>
         </details>
       </div>
-    </section>
-
-    <section class="formula section" id="formula" aria-labelledby="formula-title">
-      <div class="shell">
-        <p class="label" lang="en">Formula &amp; Care</p>
-        <h2 id="formula-title">毎日のヘアケア、2つのステップ</h2>
-        <ol class="care-steps">
-          <li>
-            <img src="images/keralune_moist/foam.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
-            <p class="label" lang="en">01 / Shampoo</p>
-            <h3>泡で髪と頭皮を洗う</h3>
-            <p>加水分解ケラチン配合のシャンプー。髪全体をぬらしてから適量をよく泡立てて洗い、十分にすすぎます。</p>
-          </li>
-          <li>
-            <img src="images/keralune_moist/cream.jpg" width="1254" height="1254" alt="" loading="lazy"
-              decoding="async">
-            <p class="label" lang="en">02 / Treatment</p>
-            <h3>毛先までなじませる</h3>
-            <p>シルク由来の毛髪補修成分を配合したトリートメント。水気をきり、髪の中間から毛先を中心にもみ込み、なめらかさが残る程度にすすぎます。</p>
-          </li>
-        </ol>
-        <p class="texture-note">泡とクリームの画像はAIによるイメージです。</p>
       </div>
     </section>
 
@@ -281,19 +238,62 @@
       </div>
     </section>
 
-    <section class="shop section shell" id="shop" aria-labelledby="shop-title">
+    <section class="products section shell" id="products" aria-labelledby="product-title">
       <div class="section-heading">
-        <h2 id="shop-title">オンライン購入先</h2>
-        <p>価格・在庫は各ショップでご確認ください。</p>
+        <p class="label">Products</p>
+        <h2 id="product-title">ケラルーン モイスト</h2>
+        <p>ダメージケアは髪を洗うときから。シャンプーとトリートメントの2ステップで毛先まで整えます。</p>
       </div>
-      <div class="shop-grid"><a
-          href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML%EF%BC%8B400G-%E5%90%841%E6%9C%AC-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221673505"><strong>Qoo10</strong><span>セット商品ページ</span></a>
-        <a href="https://www.amazon.co.jp/dp/B0HT7FKJC2"><strong>Amazon</strong><span>セット商品ページ</span></a>
-        <a href="https://item.rakuten.co.jp/neocosme/miu-km-st-01-400/"><strong>楽天市場</strong><span>セット商品ページ</span></a>
+      <div class="product-grid" id="shop">
+        <article class="product featured-duo">
+          <div class="product-art"><img data-reveal src="images/keralune_moist/set.png" width="1100" height="1254" alt="シャンプーとトリートメント 各1本のセット" loading="lazy"></div>
+          <div class="product-info">
+            <p class="label">Duo · 400mL + 400g</p>
+            <h3><a class="product-title-link" href="duo.html">シャンプー＆<wbr>トリートメント<wbr>セット</a></h3>
+            <p>シャンプーとトリートメントを各1本。洗うときも毛先を整えるときも同じ香りを楽しめます。</p>
+            <div class="product-stores" role="group" aria-label="セットの購入先"><a
+                href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML%EF%BC%8B400G-%E5%90%841%E6%9C%AC-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221673505">Qoo10</a>
+              <a href="https://www.amazon.co.jp/dp/B0HT7FKJC2">Amazon</a>
+              <a href="https://item.rakuten.co.jp/neocosme/miu-km-st-01-400/">楽天市場</a>
+            </div>
+          </div>
+        </article>
+        <article class="product">
+          <div class="product-art"><span class="step" lang="en">01 / Wash</span><img data-reveal src="images/keralune_moist/shampoo.png" width="550" height="1254" alt="シャンプー 400mLのボトル" loading="lazy"></div>
+          <div class="product-info">
+            <p class="label">Shampoo · 400mL</p>
+            <h3>シャンプー</h3>
+            <p>ケラチン系の毛髪補修成分を配合。泡で髪と頭皮を洗います。</p>
+            <div class="product-stores" role="group" aria-label="シャンプーの購入先"><a
+                href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
+              <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
+              <a href="https://item.rakuten.co.jp/neocosme/miu-km-sh-01-400/">楽天市場</a>
+            </div>
+          </div>
+        </article>
+        <article class="product">
+          <div class="product-art"><span class="step" lang="en">02 / Treat</span><img data-reveal src="images/keralune_moist/treatment.png" width="550" height="1254" alt="トリートメント 400gのボトル" loading="lazy"></div>
+          <div class="product-info">
+            <p class="label">Treatment · 400g</p>
+            <h3>トリートメント</h3>
+            <p>シルク由来の毛髪補修成分を配合。パサつきや指通りが気になる毛先のケアに。</p>
+            <div class="product-stores" role="group" aria-label="トリートメントの購入先"><a
+                href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
+              <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
+              <a href="https://item.rakuten.co.jp/neocosme/miu-km-tr-01-400/">楽天市場</a>
+            </div>
+          </div>
+        </article>
       </div>
-      <div class="shop-notes">
-        <p>ご注文・返品についてはご購入先のオンラインモールにお問い合わせください。</p>
-        <p>現在は日本国内のみで販売しています。</p>
+      <div class="shop" aria-labelledby="shop-title" role="group">
+        <div class="section-heading">
+          <h3 id="shop-title">オンライン購入先</h3>
+          <p>価格・在庫は各ショップでご確認ください。</p>
+        </div>
+        <div class="shop-notes">
+          <p>ご注文・返品についてはご購入先のオンラインモールにお問い合わせください。</p>
+          <p>現在は日本国内のみで販売しています。</p>
+        </div>
       </div>
     </section>
 

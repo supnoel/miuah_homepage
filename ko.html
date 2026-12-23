@@ -225,28 +225,38 @@
         <h2 id="fragrance-title">로즈 프루티 향</h2>
         <p>싱그러운 과일 향에 부드러운 장미가 이어지고 머스크와 앰버의 잔향이 남습니다.</p>
         <dl class="notes">
-          <div>
+          <div class="note">
             <dt>
-              <img src="images/fragrance/apricot-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async">
-              <span>탑 노트</span>
+              <button type="button" aria-controls="scent-0" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/apricot-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">탑 노트</span>
+              </button>
             </dt>
-            <dd>살구, 풋사과, 배</dd>
+            <dd class="note-list">살구, 풋사과, 배</dd>
+            <dd class="note-story" id="scent-0"><span>살구의 부드러운 단맛에 풋사과의 산뜻한 새콤함과 배의 시원한 향이 더해져요.</span></dd>
           </div>
-          <div>
+          <div class="note">
             <dt>
-              <img src="images/fragrance/rose-web.jpg" width="1500" height="1000" alt="" loading="lazy" decoding="async">
-              <span>미들 노트</span>
+              <button type="button" aria-controls="scent-1" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/rose-web.jpg" width="1500" height="1000" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">미들 노트</span>
+              </button>
             </dt>
-            <dd>장미, 은방울꽃, 재스민</dd>
+            <dd class="note-list">장미, 은방울꽃, 재스민</dd>
+            <dd class="note-story" id="scent-1"><span>과일 향이 잦아들면 장미 향이 부드럽게 피어납니다. 은방울꽃의 맑은 향과 재스민의 달콤함이 장미를 감싸요.</span></dd>
           </div>
-          <div>
+          <div class="note">
             <dt>
-              <img src="images/fragrance/musk-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async">
-              <span>베이스 노트</span>
+              <button type="button" aria-controls="scent-2" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/musk-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">베이스 노트</span>
+              </button>
             </dt>
-            <dd>머스크, 오리스, 앰버</dd>
+            <dd class="note-list">머스크, 오리스, 앰버</dd>
+            <dd class="note-story" id="scent-2"><span>꽃향기가 가라앉으면 포근한 머스크와 파우더리한 오리스가 어우러지고, 앰버의 따뜻한 잔향이 남아요.</span></dd>
           </div>
         </dl>
+        <script src="js/fragrance.js" defer></script>
       </div>
     </section>
 

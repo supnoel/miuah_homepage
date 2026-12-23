@@ -225,28 +225,38 @@
         <h2 id="fragrance-title">Rose Fruity fragrance</h2>
         <p>Juicy fruit gives way to soft rose, with a lingering touch of musk and amber.</p>
         <dl class="notes">
-          <div>
+          <div class="note">
             <dt>
-              <img src="images/fragrance/apricot-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async">
-              <span>Top</span>
+              <button type="button" aria-controls="scent-0" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/apricot-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">Top</span>
+              </button>
             </dt>
-            <dd>Apricot, green apple, pear</dd>
+            <dd class="note-list">Apricot, green apple, pear</dd>
+            <dd class="note-story" id="scent-0"><span>Soft, ripe apricot opens the fragrance. Tart green apple and juicy pear give it a fresh, crisp edge.</span></dd>
           </div>
-          <div>
+          <div class="note">
             <dt>
-              <img src="images/fragrance/rose-web.jpg" width="1500" height="1000" alt="" loading="lazy" decoding="async">
-              <span>Heart</span>
+              <button type="button" aria-controls="scent-1" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/rose-web.jpg" width="1500" height="1000" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">Heart</span>
+              </button>
             </dt>
-            <dd>Rose, lily of the valley, jasmine</dd>
+            <dd class="note-list">Rose, lily of the valley, jasmine</dd>
+            <dd class="note-story" id="scent-1"><span>As the fruit fades, rose comes forward. Lily of the valley adds a fresh green note, softened by the sweetness of jasmine.</span></dd>
           </div>
-          <div>
+          <div class="note">
             <dt>
-              <img src="images/fragrance/musk-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async">
-              <span>Base</span>
+              <button type="button" aria-controls="scent-2" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/musk-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">Base</span>
+              </button>
             </dt>
-            <dd>Musk, orris, amber</dd>
+            <dd class="note-list">Musk, orris, amber</dd>
+            <dd class="note-story" id="scent-2"><span>Soft musk and powdery orris settle beneath the florals, leaving a warm trace of amber.</span></dd>
           </div>
         </dl>
+        <script src="js/fragrance.js" defer></script>
       </div>
     </section>
 

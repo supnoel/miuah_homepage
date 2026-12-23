@@ -225,28 +225,38 @@
         <h2 id="fragrance-title">玫瑰果香</h2>
         <p>鲜润果香缓缓过渡到柔和玫瑰香，余韵中萦绕麝香与琥珀香。</p>
         <dl class="notes">
-          <div>
+          <div class="note">
             <dt>
-              <img src="images/fragrance/apricot-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async">
-              <span>前调</span>
+              <button type="button" aria-controls="scent-0" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/apricot-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">前调</span>
+              </button>
             </dt>
-            <dd>杏、青苹果、梨</dd>
+            <dd class="note-list">杏、青苹果、梨</dd>
+            <dd class="note-story" id="scent-0"><span>柔甜的杏香率先展开，青苹果的微酸与梨的清甜交织，带来清新水润的果香。</span></dd>
           </div>
-          <div>
+          <div class="note">
             <dt>
-              <img src="images/fragrance/rose-web.jpg" width="1500" height="1000" alt="" loading="lazy" decoding="async">
-              <span>中调</span>
+              <button type="button" aria-controls="scent-1" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/rose-web.jpg" width="1500" height="1000" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">中调</span>
+              </button>
             </dt>
-            <dd>玫瑰、铃兰、茉莉</dd>
+            <dd class="note-list">玫瑰、铃兰、茉莉</dd>
+            <dd class="note-story" id="scent-1"><span>果香渐淡，柔和的玫瑰香随之绽放。铃兰的清新与茉莉的甜香为花香增添层次。</span></dd>
           </div>
-          <div>
+          <div class="note">
             <dt>
-              <img src="images/fragrance/musk-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async">
-              <span>后调</span>
+              <button type="button" aria-controls="scent-2" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/musk-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">后调</span>
+              </button>
             </dt>
-            <dd>麝香、鸢尾根、琥珀</dd>
+            <dd class="note-list">麝香、鸢尾根、琥珀</dd>
+            <dd class="note-story" id="scent-2"><span>花香渐远，柔和的麝香与鸢尾根的粉质香气相融，留下温暖的琥珀余韵。</span></dd>
           </div>
         </dl>
+        <script src="js/fragrance.js" defer></script>
       </div>
     </section>
 

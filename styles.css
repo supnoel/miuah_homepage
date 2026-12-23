@@ -633,40 +633,114 @@ details p {
 .fragrance:lang(ko) {
     word-break: keep-all;
 }
+.fragrance .shell {
+    container-type: inline-size;
+}
 .notes {
+    --ease: cubic-bezier(.22, .65, .3, 1);
     display: grid;
-    align-items: center;
     grid-template-columns: 1fr 1.55fr 1fr;
     gap: clamp(1rem, 2vw, 2rem);
     margin-top: clamp(2rem, 4vw, 3.5rem);
+    transition: grid-template-columns 540ms var(--ease);
 }
-/* The rose is the heart of the fragrance. */
+.note {
+    min-width: 0;
+    position: relative;
+}
+.note button {
+    width: 100%;
+    padding: 0;
+    display: block;
+    background: transparent;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+.note-photo {
+    display: block;
+    overflow: hidden;
+    height: 34cqw;
+    clip-path: inset(11% 0);
+    transition: clip-path 540ms var(--ease);
+}
+.note:nth-child(2) .note-photo,
+.note button[aria-expanded="true"] .note-photo {
+    clip-path: inset(0);
+}
 .notes img {
     width: 100%;
-    height: auto;
-    aspect-ratio: 1.05;
+    height: 100%;
     object-fit: cover;
+    transition: transform 650ms var(--ease);
 }
-.notes > div:first-child img {
-    object-position: 20% center;
+.note:first-child img {
+    object-position: 26% center;
 }
-.notes > div:nth-child(2) img {
-    aspect-ratio: 1.22;
-}
-.notes > div:last-child img {
+.note:last-child img {
     object-position: 65% center;
 }
-.notes dt span {
+.note button[aria-expanded="true"] img {
+    transform: scale(1.07);
+}
+.note-name {
     display: block;
-    margin: 1.4rem 0 0.35rem;
+    margin: 1.2rem 0 0.35rem;
     font: 600 clamp(1.2rem, 1.65vw, 1.5rem)/1.5 var(--serif);
 }
-.notes dd:lang(ja) {
+.note-list:lang(ja) {
     word-break: keep-all;
 }
-.notes dd {
+.note-list {
     color: var(--muted);
     text-wrap: balance;
+}
+.note-story {
+    margin-top: 1rem;
+    line-height: 1.75;
+    text-align: left;
+    text-wrap: pretty;
+    transition: opacity 320ms ease, transform 420ms var(--ease), visibility 420ms;
+}
+.note-story[aria-hidden="true"] {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(0.65rem);
+}
+@media (min-width: 761px) {
+    .notes[data-active="0"] { grid-template-columns: 2.1fr 0.8fr 0.8fr; }
+    .notes[data-active="1"] { grid-template-columns: 0.8fr 2.1fr 0.8fr; }
+    .notes[data-active="2"] { grid-template-columns: 0.8fr 0.8fr 2.1fr; }
+    .notes[data-active] .note-story {
+        position: absolute;
+        inset: 0 0 auto;
+        height: 34cqw;
+        margin: 0;
+        display: flex;
+        align-items: end;
+        overflow: hidden;
+        background: linear-gradient(transparent 5%, rgb(30 20 13 / 15%) 30%, rgb(30 20 13 / 85%));
+        color: white;
+        font-size: clamp(0.9rem, 1.3cqw, 1.1rem);
+        pointer-events: none;
+    }
+    .note-story span {
+        flex: 0 0 100%;
+        padding: 2.1cqw;
+    }
+    .notes[data-active] .note-story span {
+        flex-basis: calc((100cqw - 2 * clamp(1rem, 2vw, 2rem)) * 2.1 / 3.7);
+    }
+    .note-story[aria-hidden="false"] {
+        transition-delay: 180ms;
+    }
+    .note-story[aria-hidden="true"] {
+        transition-duration: 150ms;
+    }
+    .note-list {
+        min-height: 3.7em;
+    }
 }
 @media (max-width: 760px) {
     .notes {
@@ -675,26 +749,77 @@ details p {
         margin-inline: auto;
         max-width: 32rem;
     }
-    .notes > div {
+    .note {
         display: grid;
         grid-template-columns: 34% 1fr;
-        column-gap: 1.25rem;
+        column-gap: 1rem;
+        transition: grid-template-columns 440ms var(--ease);
     }
-    .notes dt {
+    .note:has([aria-expanded="true"]) {
+        grid-template-columns: 51% 1fr;
+    }
+    .note dt {
         display: contents;
     }
-    .notes > div:nth-child(2) img,
-    .notes img {
+    .note button {
+        display: grid;
+        grid-area: 1 / 1 / 3 / 3;
+        grid-template-columns: subgrid;
+        grid-template-rows: subgrid;
+    }
+    .note-list {
+        grid-area: 2 / 2;
+        pointer-events: none;
+    }
+    .note .note-photo {
+        height: auto;
         aspect-ratio: 1;
         grid-row: 1 / 3;
         align-self: center;
+        clip-path: none;
     }
-    .notes dt span {
+
+    .note-name {
+        grid-area: 1 / 2;
         align-self: end;
+        text-align: left;
         margin-top: 0;
     }
-    .notes dd {
+    .note-name::after {
+        content: "+";
+        float: right;
+        font: 1rem/1.8 var(--sans);
+        transition: transform 400ms var(--ease);
+    }
+    [aria-expanded="true"] .note-name::after {
+        transform: rotate(45deg);
+    }
+    .note-list, .note-story {
         font-size: 0.9375rem;
+    }
+    .note-story {
+        display: grid;
+        grid-template-rows: 1fr;
+        grid-column: 1 / -1;
+        margin: 0;
+        transition: grid-template-rows 440ms var(--ease), opacity 350ms, transform 440ms var(--ease), visibility 440ms;
+    }
+    .note-story span {
+        overflow: hidden;
+    }
+    .note-story span::before {
+        content: "";
+        display: block;
+        height: 1rem;
+    }
+    .note-story[aria-hidden="true"] {
+        grid-template-rows: 0fr;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .notes, .notes .note, .notes .note-photo, .notes img,
+    .notes .note-story[aria-hidden], .notes .note-name::after {
+        transition: none;
     }
 }
 .shop {

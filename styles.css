@@ -308,17 +308,6 @@ h3 {
     object-fit: cover;
     object-position: 67% center;
 }
-.hero .button {
-    gap: 1.75rem;
-    font-weight: 600;
-}
-.hero .button::after {
-    content: "";
-    width: 1.35rem;
-    height: 0.7rem;
-    background: currentColor;
-    clip-path: polygon(0 44%, 87% 44%, 65% 0, 74% 0, 100% 50%, 74% 100%, 65% 100%, 87% 56%, 0 56%);
-}
 .brand-inner {
     padding-block: var(--section-space);
     text-align: center;
@@ -361,104 +350,122 @@ h3 {
 }
 .product-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(1rem, 2.4vw, 2.4rem);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1.5rem, 3vw, 3rem);
 }
 .product {
-    display: flex;
-    flex-direction: column;
-    border-block-end: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 36% minmax(0, 1fr);
+    gap: clamp(1rem, 2vw, 2rem);
+    align-items: center;
 }
 .product-art {
     display: grid;
+    position: relative;
     place-items: center;
-    aspect-ratio: 1.05;
-    background: #e4e2dc;
-    padding: 1.35rem;
+    background: #efeeec;
+    padding: 2.75rem 1rem 1.5rem;
 }
 .product-art img {
-    width: auto;
-    height: 100%;
-    max-height: clamp(170px, 23vw, 340px);
+    width: 100%;
+    height: clamp(170px, 15vw, 220px);
     object-fit: contain;
     mix-blend-mode: multiply;
 }
-.product {
-    min-width: 0;
-}
-.product .product-art {
-    position: relative;
-    aspect-ratio: 1 / 1.08;
-    padding: 0;
-    background: linear-gradient(140deg, #f3f0eb, #e9e5dd);
-}
-.product .product-art img {
-    position: absolute;
-    inset: 15% 10% 8%;
-    width: 80%;
-    height: 77%;
-    max-height: none;
-}
 .step {
     position: absolute;
-    top: 1rem;
+    top: 0.8rem;
     left: 1rem;
     font-size: 0.7rem;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.12em;
     font-weight: 700;
     text-transform: uppercase;
 }
-.product:last-child .product-art {
-    background: linear-gradient(140deg, #fbf6de, #f3ebbf);
+.product-info .label {
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.08em;
+    text-transform: none;
 }
-.product:last-child .step {
-    box-shadow: inset 0 -0.55rem var(--butter);
-}
-.product h3 {
+.product-info h3 {
     text-wrap: balance;
     overflow-wrap: anywhere;
 }
-.product-info summary {
-    padding-block: 0.6rem;
-    font-size: 0.9rem;
+.product-info h3 + p {
+    margin-block: 0.75rem 1.25rem;
+    color: var(--muted);
+    max-width: 29rem;
 }
 .product-buy {
-    font: inherit;
-    font-weight: 600;
+    border: 0;
     cursor: pointer;
-    border: none;
+    font: 600 0.95rem var(--sans);
+}
+.product:not(.featured-duo) .product-buy {
     min-width: 0;
-    margin-top: auto;
+    min-height: 44px;
+    padding: 0;
+    background: transparent;
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 0.35rem;
 }
-.product-buy::after {
-    content: "+";
-    margin-left: 1rem;
-    font-size: 1.2rem;
+.featured-duo {
+    grid-column: 1 / -1;
+    grid-template-columns: 50% minmax(0, 1fr);
+    background: #efeeec;
+    gap: 0;
 }
-.product-info > :has(+ .product-buy) {
-    margin-bottom: 1.25rem;
+.featured-duo .product-art,
+.duo-grid .product-art {
+    padding: clamp(1.5rem, 3vw, 3rem);
 }
-.product-info {
+.featured-duo img,
+.duo-grid .product-art img {
+    height: clamp(280px, 28vw, 410px);
+}
+.featured-duo .product-info {
+    padding: 2rem 8% 2rem 0;
+}
+.featured-duo h3 {
+    font-size: clamp(1.75rem, 2.8vw, 2.65rem);
+}
+.product-reference {
+    margin-top: clamp(2rem, 4vw, 4rem);
+}
+.product-label summary {
     display: flex;
-    flex-direction: column;
-    flex: 1;
-    padding: 1.25rem 0 1.5rem;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.15rem 0;
+    list-style: none;
 }
-.product-info .label {
-    color: var(--muted);
-    margin-bottom: 0.45rem;
-    letter-spacing: 0.09em;
-    text-transform: none;
+.product-label summary::-webkit-details-marker {
+    display: none;
 }
-.product-info h3 + p {
-    margin-top: 0.65rem;
-    color: var(--muted);
+.product-label summary::after,
+.back-top span {
+    content: "";
+    width: 0.55rem;
+    height: 0.55rem;
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: rotate(45deg);
+    margin-right: 0.35rem;
 }
-.product-info details {
-    margin-top: 0.65rem;
+.product-label[open] summary::after,
+.back-top span {
+    transform: rotate(225deg);
+}
+.back-top span {
+    margin: 0.25rem 0 0;
 }
 .product-label dl {
-    margin-block: 0.6rem 0.35rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    padding-bottom: 1.5rem;
+    font-size: 0.94rem;
 }
 .product-label dt {
     margin-top: 0.65rem;
@@ -491,11 +498,10 @@ h3 {
     font-size: clamp(1.35rem, 3vw, 2rem);
     margin-bottom: 0.7rem;
 }
-.duo-labels details {
+.product-label {
     border-top: 1px solid var(--line);
-    padding-block: 0.6rem;
 }
-.duo-labels details:last-child {
+.product-label:last-child {
     border-bottom: 1px solid var(--line);
 }
 summary {
@@ -526,11 +532,10 @@ details p {
     word-break: keep-all;
 }
 .product-title-link {
-    text-decoration: none;
-}
-.product-title-link::after {
-    content: " \2192";
-    white-space: nowrap;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+    text-decoration-color: var(--line);
 }
 .product-title-link:hover {
     text-decoration: underline;
@@ -630,28 +635,34 @@ details p {
 }
 .notes {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    grid-template-columns: 1fr 1.55fr 1fr;
     gap: clamp(1rem, 2vw, 2rem);
     margin-top: clamp(2rem, 4vw, 3.5rem);
 }
-/* Each square shows one third of the shared panoramic photograph. */
+/* The rose is the heart of the fragrance. */
 .notes img {
     width: 100%;
     height: auto;
-    aspect-ratio: 1;
+    aspect-ratio: 1.05;
     object-fit: cover;
-    object-position: center;
 }
 .notes > div:first-child img {
-    object-position: left;
+    object-position: 20% center;
+}
+.notes > div:nth-child(2) img {
+    aspect-ratio: 1.22;
 }
 .notes > div:last-child img {
-    object-position: right;
+    object-position: 65% center;
 }
 .notes dt span {
     display: block;
     margin: 1.4rem 0 0.35rem;
     font: 600 clamp(1.2rem, 1.65vw, 1.5rem)/1.5 var(--serif);
+}
+.notes dd:lang(ja) {
+    word-break: keep-all;
 }
 .notes dd {
     color: var(--muted);
@@ -672,7 +683,9 @@ details p {
     .notes dt {
         display: contents;
     }
+    .notes > div:nth-child(2) img,
     .notes img {
+        aspect-ratio: 1;
         grid-row: 1 / 3;
         align-self: center;
     }
@@ -790,9 +803,6 @@ body:has(.shop-dialog[open]) {
     border: 1px solid var(--line);
     text-decoration: none;
     font-weight: 600;
-}
-.retailers a::after {
-    content: "\2197";
 }
 .retailers a:hover {
     background: var(--butter);
@@ -975,9 +985,6 @@ a.social-item {
     width: fit-content;
     min-height: 44px;
 }
-a.social-item::after {
-    content: "\2197";
-}
 .social-upcoming {
     margin-top: 0.5rem;
     border-top: 1px solid #c9c2b7;
@@ -1030,6 +1037,12 @@ a.social-item::after {
 @media (min-width: 761px) and (max-width: 1100px) {
     .social-list {
         grid-template-columns: 1fr;
+    }
+}
+@media (min-width: 761px) and (max-width: 1024px) {
+    .product:not(.featured-duo) {
+        grid-template-columns: 1fr;
+        align-content: start;
     }
 }
 @media (max-width: 1100px) {
@@ -1194,15 +1207,33 @@ a.social-item::after {
         grid-template-columns: 1fr;
         gap: 1.4rem;
     }
-    .product-grid .product-art {
-        aspect-ratio: auto;
-        height: clamp(270px, 79vw, 380px);
+    .featured-duo,
+    .product-label dl {
+        grid-template-columns: 1fr;
+        gap: 0;
     }
-    .product-grid .product-info {
-        padding-top: 1rem;
+    .featured-duo .product-info {
+        padding: 0 1.25rem 1.75rem;
+        text-align: center;
     }
-    .duo-grid .product-art {
-        aspect-ratio: 1.18;
+    .featured-duo .product-info p {
+        margin-inline: auto;
+    }
+    .featured-duo img {
+        height: clamp(205px, 60vw, 320px);
+    }
+    .product:not(.featured-duo) .product-art {
+        padding-inline: 0.4rem;
+    }
+    .step {
+        left: 0;
+        width: 100%;
+        text-align: center;
+        letter-spacing: 0.05em;
+    }
+    .product:not(.featured-duo) h3 + p {
+        margin-block: 0.45rem;
+        font-size: 0.94rem;
     }
     .duo-grid .product-art img {
         max-height: 290px;

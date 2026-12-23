@@ -56,7 +56,7 @@
             view.querySelector('.retailers').replaceChildren(...links);
         }
     }
-    selectProduct(2);
+    selectProduct(0);
     dialog.append(popup, shop.querySelector('.section-heading p').cloneNode(true),
         shop.querySelector('.shop-notes').cloneNode(true));
     document.body.append(dialog);

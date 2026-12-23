@@ -112,7 +112,8 @@
         const [start, from] = timeline[segment - 1];
         const [end, to] = timeline[segment];
         const time = Math.round(mix(from, to, (p - start) / (end - start)) * 12) * 5;
-        clock.textContent = [Math.floor(time / 60) % 24, time % 60].map(n => String(n).padStart(2, '0')).join(':');
+        const label = [Math.floor(time / 60) % 24, time % 60].map(n => String(n).padStart(2, '0')).join(':');
+        if (clock.textContent !== label) clock.textContent = label;
         const night = ramp(p, .54, .69) - ramp(p, .79, .94);
         const dawn = ramp(p, .86, .97);
         place(sun, p < .8 ? clamp(p / .64) : .11 * dawn, 1 - ramp(p, .55, .65) + dawn);
@@ -122,27 +123,50 @@
     }
     const motion = matchMedia('(prefers-reduced-motion: no-preference) and (min-height: 560px)');
     let frame = 0;
-    let lastProgress;
-    function update() {
+    let progress, velocity, lastTime;
+    function update(now) {
         frame = 0;
         if (!section.classList.contains('day-scroll')) return;
         const bounds = section.getBoundingClientRect();
         const top = parseFloat(getComputedStyle(stage).top);
-        const progress = clamp((top - bounds.top) / (bounds.height - stage.offsetHeight));
-        if (progress === lastProgress) return;
-        lastProgress = progress;
+        const target = clamp((top - bounds.top) / (bounds.height - stage.offsetHeight));
+        if (progress === target && velocity === 0) return;
+        if (progress === undefined || bounds.bottom <= 0 || bounds.top >= innerHeight) {
+            progress = target;
+            velocity = 0;
+        } else {
+            // Critically damped spring, integrated in seconds across different refresh rates.
+            const dt = lastTime ? Math.min(0.05, (now - lastTime) / 1000) : 1 / 60;
+            const rate = 14;
+            const decay = Math.exp(-rate * dt);
+            const delta = progress - target;
+            const change = (velocity + rate * delta) * dt;
+            progress = clamp(target + (delta + change) * decay);
+            velocity = (velocity - rate * change) * decay;
+        }
+        if (Math.abs(progress - target) < 0.0001 && Math.abs(velocity) < 0.002) {
+            progress = target;
+            velocity = 0;
+            lastTime = 0;
+        } else {
+            lastTime = now;
+            schedule();
+        }
         render(progress);
     }
     function schedule() {
         if (!frame) frame = requestAnimationFrame(update);
     }
     function layout() {
-        lastProgress = undefined;
+        cancelAnimationFrame(frame);
+        frame = 0;
+        progress = undefined;
+        lastTime = 0;
         section.classList.toggle('day-scroll', motion.matches);
         if (motion.matches && inner.offsetHeight > stage.offsetHeight * .79) {
             section.classList.remove('day-scroll');
         }
-        if (section.classList.contains('day-scroll')) update();
+        if (section.classList.contains('day-scroll')) update(performance.now());
         else render(0);
     }
     motion.addEventListener('change', layout);

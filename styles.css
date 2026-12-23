@@ -362,12 +362,115 @@ h3 {
 .fragrance .label {
     margin-bottom: 0.7rem;
 }
-.brand-inner > p:not(.label) {
+.brand-inner > p:not(.label),
+.day-scene > p:last-child {
     margin: 1.65rem auto 0;
     text-wrap: balance;
     max-width: 36rem;
     line-height: 2.15;
     color: var(--muted);
+}
+.day-sky, .day-scene + .day-scene, .day-images img:not(:first-child) {
+    display: none;
+}
+.day-scroll {
+    height: 285svh;
+}
+.day-scroll .day-stage {
+    position: sticky;
+    top: 65px;
+    height: calc(100svh - 65px);
+    display: flex;
+    flex-direction: column;
+}
+.day-scroll .brand-inner {
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    flex: none;
+    padding-block: clamp(1rem, 3svh, 3rem);
+}
+.day-scroll .label {
+    margin-bottom: 0.4rem;
+}
+.day-scroll .day-sky {
+    display: grid;
+    place-items: center;
+    width: min(100%, 48svh, 30rem);
+    margin: 0 auto 1.5svh;
+}
+.day-sky svg, .day-clock {
+    grid-area: 1 / 1;
+}
+.day-sky svg {
+    width: 100%;
+}
+.day-clock {
+    align-self: end;
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.16em;
+}
+.day-sun, .day-moon {
+    filter: drop-shadow(0 0 8px #ffcd7580);
+}
+.day-scroll .day-scene {
+    display: block;
+    grid-area: 3 / 1;
+    align-self: center;
+    transition: opacity 300ms ease, transform 400ms ease;
+}
+.day-scroll .day-scene[aria-hidden="true"] {
+    transform: translateY(0.55rem);
+    pointer-events: none;
+}
+.day-scroll h2, .day-heading {
+    font: 600 clamp(1.6rem, min(4.4vw, 5svh), 3.25rem)/1.35 var(--serif);
+    letter-spacing: 0.025em;
+    text-wrap: balance;
+}
+.day-scroll .day-scene > p:last-child {
+    color: inherit;
+    margin-top: 1.3svh;
+    line-height: 1.75;
+    max-width: 40rem;
+}
+.day-scroll .day-images {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    container-type: size;
+}
+.day-scroll .day-images img {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+}
+/* Extend the evening light behind the frame on very wide screens. */
+.day-scroll .day-images .night-light {
+    filter: blur(28px);
+    transform: scale(1.15);
+}
+.day-scroll .day-images img:last-child {
+    width: 100%;
+    height: min(100%, 100cqw);
+    margin: auto;
+}
+@container (aspect-ratio > 3 / 1) {
+    .day-scroll .day-images img:last-child {
+        width: 303cqh;
+        margin: auto;
+        mask-image: linear-gradient(90deg, transparent, black 10% 90%, transparent);
+    }
+}
+@media (max-width: 760px) {
+    .day-scroll { height: 245svh; }
+    .day-scroll .day-scene > p:last-child {
+        font-size: 0.92rem;
+    }
 }
 .section {
     padding-block: var(--section-space);

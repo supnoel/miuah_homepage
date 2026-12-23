@@ -109,7 +109,7 @@ section[id],
 }
 .wordmark {
     display: block;
-    width: 128px;
+    width: 200px;
 }
 .wordmark img {
     width: 100%;
@@ -352,7 +352,9 @@ h3 {
     line-height: 2.15;
     color: var(--muted);
 }
-.day-sky, .day-scene + .day-scene, .day-images img:not(:first-child) {
+.day-sky,
+.day-scene + .day-scene,
+.day-images img:not(:first-child) {
     display: none;
 }
 .day-scroll {
@@ -380,7 +382,8 @@ h3 {
     width: min(100%, 48svh, 30rem);
     margin: 0 auto 1.5svh;
 }
-.day-sky svg, .day-clock {
+.day-sky svg,
+.day-clock {
     grid-area: 1 / 1;
 }
 .day-sky svg {
@@ -392,20 +395,24 @@ h3 {
     font-variant-numeric: tabular-nums;
     letter-spacing: 0.16em;
 }
-.day-sun, .day-moon {
+.day-sun,
+.day-moon {
     filter: drop-shadow(0 0 8px #ffcd7580);
 }
 .day-scroll .day-scene {
     display: block;
     grid-area: 3 / 1;
     align-self: center;
-    transition: opacity 300ms ease, transform 400ms ease;
+    transition:
+        opacity 300ms ease,
+        transform 400ms ease;
 }
 .day-scroll .day-scene[aria-hidden="true"] {
     transform: translateY(0.55rem);
     pointer-events: none;
 }
-.day-scroll h2, .day-heading {
+.day-scroll h2,
+.day-heading {
     font: 600 clamp(1.6rem, min(4.4vw, 5svh), 3.25rem)/1.35 var(--serif);
     letter-spacing: 0.025em;
     text-wrap: balance;
@@ -449,7 +456,9 @@ h3 {
     }
 }
 @media (max-width: 760px) {
-    .day-scroll { height: 340svh; }
+    .day-scroll {
+        height: 340svh;
+    }
     .day-scroll .day-scene > p:last-child {
         font-size: 0.92rem;
     }

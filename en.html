@@ -77,12 +77,12 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="header-inner shell">
-      <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#products">Products</a><a href="#fragrance">Fragrance</a><a href="#contact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <a class="header-buy" href="#shop">Where to buy</a>
+      <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
+      <button class="menu-toggle" type="button" aria-label="Main navigation" aria-controls="header-menu" aria-expanded="false"></button>
+      <div class="header-menu" id="header-menu">
+        <nav aria-label="Main navigation">
+          <a href="#about">About</a><a href="#products">Products</a><a href="#fragrance">Fragrance</a><a href="#contact">Contact</a>
+        </nav>
         <details class="languages">
           <summary aria-label="Site language">English</summary>
           <div class="language-options"><a href="index.html" hreflang="ja" lang="ja">日本語</a>
@@ -91,29 +91,34 @@
             <a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div>
         </details>
       </div>
+      <a class="header-buy" href="#shop">Where to buy</a>
     </div>
   </header>
+  <script src="js/header.js" defer></script>
+  <script src="js/shop.js" defer></script>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
   <div class="hero-inner shell">
     <div class="hero-copy">
-      <p class="label hero-label">Soft confidence, every day.</p>
+      <p class="label hero-label">MIUAH Keralune Moist</p>
       <h1 id="hero-title">Soft confidence,<br>every day.</h1>
       <p class="hero-description">Daily care for damaged, hard-to-manage hair.<br>MIUAH Keralune Moist.</p>
       <a class="button button-primary" href="#products">Explore the products</a>
     </div>
     <figure class="hero-figure">
-      <div class="hero-image"><img src="hero.jpg" alt="MIUAH Keralune Moist shampoo and treatment" width="545" height="683" fetchpriority="high"></div>
+      <div class="hero-image"><img src="images/keralune_moist/duo-hero.jpg" alt="MIUAH Keralune Moist shampoo and treatment" width="1774" height="887" fetchpriority="high"></div>
     </figure>
   </div>
 </section>
 
 <section class="brand" id="about" aria-labelledby="brand-title">
   <div class="brand-inner shell">
+    <p class="label" lang="en">Our Philosophy</p>
     <h2 id="brand-title">Care for your hair today,<br>with tomorrow morning in mind.</h2>
     <p>Wash gently and care for your hair all the way to the ends. MIUAH is a Japanese hair care brand that makes daily care a moment to enjoy, even on busy days.</p>
   </div>
+    <img class="brand-photo" src="images/keralune_moist/morning.jpg" width="1983" height="793" loading="lazy" alt="">
 </section>
 
 <section class="products section shell" id="products" aria-labelledby="product-title">
@@ -123,55 +128,7 @@
     <p>Care for damaged hair from the first wash. Shampoo and treatment make up a daily two-step routine from roots to ends.</p>
   </div>
   <div class="product-grid">
-    <article class="product">
-      <div class="product-art"><img data-reveal src="shampoo.jpg" width="434" height="609" alt="400 mL shampoo bottle" loading="lazy"></div>
-      <div class="product-info">
-        <p class="label">Shampoo · 400mL</p>
-        <h3>Shampoo</h3>
-        <p>Formulated with keratin-based hair repair ingredients. Lather to cleanse the hair and scalp.</p>
-        <details class="product-label">
-      <summary>Ingredients, directions and precautions</summary>
-      <dl>
-        <dt>Directions</dt><dd>Wet your hair thoroughly. Work an appropriate amount through your hair, lather well, wash, and rinse thoroughly.</dd>
-        <dt>Full ingredients</dt><dd><p class="ingredients-note">The ingredient list uses Japanese label names.</p><p lang="ja">水、コカミドプロピルベタイン、ラウロイルメチルアラニンＮａ、ラウロイルサルコシンＮａ、ココイルグルタミン酸ＴＥＡ、加水分解コラーゲン、加水分解ケラチン（羊毛）、加水分解ケラチン（カシミヤヤギ）、加水分解ウールキューティクルタンパク、ラウルジモニウムヒドロキシプロピル加水分解ケラチン（羊毛）、加水分解シルク、リンゴ酸、ヒアルロン酸Ｎａ、ソルビトール、セラミドＮＧ、ユズ果実エキス、ＰＣＡ－Ｎａ、グリセリン、ＢＧ、ＤＰＧ、ポリクオタニウム－１０、ポリクオタニウム－７、ラウラミドプロピルベタイン、コカミドメチルＭＥＡ、コカミドＭＥＡ、セテアレス－６０ミリスチルグリコール、ＰＰＧ－４セテス－２０、ココイルイセチオン酸Ｎａ、ペンチレングリコール、エタノール、塩化Ｎａ、ＥＤＴＡ－２Ｎａ、フェノキシエタノール、安息香酸Ｎａ、香料</p></dd>
-        <dt>Precautions and storage</dt><dd><ul><li>Check for cuts, eczema, or other skin conditions. Do not use if your skin is affected or if the product does not suit your skin.</li>
-            <li>If redness, swelling, itching, irritation, or other reactions occur during use or after direct sun exposure on treated skin, stop use and consult a dermatologist.</li>
-            <li>Avoid contact with eyes. If the product gets into your eyes, rinse thoroughly. If a foreign-body sensation persists, consult an eye doctor.</li>
-            <li>Use up the product as soon as possible after opening.</li>
-            <li>Store away from extreme temperatures, humidity, and direct sunlight, and keep out of reach of infants and young children.</li>
-            <li>Cloudiness, sediment, or a change in color may occur without affecting product quality.</li></ul></dd>
-      </dl>
-    </details>
-        <div class="product-stores" role="group" aria-label="Where to buy shampoo"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
-          <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
-          <a href="https://item.rakuten.co.jp/neocosme/miu-km-sh-01-400/">Rakuten</a></div>
-      </div>
-    </article>
-    <article class="product">
-      <div class="product-art"><img data-reveal src="treatment.jpg" width="434" height="609" alt="400 g treatment bottle" loading="lazy"></div>
-      <div class="product-info">
-        <p class="label">Treatment · 400g</p>
-        <h3>Treatment</h3>
-        <p>Formulated with a silk-derived hair repair ingredient to care for dry ends that are difficult to comb through.</p>
-        <details class="product-label">
-      <summary>Ingredients, directions and precautions</summary>
-      <dl>
-        <dt>Directions</dt><dd>Squeeze out excess water. Work an appropriate amount into the hair, focusing on the mid-lengths and ends. Rinse until the hair still feels smooth.</dd>
-        <dt>Full ingredients</dt><dd><p class="ingredients-note">The ingredient list uses Japanese label names.</p><p lang="ja">水、セテアリルアルコール、ジメチコン、ベヘントリモニウムクロリド、イソペンチルジオール、カルボキシメチルシステインリシン、リシンＨＣｌ、レブリン酸、ジマレイン酸プロピレンジアンモニウム、パルミトイルジペプチド－１８、セラミドＮＧ、セテアラミドエチルジエトニウム加水分解コメタンパク、セテアラミドエチルジエトニウムサクシノイル加水分解エンドウタンパク、イソステアロイル加水分解シルク、リンゴ酸、アルギン酸Ｎａ、ソルビトール、ヒマシ油、コメヌカ油、ダイマージリノール酸ダイマージリノレイルビス（ベヘニル／イソステアリル／フィトステリル）、ダイマージリノール酸（フィトステリル／イソステアリル／セチル／ステアリル／ベヘニル）、グリセリン、ＤＰＧ、１，２－ヘキサンジオール、イソステアリン酸、ＰＰＧ－４セテス－２０、ステアリン酸、ＰＥＧ－９０Ｍ、ラウレス－４、ステアルトリモニウムクロリド、ジアルキル（Ｃ１２－１８）ジモニウムクロリド、イソプロパノール、ジメチコノール、アミノプロピルジメチコン、アミノエチルアミノプロピルジメチコン、アモジメチコン、安息香酸Ｎａ、香料、カラメル</p></dd>
-        <dt>Precautions and storage</dt><dd><ul><li>Check for cuts, eczema, or other skin conditions. Do not use if your skin is affected or if the product does not suit your skin.</li>
-            <li>If redness, swelling, itching, irritation, or other reactions occur during use or after direct sun exposure on treated skin, stop use and consult a dermatologist.</li>
-            <li>Avoid contact with eyes. If the product gets into your eyes, rinse thoroughly. If a foreign-body sensation persists, consult an eye doctor.</li>
-            <li>Use up the product as soon as possible after opening.</li>
-            <li>Store away from extreme temperatures, humidity, and direct sunlight, and keep out of reach of infants and young children.</li>
-            <li>The product may change color without affecting product quality.</li></ul></dd>
-      </dl>
-    </details>
-        <div class="product-stores" role="group" aria-label="Where to buy treatment"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
-          <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
-          <a href="https://item.rakuten.co.jp/neocosme/miu-km-tr-01-400/">Rakuten</a></div>
-      </div>
-    </article>
-    <article class="product">
+    <article class="product featured-duo">
       <div class="product-art"><img data-reveal src="set.jpg" width="640" height="664" alt="One bottle each of shampoo and treatment" loading="lazy"></div>
       <div class="product-info">
         <p class="label">Duo · 400mL + 400g</p>
@@ -182,25 +139,126 @@
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-st-01-400/">Rakuten</a></div>
       </div>
     </article>
+        <article class="product">
+      <div class="product-art"><span class="step" lang="en">01 / Wash</span><img data-reveal src="shampoo.jpg" width="434" height="609" alt="400 mL shampoo bottle" loading="lazy"></div>
+      <div class="product-info">
+        <p class="label">Shampoo · 400mL</p>
+        <h3>Shampoo</h3>
+        <p>Formulated with keratin-based hair repair ingredients. Lather to cleanse the hair and scalp.</p>
+        <div class="product-stores" role="group" aria-label="Where to buy shampoo"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
+          <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
+          <a href="https://item.rakuten.co.jp/neocosme/miu-km-sh-01-400/">Rakuten</a></div>
+      </div>
+    </article>
+    <article class="product">
+      <div class="product-art"><span class="step" lang="en">02 / Treat</span><img data-reveal src="treatment.jpg" width="434" height="609" alt="400 g treatment bottle" loading="lazy"></div>
+      <div class="product-info">
+        <p class="label">Treatment · 400g</p>
+        <h3>Treatment</h3>
+        <p>Formulated with a silk-derived hair repair ingredient to care for dry ends that are difficult to comb through.</p>
+        <div class="product-stores" role="group" aria-label="Where to buy treatment"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
+          <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
+          <a href="https://item.rakuten.co.jp/neocosme/miu-km-tr-01-400/">Rakuten</a></div>
+      </div>
+    </article>
   </div>
-</section>
+      <div class="product-reference">
+        <details class="product-label">
+          <summary>Directions</summary>
+          <dl>
+            <div><dt>Shampoo</dt><dd>Wet your hair thoroughly. Work an appropriate amount through your hair, lather well, wash, and rinse thoroughly.</dd></div>
+            <div><dt>Treatment</dt><dd>Squeeze out excess water. Work an appropriate amount into the hair, focusing on the mid-lengths and ends. Rinse until the hair still feels smooth.</dd></div>
+          </dl>
+        </details>
+        <details class="product-label">
+          <summary>Full ingredients</summary>
+          <dl>
+            <div><dt>Shampoo</dt><dd><p class="ingredients-note">The ingredient list uses Japanese label names.</p><p lang="ja">水、コカミドプロピルベタイン、ラウロイルメチルアラニンＮａ、ラウロイルサルコシンＮａ、ココイルグルタミン酸ＴＥＡ、加水分解コラーゲン、加水分解ケラチン（羊毛）、加水分解ケラチン（カシミヤヤギ）、加水分解ウールキューティクルタンパク、ラウルジモニウムヒドロキシプロピル加水分解ケラチン（羊毛）、加水分解シルク、リンゴ酸、ヒアルロン酸Ｎａ、ソルビトール、セラミドＮＧ、ユズ果実エキス、ＰＣＡ－Ｎａ、グリセリン、ＢＧ、ＤＰＧ、ポリクオタニウム－１０、ポリクオタニウム－７、ラウラミドプロピルベタイン、コカミドメチルＭＥＡ、コカミドＭＥＡ、セテアレス－６０ミリスチルグリコール、ＰＰＧ－４セテス－２０、ココイルイセチオン酸Ｎａ、ペンチレングリコール、エタノール、塩化Ｎａ、ＥＤＴＡ－２Ｎａ、フェノキシエタノール、安息香酸Ｎａ、香料</p></dd></div>
+            <div><dt>Treatment</dt><dd><p class="ingredients-note">The ingredient list uses Japanese label names.</p><p lang="ja">水、セテアリルアルコール、ジメチコン、ベヘントリモニウムクロリド、イソペンチルジオール、カルボキシメチルシステインリシン、リシンＨＣｌ、レブリン酸、ジマレイン酸プロピレンジアンモニウム、パルミトイルジペプチド－１８、セラミドＮＧ、セテアラミドエチルジエトニウム加水分解コメタンパク、セテアラミドエチルジエトニウムサクシノイル加水分解エンドウタンパク、イソステアロイル加水分解シルク、リンゴ酸、アルギン酸Ｎａ、ソルビトール、ヒマシ油、コメヌカ油、ダイマージリノール酸ダイマージリノレイルビス（ベヘニル／イソステアリル／フィトステリル）、ダイマージリノール酸（フィトステリル／イソステアリル／セチル／ステアリル／ベヘニル）、グリセリン、ＤＰＧ、１，２－ヘキサンジオール、イソステアリン酸、ＰＰＧ－４セテス－２０、ステアリン酸、ＰＥＧ－９０Ｍ、ラウレス－４、ステアルトリモニウムクロリド、ジアルキル（Ｃ１２－１８）ジモニウムクロリド、イソプロパノール、ジメチコノール、アミノプロピルジメチコン、アミノエチルアミノプロピルジメチコン、アモジメチコン、安息香酸Ｎａ、香料、カラメル</p></dd></div>
+          </dl>
+        </details>
+        <details class="product-label">
+          <summary>Precautions and storage</summary>
+          <dl>
+            <div><dt>Shampoo</dt><dd><ul><li>Check for cuts, eczema, or other skin conditions. Do not use if your skin is affected or if the product does not suit your skin.</li>
+            <li>If redness, swelling, itching, irritation, or other reactions occur during use or after direct sun exposure on treated skin, stop use and consult a dermatologist.</li>
+            <li>Avoid contact with eyes. If the product gets into your eyes, rinse thoroughly. If a foreign-body sensation persists, consult an eye doctor.</li>
+            <li>Use up the product as soon as possible after opening.</li>
+            <li>Store away from extreme temperatures, humidity, and direct sunlight, and keep out of reach of infants and young children.</li>
+            <li>Cloudiness, sediment, or a change in color may occur without affecting product quality.</li></ul></dd></div>
+            <div><dt>Treatment</dt><dd><ul><li>Check for cuts, eczema, or other skin conditions. Do not use if your skin is affected or if the product does not suit your skin.</li>
+            <li>If redness, swelling, itching, irritation, or other reactions occur during use or after direct sun exposure on treated skin, stop use and consult a dermatologist.</li>
+            <li>Avoid contact with eyes. If the product gets into your eyes, rinse thoroughly. If a foreign-body sensation persists, consult an eye doctor.</li>
+            <li>Use up the product as soon as possible after opening.</li>
+            <li>Store away from extreme temperatures, humidity, and direct sunlight, and keep out of reach of infants and young children.</li>
+            <li>The product may change color without affecting product quality.</li></ul></dd></div>
+          </dl>
+        </details>
+      </div>
+    </section>
 
-<section class="fragrance" id="fragrance" aria-labelledby="fragrance-title">
-  <div class="fragrance-inner shell">
-    <figure>
-      <img data-reveal src="fragrance.jpg" width="593" height="476" alt="Apricot and rose fragrance imagery" loading="lazy">
-      <figcaption>Fragrance imagery</figcaption>
-    </figure>
-    <div>
-      <p class="label">Fragrance</p><h2 id="fragrance-title">Rose Fruity fragrance</h2><p>Juicy fruit gives way to soft rose, with a lingering touch of musk and amber.</p>
-      <dl class="notes">
-        <div><dt>Top</dt><dd>Apricot, green apple, pear</dd></div>
-        <div><dt>Heart</dt><dd>Rose, lily of the valley, jasmine</dd></div>
-        <div><dt>Base</dt><dd>Musk, orris, amber</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
+    <section class="formula section" id="formula" aria-labelledby="formula-title">
+      <div class="shell">
+        <p class="label" lang="en">Formula &amp; Care</p>
+        <h2 id="formula-title">Two steps for everyday care</h2>
+        <ol class="care-steps">
+          <li>
+            <img src="images/keralune_moist/foam.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
+            <p class="label" lang="en">01 / Shampoo</p>
+            <h3>Cleanse from scalp to ends</h3>
+            <p>Wet your hair thoroughly. Work the shampoo with hydrolyzed keratin into a lather, wash your hair and scalp, then rinse thoroughly.</p>
+          </li>
+          <li>
+            <img src="images/keralune_moist/cream.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
+            <p class="label" lang="en">02 / Treatment</p>
+            <h3>Condition the lengths and ends</h3>
+            <p>Squeeze out excess water. Gently work the treatment with a silk-derived ingredient through the mid-lengths and ends. Rinse until your hair still feels smooth.</p>
+          </li>
+        </ol>
+        <p class="texture-note">The lather and cream images are AI-generated illustrations.</p>
+      </div>
+    </section>
+
+<section class="fragrance section" id="fragrance" aria-labelledby="fragrance-title">
+      <div class="shell">
+        <p class="label" lang="en">Fragrance</p>
+        <h2 id="fragrance-title">Rose Fruity fragrance</h2>
+        <p>Juicy fruit gives way to soft rose, with a lingering touch of musk and amber.</p>
+        <dl class="notes">
+          <div class="note">
+            <dt>
+              <button type="button" aria-controls="scent-0" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/apricot-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">Top</span>
+              </button>
+            </dt>
+            <dd class="note-list">Apricot, green apple, pear</dd>
+            <dd class="note-story" id="scent-0"><span>Soft, ripe apricot opens the fragrance. Tart green apple and juicy pear give it a fresh, crisp edge.</span></dd>
+          </div>
+          <div class="note">
+            <dt>
+              <button type="button" aria-controls="scent-1" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/rose-web.jpg" width="1500" height="1000" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">Heart</span>
+              </button>
+            </dt>
+            <dd class="note-list">Rose, lily of the valley, jasmine</dd>
+            <dd class="note-story" id="scent-1"><span>As the fruit fades, rose comes forward. Lily of the valley adds a fresh green note, softened by the sweetness of jasmine.</span></dd>
+          </div>
+          <div class="note">
+            <dt>
+              <button type="button" aria-controls="scent-2" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/musk-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">Base</span>
+              </button>
+            </dt>
+            <dd class="note-list">Musk, orris, amber</dd>
+            <dd class="note-story" id="scent-2"><span>Soft musk and powdery orris settle beneath the florals, leaving a warm trace of amber.</span></dd>
+          </div>
+        </dl>
+        <script src="js/fragrance.js" defer></script>
+      </div>
+    </section>
 
 <section class="shop section shell" id="shop" aria-labelledby="shop-title">
   <div class="section-heading">
@@ -259,7 +317,7 @@ if ('IntersectionObserver' in window && 'animate' in Element.prototype && !motio
   <footer class="footer" id="contact" aria-labelledby="contact-title">
     <div class="footer-inner shell">
       <div class="footer-brand">
-        <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
+        <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
         <p>Operated by TYCHE LLC</p>
       </div>
       <div class="footer-contact">
@@ -272,12 +330,26 @@ if ('IntersectionObserver' in window && 'animate' in Element.prototype && !motio
       </div>
       <div class="footer-social">
         <h2>Social media</h2>
-        <ul class="social-list"><li><a class="social-item" href="https://www.instagram.com/miuah_official/"><img src="instagram.svg" alt="" width="20" height="20"><span>Instagram</span></a></li>
-          <li><span class="social-item social-pending"><img src="x.svg" alt="" width="20" height="20"><span>X</span><small>Link pending</small></span></li>
-          <li><span class="social-item social-pending"><img src="youtube.svg" alt="" width="20" height="20"><span>YouTube</span><small>Link pending</small></span></li>
-          <li><span class="social-item social-pending"><img src="tiktok.svg" alt="" width="20" height="20"><span>TikTok</span><small>Link pending</small></span></li>
-          <li><span class="social-item social-pending"><img src="threads.svg" alt="" width="20" height="20"><span>Threads</span><small>Link pending</small></span></li></ul>
+        <a class="social-item" href="https://www.instagram.com/miuah_official/"><img src="instagram.svg" alt="" width="20" height="20"><span>Instagram</span></a>
+        <details class="social-upcoming">
+          <summary>Links pending</summary>
+          <ul class="social-list">
+            <li><span class="social-item social-pending"><img src="x.svg" alt="" width="20" height="20"><span>X</span></span></li>
+            <li><span class="social-item social-pending"><img src="youtube.svg" alt="" width="20" height="20"><span>YouTube</span></span></li>
+            <li><span class="social-item social-pending"><img src="tiktok.svg" alt="" width="20" height="20"><span>TikTok</span></span></li>
+            <li><span class="social-item social-pending"><img src="threads.svg" alt="" width="20" height="20"><span>Threads</span></span></li>
+          </ul>
+        </details>
       </div>
+    </div>
+    <div class="footer-bottom shell">
+      <nav class="footer-languages" aria-label="Site language">
+        <a href="index.html" hreflang="ja" lang="ja">日本語</a>
+        <a href="en.html" hreflang="en" lang="en" aria-current="page">English</a>
+        <a href="ko.html" hreflang="ko" lang="ko">한국어</a>
+        <a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+      </nav>
+      <a class="back-top" href="#top" aria-label="Back to top"><span aria-hidden="true"></span></a>
     </div>
   </footer>
 </body>

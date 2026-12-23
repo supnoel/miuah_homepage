@@ -44,12 +44,12 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="header-inner shell">
-      <a class="wordmark" href="en.html#top" aria-label="MIUAH home"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
-      <nav aria-label="Main navigation">
-        <a href="en.html#about">About</a><a href="en.html#products">Products</a><a href="en.html#fragrance">Fragrance</a><a href="#contact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <a class="header-buy" href="#shop">Where to buy</a>
+      <a class="wordmark" href="en.html#top" aria-label="MIUAH home"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
+      <button class="menu-toggle" type="button" aria-label="Main navigation" aria-controls="header-menu" aria-expanded="false"></button>
+      <div class="header-menu" id="header-menu">
+        <nav aria-label="Main navigation">
+          <a href="en.html#about">About</a><a href="en.html#products">Products</a><a href="en.html#fragrance">Fragrance</a><a href="#contact">Contact</a>
+        </nav>
         <details class="languages">
           <summary aria-label="Site language">English</summary>
           <div class="language-options"><a href="duo.html" hreflang="ja" lang="ja">日本語</a>
@@ -58,8 +58,10 @@
             <a href="duo-zh.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div>
         </details>
       </div>
+      <a class="header-buy" href="#shop">Where to buy</a>
     </div>
   </header>
+  <script src="js/header.js" defer></script>
 
   <main id="main">
     <section class="duo section shell" aria-labelledby="duo-title">
@@ -76,32 +78,37 @@
   </div>
   <section class="duo-labels" aria-labelledby="duo-labels-title">
     <h2 id="duo-labels-title">Ingredients, directions and precautions</h2>
-    <details class="product-label">
-      <summary>Shampoo</summary>
-      <dl>
-        <dt>Directions</dt><dd>Wet your hair thoroughly. Work an appropriate amount through your hair, lather well, wash, and rinse thoroughly.</dd>
-        <dt>Full ingredients</dt><dd><p class="ingredients-note">The ingredient list uses Japanese label names.</p><p lang="ja">水、コカミドプロピルベタイン、ラウロイルメチルアラニンＮａ、ラウロイルサルコシンＮａ、ココイルグルタミン酸ＴＥＡ、加水分解コラーゲン、加水分解ケラチン（羊毛）、加水分解ケラチン（カシミヤヤギ）、加水分解ウールキューティクルタンパク、ラウルジモニウムヒドロキシプロピル加水分解ケラチン（羊毛）、加水分解シルク、リンゴ酸、ヒアルロン酸Ｎａ、ソルビトール、セラミドＮＧ、ユズ果実エキス、ＰＣＡ－Ｎａ、グリセリン、ＢＧ、ＤＰＧ、ポリクオタニウム－１０、ポリクオタニウム－７、ラウラミドプロピルベタイン、コカミドメチルＭＥＡ、コカミドＭＥＡ、セテアレス－６０ミリスチルグリコール、ＰＰＧ－４セテス－２０、ココイルイセチオン酸Ｎａ、ペンチレングリコール、エタノール、塩化Ｎａ、ＥＤＴＡ－２Ｎａ、フェノキシエタノール、安息香酸Ｎａ、香料</p></dd>
-        <dt>Precautions and storage</dt><dd><ul><li>Check for cuts, eczema, or other skin conditions. Do not use if your skin is affected or if the product does not suit your skin.</li>
+        <details class="product-label">
+          <summary>Directions</summary>
+          <dl>
+            <div><dt>Shampoo</dt><dd>Wet your hair thoroughly. Work an appropriate amount through your hair, lather well, wash, and rinse thoroughly.</dd></div>
+            <div><dt>Treatment</dt><dd>Squeeze out excess water. Work an appropriate amount into the hair, focusing on the mid-lengths and ends. Rinse until the hair still feels smooth.</dd></div>
+          </dl>
+        </details>
+        <details class="product-label">
+          <summary>Full ingredients</summary>
+          <dl>
+            <div><dt>Shampoo</dt><dd><p class="ingredients-note">The ingredient list uses Japanese label names.</p><p lang="ja">水、コカミドプロピルベタイン、ラウロイルメチルアラニンＮａ、ラウロイルサルコシンＮａ、ココイルグルタミン酸ＴＥＡ、加水分解コラーゲン、加水分解ケラチン（羊毛）、加水分解ケラチン（カシミヤヤギ）、加水分解ウールキューティクルタンパク、ラウルジモニウムヒドロキシプロピル加水分解ケラチン（羊毛）、加水分解シルク、リンゴ酸、ヒアルロン酸Ｎａ、ソルビトール、セラミドＮＧ、ユズ果実エキス、ＰＣＡ－Ｎａ、グリセリン、ＢＧ、ＤＰＧ、ポリクオタニウム－１０、ポリクオタニウム－７、ラウラミドプロピルベタイン、コカミドメチルＭＥＡ、コカミドＭＥＡ、セテアレス－６０ミリスチルグリコール、ＰＰＧ－４セテス－２０、ココイルイセチオン酸Ｎａ、ペンチレングリコール、エタノール、塩化Ｎａ、ＥＤＴＡ－２Ｎａ、フェノキシエタノール、安息香酸Ｎａ、香料</p></dd></div>
+            <div><dt>Treatment</dt><dd><p class="ingredients-note">The ingredient list uses Japanese label names.</p><p lang="ja">水、セテアリルアルコール、ジメチコン、ベヘントリモニウムクロリド、イソペンチルジオール、カルボキシメチルシステインリシン、リシンＨＣｌ、レブリン酸、ジマレイン酸プロピレンジアンモニウム、パルミトイルジペプチド－１８、セラミドＮＧ、セテアラミドエチルジエトニウム加水分解コメタンパク、セテアラミドエチルジエトニウムサクシノイル加水分解エンドウタンパク、イソステアロイル加水分解シルク、リンゴ酸、アルギン酸Ｎａ、ソルビトール、ヒマシ油、コメヌカ油、ダイマージリノール酸ダイマージリノレイルビス（ベヘニル／イソステアリル／フィトステリル）、ダイマージリノール酸（フィトステリル／イソステアリル／セチル／ステアリル／ベヘニル）、グリセリン、ＤＰＧ、１，２－ヘキサンジオール、イソステアリン酸、ＰＰＧ－４セテス－２０、ステアリン酸、ＰＥＧ－９０Ｍ、ラウレス－４、ステアルトリモニウムクロリド、ジアルキル（Ｃ１２－１８）ジモニウムクロリド、イソプロパノール、ジメチコノール、アミノプロピルジメチコン、アミノエチルアミノプロピルジメチコン、アモジメチコン、安息香酸Ｎａ、香料、カラメル</p></dd></div>
+          </dl>
+        </details>
+        <details class="product-label">
+          <summary>Precautions and storage</summary>
+          <dl>
+            <div><dt>Shampoo</dt><dd><ul><li>Check for cuts, eczema, or other skin conditions. Do not use if your skin is affected or if the product does not suit your skin.</li>
             <li>If redness, swelling, itching, irritation, or other reactions occur during use or after direct sun exposure on treated skin, stop use and consult a dermatologist.</li>
             <li>Avoid contact with eyes. If the product gets into your eyes, rinse thoroughly. If a foreign-body sensation persists, consult an eye doctor.</li>
             <li>Use up the product as soon as possible after opening.</li>
             <li>Store away from extreme temperatures, humidity, and direct sunlight, and keep out of reach of infants and young children.</li>
-            <li>Cloudiness, sediment, or a change in color may occur without affecting product quality.</li></ul></dd>
-      </dl>
-    </details>
-    <details class="product-label">
-      <summary>Treatment</summary>
-      <dl>
-        <dt>Directions</dt><dd>Squeeze out excess water. Work an appropriate amount into the hair, focusing on the mid-lengths and ends. Rinse until the hair still feels smooth.</dd>
-        <dt>Full ingredients</dt><dd><p class="ingredients-note">The ingredient list uses Japanese label names.</p><p lang="ja">水、セテアリルアルコール、ジメチコン、ベヘントリモニウムクロリド、イソペンチルジオール、カルボキシメチルシステインリシン、リシンＨＣｌ、レブリン酸、ジマレイン酸プロピレンジアンモニウム、パルミトイルジペプチド－１８、セラミドＮＧ、セテアラミドエチルジエトニウム加水分解コメタンパク、セテアラミドエチルジエトニウムサクシノイル加水分解エンドウタンパク、イソステアロイル加水分解シルク、リンゴ酸、アルギン酸Ｎａ、ソルビトール、ヒマシ油、コメヌカ油、ダイマージリノール酸ダイマージリノレイルビス（ベヘニル／イソステアリル／フィトステリル）、ダイマージリノール酸（フィトステリル／イソステアリル／セチル／ステアリル／ベヘニル）、グリセリン、ＤＰＧ、１，２－ヘキサンジオール、イソステアリン酸、ＰＰＧ－４セテス－２０、ステアリン酸、ＰＥＧ－９０Ｍ、ラウレス－４、ステアルトリモニウムクロリド、ジアルキル（Ｃ１２－１８）ジモニウムクロリド、イソプロパノール、ジメチコノール、アミノプロピルジメチコン、アミノエチルアミノプロピルジメチコン、アモジメチコン、安息香酸Ｎａ、香料、カラメル</p></dd>
-        <dt>Precautions and storage</dt><dd><ul><li>Check for cuts, eczema, or other skin conditions. Do not use if your skin is affected or if the product does not suit your skin.</li>
+            <li>Cloudiness, sediment, or a change in color may occur without affecting product quality.</li></ul></dd></div>
+            <div><dt>Treatment</dt><dd><ul><li>Check for cuts, eczema, or other skin conditions. Do not use if your skin is affected or if the product does not suit your skin.</li>
             <li>If redness, swelling, itching, irritation, or other reactions occur during use or after direct sun exposure on treated skin, stop use and consult a dermatologist.</li>
             <li>Avoid contact with eyes. If the product gets into your eyes, rinse thoroughly. If a foreign-body sensation persists, consult an eye doctor.</li>
             <li>Use up the product as soon as possible after opening.</li>
             <li>Store away from extreme temperatures, humidity, and direct sunlight, and keep out of reach of infants and young children.</li>
-            <li>The product may change color without affecting product quality.</li></ul></dd>
-      </dl>
-    </details>
+            <li>The product may change color without affecting product quality.</li></ul></dd></div>
+          </dl>
+        </details>
   </section>
   <div class="duo-shop" id="shop">
     <div class="section-heading"><h2>Where to buy the duo</h2><p>Check each retailer for prices and availability.</p></div>
@@ -118,7 +125,7 @@
   <footer class="footer" id="contact" aria-labelledby="contact-title">
     <div class="footer-inner shell">
       <div class="footer-brand">
-        <a class="wordmark" href="en.html#top" aria-label="MIUAH home"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
+        <a class="wordmark" href="en.html#top" aria-label="MIUAH home"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
         <p>Operated by TYCHE LLC</p>
       </div>
       <div class="footer-contact">
@@ -131,12 +138,26 @@
       </div>
       <div class="footer-social">
         <h2>Social media</h2>
-        <ul class="social-list"><li><a class="social-item" href="https://www.instagram.com/miuah_official/"><img src="instagram.svg" alt="" width="20" height="20"><span>Instagram</span></a></li>
-          <li><span class="social-item social-pending"><img src="x.svg" alt="" width="20" height="20"><span>X</span><small>Link pending</small></span></li>
-          <li><span class="social-item social-pending"><img src="youtube.svg" alt="" width="20" height="20"><span>YouTube</span><small>Link pending</small></span></li>
-          <li><span class="social-item social-pending"><img src="tiktok.svg" alt="" width="20" height="20"><span>TikTok</span><small>Link pending</small></span></li>
-          <li><span class="social-item social-pending"><img src="threads.svg" alt="" width="20" height="20"><span>Threads</span><small>Link pending</small></span></li></ul>
+        <a class="social-item" href="https://www.instagram.com/miuah_official/"><img src="instagram.svg" alt="" width="20" height="20"><span>Instagram</span></a>
+        <details class="social-upcoming">
+          <summary>Links pending</summary>
+          <ul class="social-list">
+            <li><span class="social-item social-pending"><img src="x.svg" alt="" width="20" height="20"><span>X</span></span></li>
+            <li><span class="social-item social-pending"><img src="youtube.svg" alt="" width="20" height="20"><span>YouTube</span></span></li>
+            <li><span class="social-item social-pending"><img src="tiktok.svg" alt="" width="20" height="20"><span>TikTok</span></span></li>
+            <li><span class="social-item social-pending"><img src="threads.svg" alt="" width="20" height="20"><span>Threads</span></span></li>
+          </ul>
+        </details>
       </div>
+    </div>
+    <div class="footer-bottom shell">
+      <nav class="footer-languages" aria-label="Site language">
+        <a href="duo.html" hreflang="ja" lang="ja">日本語</a>
+        <a href="duo-en.html" hreflang="en" lang="en" aria-current="page">English</a>
+        <a href="duo-ko.html" hreflang="ko" lang="ko">한국어</a>
+        <a href="duo-zh.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+      </nav>
+      <a class="back-top" href="#top" aria-label="Back to top"><span aria-hidden="true"></span></a>
     </div>
   </footer>
 </body>

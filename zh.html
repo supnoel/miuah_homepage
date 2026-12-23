@@ -77,12 +77,12 @@
   <a class="skip" href="#main">跳至正文</a>
   <header class="header">
     <div class="header-inner shell">
-      <a class="wordmark" href="#top" aria-label="MIUAH 首页"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
-      <nav aria-label="主导航">
-        <a href="#about">品牌</a><a href="#products">产品</a><a href="#fragrance">香气</a><a href="#contact">联系我们</a>
-      </nav>
-      <div class="header-actions">
-        <a class="header-buy" href="#shop">购买渠道</a>
+      <a class="wordmark" href="#top" aria-label="MIUAH 首页"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
+      <button class="menu-toggle" type="button" aria-label="主导航" aria-controls="header-menu" aria-expanded="false"></button>
+      <div class="header-menu" id="header-menu">
+        <nav aria-label="主导航">
+          <a href="#about">品牌</a><a href="#products">产品</a><a href="#fragrance">香气</a><a href="#contact">联系我们</a>
+        </nav>
         <details class="languages">
           <summary aria-label="网站语言">简体中文</summary>
           <div class="language-options"><a href="index.html" hreflang="ja" lang="ja">日本語</a>
@@ -91,8 +91,11 @@
             <a href="zh.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a></div>
         </details>
       </div>
+      <a class="header-buy" href="#shop">购买渠道</a>
     </div>
   </header>
+  <script src="js/header.js" defer></script>
+  <script src="js/shop.js" defer></script>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
@@ -104,16 +107,18 @@
       <a class="button button-primary" href="#products">查看产品</a>
     </div>
     <figure class="hero-figure">
-      <div class="hero-image"><img src="hero.jpg" alt="MIUAH 凯拉露润泽洗发水和护发素" width="545" height="683" fetchpriority="high"></div>
+      <div class="hero-image"><img src="images/keralune_moist/duo-hero.jpg" alt="MIUAH 凯拉露润泽洗发水和护发素" width="1774" height="887" fetchpriority="high"></div>
     </figure>
   </div>
 </section>
 
 <section class="brand" id="about" aria-labelledby="brand-title">
   <div class="brand-inner shell">
+    <p class="label" lang="en">Our Philosophy</p>
     <h2 id="brand-title">为明天的清晨，<br>从今天的护发开始。</h2>
     <p>从清洁头发到细心护理发梢，在忙碌的日常中留出片刻呵护自己。MIUAH 是一个来自日本的护发品牌，让日常护理成为舒心的习惯。</p>
   </div>
+    <img class="brand-photo" src="images/keralune_moist/morning.jpg" width="1983" height="793" loading="lazy" alt="">
 </section>
 
 <section class="products section shell" id="products" aria-labelledby="product-title">
@@ -123,55 +128,7 @@
     <p>从洗发开始护理受损发丝。洗发水与护发素搭配使用，每天两步呵护至发梢。</p>
   </div>
   <div class="product-grid">
-    <article class="product">
-      <div class="product-art"><img data-reveal src="shampoo.jpg" width="434" height="609" alt="400 毫升洗发水" loading="lazy"></div>
-      <div class="product-info">
-        <p class="label">Shampoo · 400mL</p>
-        <h3>洗发水</h3>
-        <p>含角蛋白类护发成分。揉搓起泡后清洁头发和头皮。</p>
-        <details class="product-label">
-      <summary>全成分、使用方法与注意事项</summary>
-      <dl>
-        <dt>使用方法</dt><dd>充分打湿全部头发，取适量均匀涂抹，揉搓至充分起泡后清洗，再彻底冲净。</dd>
-        <dt>全成分</dt><dd><p class="ingredients-note">全成分以日文标示名称列出。</p><p lang="ja">水、コカミドプロピルベタイン、ラウロイルメチルアラニンＮａ、ラウロイルサルコシンＮａ、ココイルグルタミン酸ＴＥＡ、加水分解コラーゲン、加水分解ケラチン（羊毛）、加水分解ケラチン（カシミヤヤギ）、加水分解ウールキューティクルタンパク、ラウルジモニウムヒドロキシプロピル加水分解ケラチン（羊毛）、加水分解シルク、リンゴ酸、ヒアルロン酸Ｎａ、ソルビトール、セラミドＮＧ、ユズ果実エキス、ＰＣＡ－Ｎａ、グリセリン、ＢＧ、ＤＰＧ、ポリクオタニウム－１０、ポリクオタニウム－７、ラウラミドプロピルベタイン、コカミドメチルＭＥＡ、コカミドＭＥＡ、セテアレス－６０ミリスチルグリコール、ＰＰＧ－４セテス－２０、ココイルイセチオン酸Ｎａ、ペンチレングリコール、エタノール、塩化Ｎａ、ＥＤＴＡ－２Ｎａ、フェノキシエタノール、安息香酸Ｎａ、香料</p></dd>
-        <dt>使用注意事项与保存方法</dt><dd><ul><li>请注意皮肤是否有伤口、湿疹等异常。如有异常或本品不适合您的皮肤，请勿使用。</li>
-            <li>使用时或使用部位受到阳光直射后，如出现发红、肿胀、瘙痒、刺激等异常，请停止使用并咨询皮肤科医生。</li>
-            <li>请避免入眼。如不慎入眼，请充分冲洗；若异物感持续，请咨询眼科医生。</li>
-            <li>开封后请尽快用完。</li>
-            <li>请避免极低温、高温、潮湿和阳光直射，并存放在婴幼儿接触不到的地方。</li>
-            <li>内容物可能出现浑浊、沉淀或变色，产品品质不受影响。</li></ul></dd>
-      </dl>
-    </details>
-        <div class="product-stores" role="group" aria-label="洗发水购买渠道"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
-          <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
-          <a href="https://item.rakuten.co.jp/neocosme/miu-km-sh-01-400/">乐天市场</a></div>
-      </div>
-    </article>
-    <article class="product">
-      <div class="product-art"><img data-reveal src="treatment.jpg" width="434" height="609" alt="400 克护发素" loading="lazy"></div>
-      <div class="product-info">
-        <p class="label">Treatment · 400g</p>
-        <h3>护发素</h3>
-        <p>含丝蛋白衍生护发成分，适合护理干燥、梳理不顺的发梢。</p>
-        <details class="product-label">
-      <summary>全成分、使用方法与注意事项</summary>
-      <dl>
-        <dt>使用方法</dt><dd>挤去多余水分，取适量着重涂抹于发丝中段至发梢，并轻柔揉按使其均匀分布。随后冲洗至发丝仍有顺滑感。</dd>
-        <dt>全成分</dt><dd><p class="ingredients-note">全成分以日文标示名称列出。</p><p lang="ja">水、セテアリルアルコール、ジメチコン、ベヘントリモニウムクロリド、イソペンチルジオール、カルボキシメチルシステインリシン、リシンＨＣｌ、レブリン酸、ジマレイン酸プロピレンジアンモニウム、パルミトイルジペプチド－１８、セラミドＮＧ、セテアラミドエチルジエトニウム加水分解コメタンパク、セテアラミドエチルジエトニウムサクシノイル加水分解エンドウタンパク、イソステアロイル加水分解シルク、リンゴ酸、アルギン酸Ｎａ、ソルビトール、ヒマシ油、コメヌカ油、ダイマージリノール酸ダイマージリノレイルビス（ベヘニル／イソステアリル／フィトステリル）、ダイマージリノール酸（フィトステリル／イソステアリル／セチル／ステアリル／ベヘニル）、グリセリン、ＤＰＧ、１，２－ヘキサンジオール、イソステアリン酸、ＰＰＧ－４セテス－２０、ステアリン酸、ＰＥＧ－９０Ｍ、ラウレス－４、ステアルトリモニウムクロリド、ジアルキル（Ｃ１２－１８）ジモニウムクロリド、イソプロパノール、ジメチコノール、アミノプロピルジメチコン、アミノエチルアミノプロピルジメチコン、アモジメチコン、安息香酸Ｎａ、香料、カラメル</p></dd>
-        <dt>使用注意事项与保存方法</dt><dd><ul><li>请注意皮肤是否有伤口、湿疹等异常。如有异常或本品不适合您的皮肤，请勿使用。</li>
-            <li>使用时或使用部位受到阳光直射后，如出现发红、肿胀、瘙痒、刺激等异常，请停止使用并咨询皮肤科医生。</li>
-            <li>请避免入眼。如不慎入眼，请充分冲洗；若异物感持续，请咨询眼科医生。</li>
-            <li>开封后请尽快用完。</li>
-            <li>请避免极低温、高温、潮湿和阳光直射，并存放在婴幼儿接触不到的地方。</li>
-            <li>内容物颜色可能发生变化，产品品质不受影响。</li></ul></dd>
-      </dl>
-    </details>
-        <div class="product-stores" role="group" aria-label="护发素购买渠道"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
-          <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
-          <a href="https://item.rakuten.co.jp/neocosme/miu-km-tr-01-400/">乐天市场</a></div>
-      </div>
-    </article>
-    <article class="product">
+    <article class="product featured-duo">
       <div class="product-art"><img data-reveal src="set.jpg" width="640" height="664" alt="洗发水和护发素各一瓶的套装" loading="lazy"></div>
       <div class="product-info">
         <p class="label">Duo · 400mL + 400g</p>
@@ -182,25 +139,126 @@
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-st-01-400/">乐天市场</a></div>
       </div>
     </article>
+        <article class="product">
+      <div class="product-art"><span class="step" lang="en">01 / Wash</span><img data-reveal src="shampoo.jpg" width="434" height="609" alt="400 毫升洗发水" loading="lazy"></div>
+      <div class="product-info">
+        <p class="label">Shampoo · 400mL</p>
+        <h3>洗发水</h3>
+        <p>含角蛋白类护发成分。揉搓起泡后清洁头发和头皮。</p>
+        <div class="product-stores" role="group" aria-label="洗发水购买渠道"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
+          <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
+          <a href="https://item.rakuten.co.jp/neocosme/miu-km-sh-01-400/">乐天市场</a></div>
+      </div>
+    </article>
+    <article class="product">
+      <div class="product-art"><span class="step" lang="en">02 / Treat</span><img data-reveal src="treatment.jpg" width="434" height="609" alt="400 克护发素" loading="lazy"></div>
+      <div class="product-info">
+        <p class="label">Treatment · 400g</p>
+        <h3>护发素</h3>
+        <p>含丝蛋白衍生护发成分，适合护理干燥、梳理不顺的发梢。</p>
+        <div class="product-stores" role="group" aria-label="护发素购买渠道"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
+          <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
+          <a href="https://item.rakuten.co.jp/neocosme/miu-km-tr-01-400/">乐天市场</a></div>
+      </div>
+    </article>
   </div>
-</section>
+      <div class="product-reference">
+        <details class="product-label">
+          <summary>使用方法</summary>
+          <dl>
+            <div><dt>洗发水</dt><dd>充分打湿全部头发，取适量均匀涂抹，揉搓至充分起泡后清洗，再彻底冲净。</dd></div>
+            <div><dt>护发素</dt><dd>挤去多余水分，取适量着重涂抹于发丝中段至发梢，并轻柔揉按使其均匀分布。随后冲洗至发丝仍有顺滑感。</dd></div>
+          </dl>
+        </details>
+        <details class="product-label">
+          <summary>全成分</summary>
+          <dl>
+            <div><dt>洗发水</dt><dd><p class="ingredients-note">全成分以日文标示名称列出。</p><p lang="ja">水、コカミドプロピルベタイン、ラウロイルメチルアラニンＮａ、ラウロイルサルコシンＮａ、ココイルグルタミン酸ＴＥＡ、加水分解コラーゲン、加水分解ケラチン（羊毛）、加水分解ケラチン（カシミヤヤギ）、加水分解ウールキューティクルタンパク、ラウルジモニウムヒドロキシプロピル加水分解ケラチン（羊毛）、加水分解シルク、リンゴ酸、ヒアルロン酸Ｎａ、ソルビトール、セラミドＮＧ、ユズ果実エキス、ＰＣＡ－Ｎａ、グリセリン、ＢＧ、ＤＰＧ、ポリクオタニウム－１０、ポリクオタニウム－７、ラウラミドプロピルベタイン、コカミドメチルＭＥＡ、コカミドＭＥＡ、セテアレス－６０ミリスチルグリコール、ＰＰＧ－４セテス－２０、ココイルイセチオン酸Ｎａ、ペンチレングリコール、エタノール、塩化Ｎａ、ＥＤＴＡ－２Ｎａ、フェノキシエタノール、安息香酸Ｎａ、香料</p></dd></div>
+            <div><dt>护发素</dt><dd><p class="ingredients-note">全成分以日文标示名称列出。</p><p lang="ja">水、セテアリルアルコール、ジメチコン、ベヘントリモニウムクロリド、イソペンチルジオール、カルボキシメチルシステインリシン、リシンＨＣｌ、レブリン酸、ジマレイン酸プロピレンジアンモニウム、パルミトイルジペプチド－１８、セラミドＮＧ、セテアラミドエチルジエトニウム加水分解コメタンパク、セテアラミドエチルジエトニウムサクシノイル加水分解エンドウタンパク、イソステアロイル加水分解シルク、リンゴ酸、アルギン酸Ｎａ、ソルビトール、ヒマシ油、コメヌカ油、ダイマージリノール酸ダイマージリノレイルビス（ベヘニル／イソステアリル／フィトステリル）、ダイマージリノール酸（フィトステリル／イソステアリル／セチル／ステアリル／ベヘニル）、グリセリン、ＤＰＧ、１，２－ヘキサンジオール、イソステアリン酸、ＰＰＧ－４セテス－２０、ステアリン酸、ＰＥＧ－９０Ｍ、ラウレス－４、ステアルトリモニウムクロリド、ジアルキル（Ｃ１２－１８）ジモニウムクロリド、イソプロパノール、ジメチコノール、アミノプロピルジメチコン、アミノエチルアミノプロピルジメチコン、アモジメチコン、安息香酸Ｎａ、香料、カラメル</p></dd></div>
+          </dl>
+        </details>
+        <details class="product-label">
+          <summary>使用注意事项与保存方法</summary>
+          <dl>
+            <div><dt>洗发水</dt><dd><ul><li>请注意皮肤是否有伤口、湿疹等异常。如有异常或本品不适合您的皮肤，请勿使用。</li>
+            <li>使用时或使用部位受到阳光直射后，如出现发红、肿胀、瘙痒、刺激等异常，请停止使用并咨询皮肤科医生。</li>
+            <li>请避免入眼。如不慎入眼，请充分冲洗；若异物感持续，请咨询眼科医生。</li>
+            <li>开封后请尽快用完。</li>
+            <li>请避免极低温、高温、潮湿和阳光直射，并存放在婴幼儿接触不到的地方。</li>
+            <li>内容物可能出现浑浊、沉淀或变色，产品品质不受影响。</li></ul></dd></div>
+            <div><dt>护发素</dt><dd><ul><li>请注意皮肤是否有伤口、湿疹等异常。如有异常或本品不适合您的皮肤，请勿使用。</li>
+            <li>使用时或使用部位受到阳光直射后，如出现发红、肿胀、瘙痒、刺激等异常，请停止使用并咨询皮肤科医生。</li>
+            <li>请避免入眼。如不慎入眼，请充分冲洗；若异物感持续，请咨询眼科医生。</li>
+            <li>开封后请尽快用完。</li>
+            <li>请避免极低温、高温、潮湿和阳光直射，并存放在婴幼儿接触不到的地方。</li>
+            <li>内容物颜色可能发生变化，产品品质不受影响。</li></ul></dd></div>
+          </dl>
+        </details>
+      </div>
+    </section>
 
-<section class="fragrance" id="fragrance" aria-labelledby="fragrance-title">
-  <div class="fragrance-inner shell">
-    <figure>
-      <img data-reveal src="fragrance.jpg" width="593" height="476" alt="以杏和玫瑰呈现香气的图片" loading="lazy">
-      <figcaption>香气示意图</figcaption>
-    </figure>
-    <div>
-      <p class="label">Fragrance</p><h2 id="fragrance-title">玫瑰果香</h2><p>鲜润果香缓缓过渡到柔和玫瑰香，余韵中萦绕麝香与琥珀香。</p>
-      <dl class="notes">
-        <div><dt>前调</dt><dd>杏、青苹果、梨</dd></div>
-        <div><dt>中调</dt><dd>玫瑰、铃兰、茉莉</dd></div>
-        <div><dt>后调</dt><dd>麝香、鸢尾根、琥珀</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
+    <section class="formula section" id="formula" aria-labelledby="formula-title">
+      <div class="shell">
+        <p class="label" lang="en">Formula &amp; Care</p>
+        <h2 id="formula-title">日常护发，两步完成</h2>
+        <ol class="care-steps">
+          <li>
+            <img src="images/keralune_moist/foam.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
+            <p class="label" lang="en">01 / Shampoo</p>
+            <h3>用泡沫清洁头发和头皮</h3>
+            <p>充分打湿头发，取适量含水解角蛋白的洗发水，揉搓起泡后清洁头发和头皮，再彻底冲净。</p>
+          </li>
+          <li>
+            <img src="images/keralune_moist/cream.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
+            <p class="label" lang="en">02 / Treatment</p>
+            <h3>从发丝中段护理至发梢</h3>
+            <p>挤去多余水分，将含丝源护发成分的护发素轻柔揉按至发丝中段和发梢，冲洗至发丝仍有顺滑感。</p>
+          </li>
+        </ol>
+        <p class="texture-note">泡沫与乳霜图片为 AI 生成的示意图。</p>
+      </div>
+    </section>
+
+<section class="fragrance section" id="fragrance" aria-labelledby="fragrance-title">
+      <div class="shell">
+        <p class="label" lang="en">Fragrance</p>
+        <h2 id="fragrance-title">玫瑰果香</h2>
+        <p>鲜润果香缓缓过渡到柔和玫瑰香，余韵中萦绕麝香与琥珀香。</p>
+        <dl class="notes">
+          <div class="note">
+            <dt>
+              <button type="button" aria-controls="scent-0" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/apricot-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">前调</span>
+              </button>
+            </dt>
+            <dd class="note-list">杏、青苹果、梨</dd>
+            <dd class="note-story" id="scent-0"><span>柔甜的杏香率先展开，青苹果的微酸与梨的清甜交织，带来清新水润的果香。</span></dd>
+          </div>
+          <div class="note">
+            <dt>
+              <button type="button" aria-controls="scent-1" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/rose-web.jpg" width="1500" height="1000" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">中调</span>
+              </button>
+            </dt>
+            <dd class="note-list">玫瑰、铃兰、茉莉</dd>
+            <dd class="note-story" id="scent-1"><span>果香渐淡，柔和的玫瑰香随之绽放。铃兰的清新与茉莉的甜香为花香增添层次。</span></dd>
+          </div>
+          <div class="note">
+            <dt>
+              <button type="button" aria-controls="scent-2" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/musk-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">后调</span>
+              </button>
+            </dt>
+            <dd class="note-list">麝香、鸢尾根、琥珀</dd>
+            <dd class="note-story" id="scent-2"><span>花香渐远，柔和的麝香与鸢尾根的粉质香气相融，留下温暖的琥珀余韵。</span></dd>
+          </div>
+        </dl>
+        <script src="js/fragrance.js" defer></script>
+      </div>
+    </section>
 
 <section class="shop section shell" id="shop" aria-labelledby="shop-title">
   <div class="section-heading">
@@ -259,7 +317,7 @@ if ('IntersectionObserver' in window && 'animate' in Element.prototype && !motio
   <footer class="footer" id="contact" aria-labelledby="contact-title">
     <div class="footer-inner shell">
       <div class="footer-brand">
-        <a class="wordmark" href="#top" aria-label="MIUAH 首页"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
+        <a class="wordmark" href="#top" aria-label="MIUAH 首页"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
         <p>运营方　TYCHE 合同会社</p>
       </div>
       <div class="footer-contact">
@@ -272,12 +330,26 @@ if ('IntersectionObserver' in window && 'animate' in Element.prototype && !motio
       </div>
       <div class="footer-social">
         <h2>社交媒体</h2>
-        <ul class="social-list"><li><a class="social-item" href="https://www.instagram.com/miuah_official/"><img src="instagram.svg" alt="" width="20" height="20"><span>Instagram</span></a></li>
-          <li><span class="social-item social-pending"><img src="x.svg" alt="" width="20" height="20"><span>X</span><small>链接准备中</small></span></li>
-          <li><span class="social-item social-pending"><img src="youtube.svg" alt="" width="20" height="20"><span>YouTube</span><small>链接准备中</small></span></li>
-          <li><span class="social-item social-pending"><img src="tiktok.svg" alt="" width="20" height="20"><span>TikTok</span><small>链接准备中</small></span></li>
-          <li><span class="social-item social-pending"><img src="threads.svg" alt="" width="20" height="20"><span>Threads</span><small>链接准备中</small></span></li></ul>
+        <a class="social-item" href="https://www.instagram.com/miuah_official/"><img src="instagram.svg" alt="" width="20" height="20"><span>Instagram</span></a>
+        <details class="social-upcoming">
+          <summary>链接准备中</summary>
+          <ul class="social-list">
+            <li><span class="social-item social-pending"><img src="x.svg" alt="" width="20" height="20"><span>X</span></span></li>
+            <li><span class="social-item social-pending"><img src="youtube.svg" alt="" width="20" height="20"><span>YouTube</span></span></li>
+            <li><span class="social-item social-pending"><img src="tiktok.svg" alt="" width="20" height="20"><span>TikTok</span></span></li>
+            <li><span class="social-item social-pending"><img src="threads.svg" alt="" width="20" height="20"><span>Threads</span></span></li>
+          </ul>
+        </details>
       </div>
+    </div>
+    <div class="footer-bottom shell">
+      <nav class="footer-languages" aria-label="网站语言">
+        <a href="index.html" hreflang="ja" lang="ja">日本語</a>
+        <a href="en.html" hreflang="en" lang="en">English</a>
+        <a href="ko.html" hreflang="ko" lang="ko">한국어</a>
+        <a href="zh.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a>
+      </nav>
+      <a class="back-top" href="#top" aria-label="返回顶部"><span aria-hidden="true"></span></a>
     </div>
   </footer>
 </body>

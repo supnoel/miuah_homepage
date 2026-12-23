@@ -77,12 +77,12 @@
   <a class="skip" href="#main">본문 바로가기</a>
   <header class="header">
     <div class="header-inner shell">
-      <a class="wordmark" href="#top" aria-label="MIUAH 홈"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
-      <nav aria-label="주 메뉴">
-        <a href="#about">브랜드</a><a href="#products">제품</a><a href="#fragrance">향기</a><a href="#contact">문의</a>
-      </nav>
-      <div class="header-actions">
-        <a class="header-buy" href="#shop">구매처</a>
+      <a class="wordmark" href="#top" aria-label="MIUAH 홈"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
+      <button class="menu-toggle" type="button" aria-label="주 메뉴" aria-controls="header-menu" aria-expanded="false"></button>
+      <div class="header-menu" id="header-menu">
+        <nav aria-label="주 메뉴">
+          <a href="#about">브랜드</a><a href="#products">제품</a><a href="#fragrance">향기</a><a href="#contact">문의</a>
+        </nav>
         <details class="languages">
           <summary aria-label="사이트 언어">한국어</summary>
           <div class="language-options"><a href="index.html" hreflang="ja" lang="ja">日本語</a>
@@ -91,8 +91,11 @@
             <a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div>
         </details>
       </div>
+      <a class="header-buy" href="#shop">구매처</a>
     </div>
   </header>
+  <script src="js/header.js" defer></script>
+  <script src="js/shop.js" defer></script>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
@@ -104,16 +107,18 @@
       <a class="button button-primary" href="#products">제품 보기</a>
     </div>
     <figure class="hero-figure">
-      <div class="hero-image"><img src="hero.jpg" alt="MIUAH 케라룬 모이스트 샴푸와 트리트먼트" width="545" height="683" fetchpriority="high"></div>
+      <div class="hero-image"><img src="images/keralune_moist/duo-hero.jpg" alt="MIUAH 케라룬 모이스트 샴푸와 트리트먼트" width="1774" height="887" fetchpriority="high"></div>
     </figure>
   </div>
 </section>
 
 <section class="brand" id="about" aria-labelledby="brand-title">
   <div class="brand-inner shell">
+    <p class="label" lang="en">Our Philosophy</p>
     <h2 id="brand-title">내일 아침을 생각하며,<br>오늘의 헤어 케어를.</h2>
     <p>머리를 감고 모발 끝까지 차분히 관리하는 시간. MIUAH는 바쁜 일상 속 헤어 케어를 기분 좋은 습관으로 만드는 일본 헤어 케어 브랜드입니다.</p>
   </div>
+    <img class="brand-photo" src="images/keralune_moist/morning.jpg" width="1983" height="793" loading="lazy" alt="">
 </section>
 
 <section class="products section shell" id="products" aria-labelledby="product-title">
@@ -123,55 +128,7 @@
     <p>샴푸부터 시작하는 손상 모발 케어. 샴푸와 트리트먼트로 모발 끝까지 관리하는 매일의 2단계 루틴입니다.</p>
   </div>
   <div class="product-grid">
-    <article class="product">
-      <div class="product-art"><img data-reveal src="shampoo.jpg" width="434" height="609" alt="샴푸 400mL 용기" loading="lazy"></div>
-      <div class="product-info">
-        <p class="label">Shampoo · 400mL</p>
-        <h3>샴푸</h3>
-        <p>케라틴 계열의 모발 보수 성분을 함유했습니다. 거품을 내어 모발과 두피를 씻어 주세요.</p>
-        <details class="product-label">
-      <summary>전성분·사용법·주의사항</summary>
-      <dl>
-        <dt>사용법</dt><dd>모발 전체를 충분히 적신 후 적당량을 고루 바르고 거품을 충분히 내어 감은 뒤, 깨끗이 헹궈 주세요.</dd>
-        <dt>전성분</dt><dd><p class="ingredients-note">전성분은 일본어 표시 명칭으로 기재했습니다.</p><p lang="ja">水、コカミドプロピルベタイン、ラウロイルメチルアラニンＮａ、ラウロイルサルコシンＮａ、ココイルグルタミン酸ＴＥＡ、加水分解コラーゲン、加水分解ケラチン（羊毛）、加水分解ケラチン（カシミヤヤギ）、加水分解ウールキューティクルタンパク、ラウルジモニウムヒドロキシプロピル加水分解ケラチン（羊毛）、加水分解シルク、リンゴ酸、ヒアルロン酸Ｎａ、ソルビトール、セラミドＮＧ、ユズ果実エキス、ＰＣＡ－Ｎａ、グリセリン、ＢＧ、ＤＰＧ、ポリクオタニウム－１０、ポリクオタニウム－７、ラウラミドプロピルベタイン、コカミドメチルＭＥＡ、コカミドＭＥＡ、セテアレス－６０ミリスチルグリコール、ＰＰＧ－４セテス－２０、ココイルイセチオン酸Ｎａ、ペンチレングリコール、エタノール、塩化Ｎａ、ＥＤＴＡ－２Ｎａ、フェノキシエタノール、安息香酸Ｎａ、香料</p></dd>
-        <dt>사용 시 주의사항 및 보관 방법</dt><dd><ul><li>피부에 상처나 습진 등 이상이 없는지 확인하고, 이상이 있거나 제품이 피부에 맞지 않을 때는 사용하지 마세요.</li>
-            <li>사용 중 또는 사용 부위가 직사광선에 노출된 후 붉어짐, 부기, 가려움, 자극 등의 이상이 나타나면 사용을 중단하고 피부과 전문의와 상담하세요.</li>
-            <li>눈에 들어가지 않도록 주의하세요. 눈에 들어간 경우 충분히 씻어 내고, 이물감이 계속되면 안과 전문의와 상담하세요.</li>
-            <li>개봉 후에는 가급적 빨리 사용을 마쳐 주세요.</li>
-            <li>극도로 낮거나 높은 온도, 습기가 많은 곳과 직사광선을 피하고 영유아의 손이 닿지 않는 곳에 보관하세요.</li>
-            <li>내용물이 탁해지거나 침전 또는 변색이 생길 수 있으나 품질에는 문제가 없습니다.</li></ul></dd>
-      </dl>
-    </details>
-        <div class="product-stores" role="group" aria-label="샴푸 구매처"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
-          <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
-          <a href="https://item.rakuten.co.jp/neocosme/miu-km-sh-01-400/">라쿠텐</a></div>
-      </div>
-    </article>
-    <article class="product">
-      <div class="product-art"><img data-reveal src="treatment.jpg" width="434" height="609" alt="트리트먼트 400g 용기" loading="lazy"></div>
-      <div class="product-info">
-        <p class="label">Treatment · 400g</p>
-        <h3>트리트먼트</h3>
-        <p>실크 유래 모발 보수 성분을 함유했습니다. 건조하고 빗질이 어려운 모발 끝을 관리해 주세요.</p>
-        <details class="product-label">
-      <summary>전성분·사용법·주의사항</summary>
-      <dl>
-        <dt>사용법</dt><dd>물기를 제거한 뒤 적당량을 모발 중간부터 끝을 중심으로 부드럽게 주무르듯 고루 발라 주세요. 그다음 모발에 매끄러운 느낌이 남을 정도로 헹궈 주세요.</dd>
-        <dt>전성분</dt><dd><p class="ingredients-note">전성분은 일본어 표시 명칭으로 기재했습니다.</p><p lang="ja">水、セテアリルアルコール、ジメチコン、ベヘントリモニウムクロリド、イソペンチルジオール、カルボキシメチルシステインリシン、リシンＨＣｌ、レブリン酸、ジマレイン酸プロピレンジアンモニウム、パルミトイルジペプチド－１８、セラミドＮＧ、セテアラミドエチルジエトニウム加水分解コメタンパク、セテアラミドエチルジエトニウムサクシノイル加水分解エンドウタンパク、イソステアロイル加水分解シルク、リンゴ酸、アルギン酸Ｎａ、ソルビトール、ヒマシ油、コメヌカ油、ダイマージリノール酸ダイマージリノレイルビス（ベヘニル／イソステアリル／フィトステリル）、ダイマージリノール酸（フィトステリル／イソステアリル／セチル／ステアリル／ベヘニル）、グリセリン、ＤＰＧ、１，２－ヘキサンジオール、イソステアリン酸、ＰＰＧ－４セテス－２０、ステアリン酸、ＰＥＧ－９０Ｍ、ラウレス－４、ステアルトリモニウムクロリド、ジアルキル（Ｃ１２－１８）ジモニウムクロリド、イソプロパノール、ジメチコノール、アミノプロピルジメチコン、アミノエチルアミノプロピルジメチコン、アモジメチコン、安息香酸Ｎａ、香料、カラメル</p></dd>
-        <dt>사용 시 주의사항 및 보관 방법</dt><dd><ul><li>피부에 상처나 습진 등 이상이 없는지 확인하고, 이상이 있거나 제품이 피부에 맞지 않을 때는 사용하지 마세요.</li>
-            <li>사용 중 또는 사용 부위가 직사광선에 노출된 후 붉어짐, 부기, 가려움, 자극 등의 이상이 나타나면 사용을 중단하고 피부과 전문의와 상담하세요.</li>
-            <li>눈에 들어가지 않도록 주의하세요. 눈에 들어간 경우 충분히 씻어 내고, 이물감이 계속되면 안과 전문의와 상담하세요.</li>
-            <li>개봉 후에는 가급적 빨리 사용을 마쳐 주세요.</li>
-            <li>극도로 낮거나 높은 온도, 습기가 많은 곳과 직사광선을 피하고 영유아의 손이 닿지 않는 곳에 보관하세요.</li>
-            <li>내용물의 색이 변할 수 있으나 품질에는 문제가 없습니다.</li></ul></dd>
-      </dl>
-    </details>
-        <div class="product-stores" role="group" aria-label="트리트먼트 구매처"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
-          <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
-          <a href="https://item.rakuten.co.jp/neocosme/miu-km-tr-01-400/">라쿠텐</a></div>
-      </div>
-    </article>
-    <article class="product">
+    <article class="product featured-duo">
       <div class="product-art"><img data-reveal src="set.jpg" width="640" height="664" alt="샴푸와 트리트먼트 각 1개입 세트" loading="lazy"></div>
       <div class="product-info">
         <p class="label">Duo · 400mL + 400g</p>
@@ -182,25 +139,126 @@
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-st-01-400/">라쿠텐</a></div>
       </div>
     </article>
+        <article class="product">
+      <div class="product-art"><span class="step" lang="en">01 / Wash</span><img data-reveal src="shampoo.jpg" width="434" height="609" alt="샴푸 400mL 용기" loading="lazy"></div>
+      <div class="product-info">
+        <p class="label">Shampoo · 400mL</p>
+        <h3>샴푸</h3>
+        <p>케라틴 계열의 모발 보수 성분을 함유했습니다. 거품을 내어 모발과 두피를 씻어 주세요.</p>
+        <div class="product-stores" role="group" aria-label="샴푸 구매처"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
+          <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
+          <a href="https://item.rakuten.co.jp/neocosme/miu-km-sh-01-400/">라쿠텐</a></div>
+      </div>
+    </article>
+    <article class="product">
+      <div class="product-art"><span class="step" lang="en">02 / Treat</span><img data-reveal src="treatment.jpg" width="434" height="609" alt="트리트먼트 400g 용기" loading="lazy"></div>
+      <div class="product-info">
+        <p class="label">Treatment · 400g</p>
+        <h3>트리트먼트</h3>
+        <p>실크 유래 모발 보수 성분을 함유했습니다. 건조하고 빗질이 어려운 모발 끝을 관리해 주세요.</p>
+        <div class="product-stores" role="group" aria-label="트리트먼트 구매처"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
+          <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
+          <a href="https://item.rakuten.co.jp/neocosme/miu-km-tr-01-400/">라쿠텐</a></div>
+      </div>
+    </article>
   </div>
-</section>
+      <div class="product-reference">
+        <details class="product-label">
+          <summary>사용법</summary>
+          <dl>
+            <div><dt>샴푸</dt><dd>모발 전체를 충분히 적신 후 적당량을 고루 바르고 거품을 충분히 내어 감은 뒤, 깨끗이 헹궈 주세요.</dd></div>
+            <div><dt>트리트먼트</dt><dd>물기를 제거한 뒤 적당량을 모발 중간부터 끝을 중심으로 부드럽게 주무르듯 고루 발라 주세요. 그다음 모발에 매끄러운 느낌이 남을 정도로 헹궈 주세요.</dd></div>
+          </dl>
+        </details>
+        <details class="product-label">
+          <summary>전성분</summary>
+          <dl>
+            <div><dt>샴푸</dt><dd><p class="ingredients-note">전성분은 일본어 표시 명칭으로 기재했습니다.</p><p lang="ja">水、コカミドプロピルベタイン、ラウロイルメチルアラニンＮａ、ラウロイルサルコシンＮａ、ココイルグルタミン酸ＴＥＡ、加水分解コラーゲン、加水分解ケラチン（羊毛）、加水分解ケラチン（カシミヤヤギ）、加水分解ウールキューティクルタンパク、ラウルジモニウムヒドロキシプロピル加水分解ケラチン（羊毛）、加水分解シルク、リンゴ酸、ヒアルロン酸Ｎａ、ソルビトール、セラミドＮＧ、ユズ果実エキス、ＰＣＡ－Ｎａ、グリセリン、ＢＧ、ＤＰＧ、ポリクオタニウム－１０、ポリクオタニウム－７、ラウラミドプロピルベタイン、コカミドメチルＭＥＡ、コカミドＭＥＡ、セテアレス－６０ミリスチルグリコール、ＰＰＧ－４セテス－２０、ココイルイセチオン酸Ｎａ、ペンチレングリコール、エタノール、塩化Ｎａ、ＥＤＴＡ－２Ｎａ、フェノキシエタノール、安息香酸Ｎａ、香料</p></dd></div>
+            <div><dt>트리트먼트</dt><dd><p class="ingredients-note">전성분은 일본어 표시 명칭으로 기재했습니다.</p><p lang="ja">水、セテアリルアルコール、ジメチコン、ベヘントリモニウムクロリド、イソペンチルジオール、カルボキシメチルシステインリシン、リシンＨＣｌ、レブリン酸、ジマレイン酸プロピレンジアンモニウム、パルミトイルジペプチド－１８、セラミドＮＧ、セテアラミドエチルジエトニウム加水分解コメタンパク、セテアラミドエチルジエトニウムサクシノイル加水分解エンドウタンパク、イソステアロイル加水分解シルク、リンゴ酸、アルギン酸Ｎａ、ソルビトール、ヒマシ油、コメヌカ油、ダイマージリノール酸ダイマージリノレイルビス（ベヘニル／イソステアリル／フィトステリル）、ダイマージリノール酸（フィトステリル／イソステアリル／セチル／ステアリル／ベヘニル）、グリセリン、ＤＰＧ、１，２－ヘキサンジオール、イソステアリン酸、ＰＰＧ－４セテス－２０、ステアリン酸、ＰＥＧ－９０Ｍ、ラウレス－４、ステアルトリモニウムクロリド、ジアルキル（Ｃ１２－１８）ジモニウムクロリド、イソプロパノール、ジメチコノール、アミノプロピルジメチコン、アミノエチルアミノプロピルジメチコン、アモジメチコン、安息香酸Ｎａ、香料、カラメル</p></dd></div>
+          </dl>
+        </details>
+        <details class="product-label">
+          <summary>사용 시 주의사항 및 보관 방법</summary>
+          <dl>
+            <div><dt>샴푸</dt><dd><ul><li>피부에 상처나 습진 등 이상이 없는지 확인하고, 이상이 있거나 제품이 피부에 맞지 않을 때는 사용하지 마세요.</li>
+            <li>사용 중 또는 사용 부위가 직사광선에 노출된 후 붉어짐, 부기, 가려움, 자극 등의 이상이 나타나면 사용을 중단하고 피부과 전문의와 상담하세요.</li>
+            <li>눈에 들어가지 않도록 주의하세요. 눈에 들어간 경우 충분히 씻어 내고, 이물감이 계속되면 안과 전문의와 상담하세요.</li>
+            <li>개봉 후에는 가급적 빨리 사용을 마쳐 주세요.</li>
+            <li>극도로 낮거나 높은 온도, 습기가 많은 곳과 직사광선을 피하고 영유아의 손이 닿지 않는 곳에 보관하세요.</li>
+            <li>내용물이 탁해지거나 침전 또는 변색이 생길 수 있으나 품질에는 문제가 없습니다.</li></ul></dd></div>
+            <div><dt>트리트먼트</dt><dd><ul><li>피부에 상처나 습진 등 이상이 없는지 확인하고, 이상이 있거나 제품이 피부에 맞지 않을 때는 사용하지 마세요.</li>
+            <li>사용 중 또는 사용 부위가 직사광선에 노출된 후 붉어짐, 부기, 가려움, 자극 등의 이상이 나타나면 사용을 중단하고 피부과 전문의와 상담하세요.</li>
+            <li>눈에 들어가지 않도록 주의하세요. 눈에 들어간 경우 충분히 씻어 내고, 이물감이 계속되면 안과 전문의와 상담하세요.</li>
+            <li>개봉 후에는 가급적 빨리 사용을 마쳐 주세요.</li>
+            <li>극도로 낮거나 높은 온도, 습기가 많은 곳과 직사광선을 피하고 영유아의 손이 닿지 않는 곳에 보관하세요.</li>
+            <li>내용물의 색이 변할 수 있으나 품질에는 문제가 없습니다.</li></ul></dd></div>
+          </dl>
+        </details>
+      </div>
+    </section>
 
-<section class="fragrance" id="fragrance" aria-labelledby="fragrance-title">
-  <div class="fragrance-inner shell">
-    <figure>
-      <img data-reveal src="fragrance.jpg" width="593" height="476" alt="살구와 장미 향을 표현한 이미지" loading="lazy">
-      <figcaption>향 이미지</figcaption>
-    </figure>
-    <div>
-      <p class="label">Fragrance</p><h2 id="fragrance-title">로즈 프루티 향</h2><p>싱그러운 과일 향에 부드러운 장미가 이어지고 머스크와 앰버의 잔향이 남습니다.</p>
-      <dl class="notes">
-        <div><dt>탑 노트</dt><dd>살구, 풋사과, 배</dd></div>
-        <div><dt>미들 노트</dt><dd>장미, 은방울꽃, 재스민</dd></div>
-        <div><dt>베이스 노트</dt><dd>머스크, 오리스, 앰버</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
+    <section class="formula section" id="formula" aria-labelledby="formula-title">
+      <div class="shell">
+        <p class="label" lang="en">Formula &amp; Care</p>
+        <h2 id="formula-title">두 단계로 완성하는 데일리 헤어 케어</h2>
+        <ol class="care-steps">
+          <li>
+            <img src="images/keralune_moist/foam.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
+            <p class="label" lang="en">01 / Shampoo</p>
+            <h3>거품으로 두피와 모발 씻기</h3>
+            <p>모발 전체를 충분히 적신 뒤 가수분해 케라틴을 함유한 샴푸를 적당량 덜어 주세요. 거품을 내어 두피와 모발을 씻고 충분히 헹궈 주세요.</p>
+          </li>
+          <li>
+            <img src="images/keralune_moist/cream.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
+            <p class="label" lang="en">02 / Treatment</p>
+            <h3>모발 중간부터 끝까지 부드럽게</h3>
+            <p>물기를 가볍게 짠 뒤 실크 유래 성분이 들어 있는 트리트먼트를 모발 중간부터 끝까지 부드럽게 주물러 발라 주세요. 매끄러운 느낌이 남을 정도로 헹궈 주세요.</p>
+          </li>
+        </ol>
+        <p class="texture-note">거품과 크림은 AI로 제작한 제형 예시 이미지입니다.</p>
+      </div>
+    </section>
+
+<section class="fragrance section" id="fragrance" aria-labelledby="fragrance-title">
+      <div class="shell">
+        <p class="label" lang="en">Fragrance</p>
+        <h2 id="fragrance-title">로즈 프루티 향</h2>
+        <p>싱그러운 과일 향에 부드러운 장미가 이어지고 머스크와 앰버의 잔향이 남습니다.</p>
+        <dl class="notes">
+          <div class="note">
+            <dt>
+              <button type="button" aria-controls="scent-0" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/apricot-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">탑 노트</span>
+              </button>
+            </dt>
+            <dd class="note-list">살구, 풋사과, 배</dd>
+            <dd class="note-story" id="scent-0"><span>살구의 부드러운 단맛에 풋사과의 산뜻한 새콤함과 배의 시원한 향이 더해져요.</span></dd>
+          </div>
+          <div class="note">
+            <dt>
+              <button type="button" aria-controls="scent-1" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/rose-web.jpg" width="1500" height="1000" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">미들 노트</span>
+              </button>
+            </dt>
+            <dd class="note-list">장미, 은방울꽃, 재스민</dd>
+            <dd class="note-story" id="scent-1"><span>과일 향이 잦아들면 장미 향이 부드럽게 피어납니다. 은방울꽃의 맑은 향과 재스민의 달콤함이 장미를 감싸요.</span></dd>
+          </div>
+          <div class="note">
+            <dt>
+              <button type="button" aria-controls="scent-2" aria-expanded="true">
+                <span class="note-photo"><img src="images/fragrance/musk-web.jpg" width="1050" height="700" alt="" loading="lazy" decoding="async"></span>
+                <span class="note-name">베이스 노트</span>
+              </button>
+            </dt>
+            <dd class="note-list">머스크, 오리스, 앰버</dd>
+            <dd class="note-story" id="scent-2"><span>꽃향기가 가라앉으면 포근한 머스크와 파우더리한 오리스가 어우러지고, 앰버의 따뜻한 잔향이 남아요.</span></dd>
+          </div>
+        </dl>
+        <script src="js/fragrance.js" defer></script>
+      </div>
+    </section>
 
 <section class="shop section shell" id="shop" aria-labelledby="shop-title">
   <div class="section-heading">
@@ -259,7 +317,7 @@ if ('IntersectionObserver' in window && 'animate' in Element.prototype && !motio
   <footer class="footer" id="contact" aria-labelledby="contact-title">
     <div class="footer-inner shell">
       <div class="footer-brand">
-        <a class="wordmark" href="#top" aria-label="MIUAH 홈"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
+        <a class="wordmark" href="#top" aria-label="MIUAH 홈"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
         <p>운영　TYCHE 합동회사</p>
       </div>
       <div class="footer-contact">
@@ -272,12 +330,26 @@ if ('IntersectionObserver' in window && 'animate' in Element.prototype && !motio
       </div>
       <div class="footer-social">
         <h2>소셜 미디어</h2>
-        <ul class="social-list"><li><a class="social-item" href="https://www.instagram.com/miuah_official/"><img src="instagram.svg" alt="" width="20" height="20"><span>Instagram</span></a></li>
-          <li><span class="social-item social-pending"><img src="x.svg" alt="" width="20" height="20"><span>X</span><small>링크 준비 중</small></span></li>
-          <li><span class="social-item social-pending"><img src="youtube.svg" alt="" width="20" height="20"><span>YouTube</span><small>링크 준비 중</small></span></li>
-          <li><span class="social-item social-pending"><img src="tiktok.svg" alt="" width="20" height="20"><span>TikTok</span><small>링크 준비 중</small></span></li>
-          <li><span class="social-item social-pending"><img src="threads.svg" alt="" width="20" height="20"><span>Threads</span><small>링크 준비 중</small></span></li></ul>
+        <a class="social-item" href="https://www.instagram.com/miuah_official/"><img src="instagram.svg" alt="" width="20" height="20"><span>Instagram</span></a>
+        <details class="social-upcoming">
+          <summary>링크 준비 중</summary>
+          <ul class="social-list">
+            <li><span class="social-item social-pending"><img src="x.svg" alt="" width="20" height="20"><span>X</span></span></li>
+            <li><span class="social-item social-pending"><img src="youtube.svg" alt="" width="20" height="20"><span>YouTube</span></span></li>
+            <li><span class="social-item social-pending"><img src="tiktok.svg" alt="" width="20" height="20"><span>TikTok</span></span></li>
+            <li><span class="social-item social-pending"><img src="threads.svg" alt="" width="20" height="20"><span>Threads</span></span></li>
+          </ul>
+        </details>
       </div>
+    </div>
+    <div class="footer-bottom shell">
+      <nav class="footer-languages" aria-label="사이트 언어">
+        <a href="index.html" hreflang="ja" lang="ja">日本語</a>
+        <a href="en.html" hreflang="en" lang="en">English</a>
+        <a href="ko.html" hreflang="ko" lang="ko" aria-current="page">한국어</a>
+        <a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+      </nav>
+      <a class="back-top" href="#top" aria-label="맨 위로"><span aria-hidden="true"></span></a>
     </div>
   </footer>
 </body>

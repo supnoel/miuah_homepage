@@ -44,12 +44,12 @@
   <a class="skip" href="#main">跳至正文</a>
   <header class="header">
     <div class="header-inner shell">
-      <a class="wordmark" href="zh.html#top" aria-label="MIUAH 首页"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
-      <nav aria-label="主导航">
-        <a href="zh.html#about">品牌</a><a href="zh.html#products">产品</a><a href="zh.html#fragrance">香气</a><a href="#contact">联系我们</a>
-      </nav>
-      <div class="header-actions">
-        <a class="header-buy" href="#shop">购买渠道</a>
+      <a class="wordmark" href="zh.html#top" aria-label="MIUAH 首页"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
+      <button class="menu-toggle" type="button" aria-label="主导航" aria-controls="header-menu" aria-expanded="false"></button>
+      <div class="header-menu" id="header-menu">
+        <nav aria-label="主导航">
+          <a href="zh.html#about">品牌</a><a href="zh.html#products">产品</a><a href="zh.html#fragrance">香气</a><a href="#contact">联系我们</a>
+        </nav>
         <details class="languages">
           <summary aria-label="网站语言">简体中文</summary>
           <div class="language-options"><a href="duo.html" hreflang="ja" lang="ja">日本語</a>
@@ -58,8 +58,10 @@
             <a href="duo-zh.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a></div>
         </details>
       </div>
+      <a class="header-buy" href="#shop">购买渠道</a>
     </div>
   </header>
+  <script src="js/header.js" defer></script>
 
   <main id="main">
     <section class="duo section shell" aria-labelledby="duo-title">
@@ -76,32 +78,37 @@
   </div>
   <section class="duo-labels" aria-labelledby="duo-labels-title">
     <h2 id="duo-labels-title">全成分、使用方法与注意事项</h2>
-    <details class="product-label">
-      <summary>洗发水</summary>
-      <dl>
-        <dt>使用方法</dt><dd>充分打湿全部头发，取适量均匀涂抹，揉搓至充分起泡后清洗，再彻底冲净。</dd>
-        <dt>全成分</dt><dd><p class="ingredients-note">全成分以日文标示名称列出。</p><p lang="ja">水、コカミドプロピルベタイン、ラウロイルメチルアラニンＮａ、ラウロイルサルコシンＮａ、ココイルグルタミン酸ＴＥＡ、加水分解コラーゲン、加水分解ケラチン（羊毛）、加水分解ケラチン（カシミヤヤギ）、加水分解ウールキューティクルタンパク、ラウルジモニウムヒドロキシプロピル加水分解ケラチン（羊毛）、加水分解シルク、リンゴ酸、ヒアルロン酸Ｎａ、ソルビトール、セラミドＮＧ、ユズ果実エキス、ＰＣＡ－Ｎａ、グリセリン、ＢＧ、ＤＰＧ、ポリクオタニウム－１０、ポリクオタニウム－７、ラウラミドプロピルベタイン、コカミドメチルＭＥＡ、コカミドＭＥＡ、セテアレス－６０ミリスチルグリコール、ＰＰＧ－４セテス－２０、ココイルイセチオン酸Ｎａ、ペンチレングリコール、エタノール、塩化Ｎａ、ＥＤＴＡ－２Ｎａ、フェノキシエタノール、安息香酸Ｎａ、香料</p></dd>
-        <dt>使用注意事项与保存方法</dt><dd><ul><li>请注意皮肤是否有伤口、湿疹等异常。如有异常或本品不适合您的皮肤，请勿使用。</li>
+        <details class="product-label">
+          <summary>使用方法</summary>
+          <dl>
+            <div><dt>洗发水</dt><dd>充分打湿全部头发，取适量均匀涂抹，揉搓至充分起泡后清洗，再彻底冲净。</dd></div>
+            <div><dt>护发素</dt><dd>挤去多余水分，取适量着重涂抹于发丝中段至发梢，并轻柔揉按使其均匀分布。随后冲洗至发丝仍有顺滑感。</dd></div>
+          </dl>
+        </details>
+        <details class="product-label">
+          <summary>全成分</summary>
+          <dl>
+            <div><dt>洗发水</dt><dd><p class="ingredients-note">全成分以日文标示名称列出。</p><p lang="ja">水、コカミドプロピルベタイン、ラウロイルメチルアラニンＮａ、ラウロイルサルコシンＮａ、ココイルグルタミン酸ＴＥＡ、加水分解コラーゲン、加水分解ケラチン（羊毛）、加水分解ケラチン（カシミヤヤギ）、加水分解ウールキューティクルタンパク、ラウルジモニウムヒドロキシプロピル加水分解ケラチン（羊毛）、加水分解シルク、リンゴ酸、ヒアルロン酸Ｎａ、ソルビトール、セラミドＮＧ、ユズ果実エキス、ＰＣＡ－Ｎａ、グリセリン、ＢＧ、ＤＰＧ、ポリクオタニウム－１０、ポリクオタニウム－７、ラウラミドプロピルベタイン、コカミドメチルＭＥＡ、コカミドＭＥＡ、セテアレス－６０ミリスチルグリコール、ＰＰＧ－４セテス－２０、ココイルイセチオン酸Ｎａ、ペンチレングリコール、エタノール、塩化Ｎａ、ＥＤＴＡ－２Ｎａ、フェノキシエタノール、安息香酸Ｎａ、香料</p></dd></div>
+            <div><dt>护发素</dt><dd><p class="ingredients-note">全成分以日文标示名称列出。</p><p lang="ja">水、セテアリルアルコール、ジメチコン、ベヘントリモニウムクロリド、イソペンチルジオール、カルボキシメチルシステインリシン、リシンＨＣｌ、レブリン酸、ジマレイン酸プロピレンジアンモニウム、パルミトイルジペプチド－１８、セラミドＮＧ、セテアラミドエチルジエトニウム加水分解コメタンパク、セテアラミドエチルジエトニウムサクシノイル加水分解エンドウタンパク、イソステアロイル加水分解シルク、リンゴ酸、アルギン酸Ｎａ、ソルビトール、ヒマシ油、コメヌカ油、ダイマージリノール酸ダイマージリノレイルビス（ベヘニル／イソステアリル／フィトステリル）、ダイマージリノール酸（フィトステリル／イソステアリル／セチル／ステアリル／ベヘニル）、グリセリン、ＤＰＧ、１，２－ヘキサンジオール、イソステアリン酸、ＰＰＧ－４セテス－２０、ステアリン酸、ＰＥＧ－９０Ｍ、ラウレス－４、ステアルトリモニウムクロリド、ジアルキル（Ｃ１２－１８）ジモニウムクロリド、イソプロパノール、ジメチコノール、アミノプロピルジメチコン、アミノエチルアミノプロピルジメチコン、アモジメチコン、安息香酸Ｎａ、香料、カラメル</p></dd></div>
+          </dl>
+        </details>
+        <details class="product-label">
+          <summary>使用注意事项与保存方法</summary>
+          <dl>
+            <div><dt>洗发水</dt><dd><ul><li>请注意皮肤是否有伤口、湿疹等异常。如有异常或本品不适合您的皮肤，请勿使用。</li>
             <li>使用时或使用部位受到阳光直射后，如出现发红、肿胀、瘙痒、刺激等异常，请停止使用并咨询皮肤科医生。</li>
             <li>请避免入眼。如不慎入眼，请充分冲洗；若异物感持续，请咨询眼科医生。</li>
             <li>开封后请尽快用完。</li>
             <li>请避免极低温、高温、潮湿和阳光直射，并存放在婴幼儿接触不到的地方。</li>
-            <li>内容物可能出现浑浊、沉淀或变色，产品品质不受影响。</li></ul></dd>
-      </dl>
-    </details>
-    <details class="product-label">
-      <summary>护发素</summary>
-      <dl>
-        <dt>使用方法</dt><dd>挤去多余水分，取适量着重涂抹于发丝中段至发梢，并轻柔揉按使其均匀分布。随后冲洗至发丝仍有顺滑感。</dd>
-        <dt>全成分</dt><dd><p class="ingredients-note">全成分以日文标示名称列出。</p><p lang="ja">水、セテアリルアルコール、ジメチコン、ベヘントリモニウムクロリド、イソペンチルジオール、カルボキシメチルシステインリシン、リシンＨＣｌ、レブリン酸、ジマレイン酸プロピレンジアンモニウム、パルミトイルジペプチド－１８、セラミドＮＧ、セテアラミドエチルジエトニウム加水分解コメタンパク、セテアラミドエチルジエトニウムサクシノイル加水分解エンドウタンパク、イソステアロイル加水分解シルク、リンゴ酸、アルギン酸Ｎａ、ソルビトール、ヒマシ油、コメヌカ油、ダイマージリノール酸ダイマージリノレイルビス（ベヘニル／イソステアリル／フィトステリル）、ダイマージリノール酸（フィトステリル／イソステアリル／セチル／ステアリル／ベヘニル）、グリセリン、ＤＰＧ、１，２－ヘキサンジオール、イソステアリン酸、ＰＰＧ－４セテス－２０、ステアリン酸、ＰＥＧ－９０Ｍ、ラウレス－４、ステアルトリモニウムクロリド、ジアルキル（Ｃ１２－１８）ジモニウムクロリド、イソプロパノール、ジメチコノール、アミノプロピルジメチコン、アミノエチルアミノプロピルジメチコン、アモジメチコン、安息香酸Ｎａ、香料、カラメル</p></dd>
-        <dt>使用注意事项与保存方法</dt><dd><ul><li>请注意皮肤是否有伤口、湿疹等异常。如有异常或本品不适合您的皮肤，请勿使用。</li>
+            <li>内容物可能出现浑浊、沉淀或变色，产品品质不受影响。</li></ul></dd></div>
+            <div><dt>护发素</dt><dd><ul><li>请注意皮肤是否有伤口、湿疹等异常。如有异常或本品不适合您的皮肤，请勿使用。</li>
             <li>使用时或使用部位受到阳光直射后，如出现发红、肿胀、瘙痒、刺激等异常，请停止使用并咨询皮肤科医生。</li>
             <li>请避免入眼。如不慎入眼，请充分冲洗；若异物感持续，请咨询眼科医生。</li>
             <li>开封后请尽快用完。</li>
             <li>请避免极低温、高温、潮湿和阳光直射，并存放在婴幼儿接触不到的地方。</li>
-            <li>内容物颜色可能发生变化，产品品质不受影响。</li></ul></dd>
-      </dl>
-    </details>
+            <li>内容物颜色可能发生变化，产品品质不受影响。</li></ul></dd></div>
+          </dl>
+        </details>
   </section>
   <div class="duo-shop" id="shop">
     <div class="section-heading"><h2>套装购买渠道</h2><p>请前往各店铺查看价格和库存。</p></div>
@@ -118,7 +125,7 @@
   <footer class="footer" id="contact" aria-labelledby="contact-title">
     <div class="footer-inner shell">
       <div class="footer-brand">
-        <a class="wordmark" href="zh.html#top" aria-label="MIUAH 首页"><img src="logo.png" alt="MIUAH" width="480" height="220"></a>
+        <a class="wordmark" href="zh.html#top" aria-label="MIUAH 首页"><img src="images/logo/logo.png" alt="MIUAH" width="480" height="220"></a>
         <p>运营方　TYCHE 合同会社</p>
       </div>
       <div class="footer-contact">
@@ -131,12 +138,26 @@
       </div>
       <div class="footer-social">
         <h2>社交媒体</h2>
-        <ul class="social-list"><li><a class="social-item" href="https://www.instagram.com/miuah_official/"><img src="instagram.svg" alt="" width="20" height="20"><span>Instagram</span></a></li>
-          <li><span class="social-item social-pending"><img src="x.svg" alt="" width="20" height="20"><span>X</span><small>链接准备中</small></span></li>
-          <li><span class="social-item social-pending"><img src="youtube.svg" alt="" width="20" height="20"><span>YouTube</span><small>链接准备中</small></span></li>
-          <li><span class="social-item social-pending"><img src="tiktok.svg" alt="" width="20" height="20"><span>TikTok</span><small>链接准备中</small></span></li>
-          <li><span class="social-item social-pending"><img src="threads.svg" alt="" width="20" height="20"><span>Threads</span><small>链接准备中</small></span></li></ul>
+        <a class="social-item" href="https://www.instagram.com/miuah_official/"><img src="instagram.svg" alt="" width="20" height="20"><span>Instagram</span></a>
+        <details class="social-upcoming">
+          <summary>链接准备中</summary>
+          <ul class="social-list">
+            <li><span class="social-item social-pending"><img src="x.svg" alt="" width="20" height="20"><span>X</span></span></li>
+            <li><span class="social-item social-pending"><img src="youtube.svg" alt="" width="20" height="20"><span>YouTube</span></span></li>
+            <li><span class="social-item social-pending"><img src="tiktok.svg" alt="" width="20" height="20"><span>TikTok</span></span></li>
+            <li><span class="social-item social-pending"><img src="threads.svg" alt="" width="20" height="20"><span>Threads</span></span></li>
+          </ul>
+        </details>
       </div>
+    </div>
+    <div class="footer-bottom shell">
+      <nav class="footer-languages" aria-label="网站语言">
+        <a href="duo.html" hreflang="ja" lang="ja">日本語</a>
+        <a href="duo-en.html" hreflang="en" lang="en">English</a>
+        <a href="duo-ko.html" hreflang="ko" lang="ko">한국어</a>
+        <a href="duo-zh.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a>
+      </nav>
+      <a class="back-top" href="#top" aria-label="返回顶部"><span aria-hidden="true"></span></a>
     </div>
   </footer>
 </body>

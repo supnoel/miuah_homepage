@@ -90,7 +90,9 @@ section[id],
     background: var(--ivory);
     border-bottom: 1px solid var(--line);
 }
-
+.header .wordmark {
+    width: 128px;
+}
 .header .wordmark,
 .header-buy,
 .menu-toggle,
@@ -743,7 +745,10 @@ details p {
     background: var(--butter);
 }
 .ingredient {
-    font: italic 400 clamp(4.25rem, 7.5vw, 7.25rem)/1.1 Georgia, "Times New Roman", serif;
+    font:
+        italic 400 clamp(4.25rem, 7.5vw, 7.25rem)/1.1 Georgia,
+        "Times New Roman",
+        serif;
     letter-spacing: -0.045em;
     color: #795b42;
     margin: 0.5rem 0 1.35rem;
@@ -1026,7 +1031,6 @@ details p {
     padding-inline: 0.2rem;
     font-size: 0.9rem;
     min-height: 50px;
-
 }
 .shop-grid {
     display: grid;
@@ -1152,7 +1156,8 @@ body:has(.shop-dialog[open]) {
     .header nav {
         gap: 1rem;
     }
-    .header-inner, .header-menu {
+    .header-inner,
+    .header-menu {
         gap: 0.75rem;
     }
     .header-buy {

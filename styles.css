@@ -108,31 +108,12 @@ section[id],
     gap: 1.5rem;
 }
 .wordmark {
-    position: relative;
     display: block;
-    width: 113px;
-    height: 43px;
-    overflow: hidden;
-    isolation: isolate;
+    width: 128px;
 }
 .wordmark img {
-    position: absolute;
-    width: 166px;
-    max-width: none;
+    width: 100%;
     height: auto;
-    left: -27px;
-    top: -17px;
-    mix-blend-mode: multiply;
-}
-
-.header .wordmark {
-    width: 132px;
-    height: 48px;
-}
-.header .wordmark img {
-    width: 194px;
-    left: -31px;
-    top: -21px;
 }
 .header.is-compact .header-inner {
     min-height: 64px;
@@ -507,7 +488,6 @@ h3 {
     width: 100%;
     height: clamp(170px, 15vw, 220px);
     object-fit: contain;
-    mix-blend-mode: multiply;
 }
 .step {
     position: absolute;
@@ -1070,7 +1050,6 @@ body:has(.shop-dialog[open]) {
     width: 64px;
     height: 74px;
     object-fit: contain;
-    mix-blend-mode: multiply;
 }
 .retailers {
     display: grid;
@@ -1239,10 +1218,6 @@ body:has(.shop-dialog[open]) {
 .footer-brand p {
     margin-top: 0.75rem;
 }
-.footer-brand .wordmark {
-    filter: brightness(1.1);
-    mix-blend-mode: multiply;
-}
 .contact-list > div + div {
     margin-top: 1.15rem;
 }
@@ -1346,13 +1321,7 @@ a.social-item {
         gap: 0.5rem;
     }
     .header .wordmark {
-        width: 100px;
-        height: 44px;
-    }
-    .header .wordmark img {
-        width: 148px;
-        left: -24px;
-        top: -12px;
+        width: 104px;
     }
     .header-buy {
         grid-area: 1 / 2;
@@ -1441,15 +1410,6 @@ a.social-item {
     }
     .shell {
         width: calc(100% - 2.5rem);
-    }
-    .wordmark {
-        width: 87px;
-        height: 36px;
-    }
-    .wordmark img {
-        width: 129px;
-        left: -21px;
-        top: -11px;
     }
     section[id],
     #contact,

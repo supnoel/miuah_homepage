@@ -8,7 +8,7 @@
     --button-radius: 0.25rem;
     --ivory: #f8f6f0;
     --greige: #c9c8c2;
-    --ink: #252422;
+    --ink: #3e3a39;
     --butter: #f3e79b;
     --rose: #d8a69c;
     --muted: #625e58;
@@ -1746,7 +1746,7 @@ a.social-item {
         padding: 0.5rem max(20px, 5vw) 1.25rem;
         background: var(--ivory);
         border-block: 1px solid var(--line);
-        box-shadow: 0 16px 24px #2524220d;
+        box-shadow: 0 16px 24px #3e3a390d;
         transition: ease 0.55s;
     }
     .menu-toggle[aria-expanded="false"] + .header-menu {

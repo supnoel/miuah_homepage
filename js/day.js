@@ -96,7 +96,7 @@
         const weights = [1, ...fades].map((value, i) => value - (fades[i] || 0));
         const rgb = palette[0].map((_, j) => Math.round(weights.reduce((v, w, i) => v + w * palette[i][j], 0)));
         stage.style.backgroundColor = 'rgb(' + rgb.join(',') + ')';
-        stage.style.color = rgb[1] < 117 ? '#fffaf0' : '#252422';
+        stage.style.color = rgb[1] < 137 ? '#fffaf0' : '#3e3a39';
         const active = weights.indexOf(Math.max(...weights));
         scenes.forEach((scene, i) => {
             scene.style.opacity = i === active ? 1 : 0;

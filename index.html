@@ -4,10 +4,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MIUAH（ミュア）のケラルーン モイスト。ダメージでまとまりにくい髪の日常ケアに使えるシャンプーとトリートメントをご紹介します。">
+  <meta name="description" content="MIUAH（ミュア）のケラルーン モイスト。毎日のシャンプーとトリートメントでダメージ髪を補修ケアする、デイリーリペアシリーズです。">
   <link rel="canonical" href="https://miuah.jp/">
   <meta name="theme-color" content="#f8f5ef">
   <title>MIUAH（ミュア）｜毎日の髪に、やわらかな自信を。</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400..700&amp;family=Noto+Serif+JP:wght@600&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
   <link rel="alternate" hreflang="ja" href="https://miuah.jp/">
   <link rel="alternate" hreflang="en" href="https://miuah.jp/en.html">
@@ -80,7 +84,7 @@
   <header class="header">
     <div class="header-inner shell">
       <a class="wordmark" href="#top" aria-label="MIUAH トップ"><img src="images/logo/new_logo-web2.png" alt="MIUAH"
-          width="540" height="232"></a>
+          width="710" height="169"></a>
       <button class="menu-toggle" type="button" aria-label="メインナビゲーション" aria-controls="header-menu"
         aria-expanded="false"></button>
       <div class="header-menu" id="header-menu">
@@ -102,14 +106,15 @@
   </header>
   <script src="js/header.js" defer></script>
   <script src="js/shop.js" defer></script>
+  <script src="js/formula.js" defer></script>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-inner shell">
         <div class="hero-copy">
-          <p class="label hero-label">Soft confidence, every day.</p>
+          <p class="label hero-label" lang="en">Daily Repair Shampoo &amp; Treatment</p>
           <h1 id="hero-title">毎日の髪に、<br>やわらかな自信を。</h1>
-          <p class="hero-description">ダメージでまとまりにくい髪の日常ケア。<br>MIUAH ケラルーン モイスト。</p>
+          <p class="hero-description">毎日のシャンプーとトリートメントで、<span class="phrase">ダメージ髪を補修ケア。</span><br>MIUAH ケラルーン モイスト。</p>
           <a class="button button-primary" href="#products">商品を見る</a>
         </div>
         <figure class="hero-figure">
@@ -132,15 +137,28 @@
     <section class="formula section" id="formula" aria-labelledby="formula-title">
       <div class="shell">
         <p class="label" lang="en">Formula &amp; Care</p>
-        <h2 id="formula-title">毎日のヘアケア、2つのステップ</h2>
+        <h2 id="formula-title">洗うたび、補修ケア<br>毎日の2ステップ</h2>
         <ol class="care-steps">
           <li data-reveal>
             <img src="images/keralune_moist/foam.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
             <div class="care-copy">
               <p class="label" lang="en">01 / Shampoo</p>
-              <p class="ingredient" lang="en">Keratin</p>
-              <h3>泡で髪と頭皮を洗う</h3>
-              <p>羊毛とカシミヤヤギ由来の加水分解ケラチンを毛髪補修成分として配合。シャンプーの泡で髪と頭皮を洗います。</p>
+              <p class="ingredient" lang="en">4 Proteins</p>
+              <h3>4種のタンパク質由来成分で、<br>洗いながら補修ケア</h3>
+              <button class="care-toggle" type="button" aria-controls="care-detail-0"
+                aria-expanded="true">成分を見る</button>
+            </div>
+            <div class="care-detail" id="care-detail-0">
+              <div class="care-detail-inner">
+                <p class="care-detail-title">4種のタンパク質由来の毛髪補修成分</p>
+                <ul class="key-ingredients">
+                  <li><strong>ケラチン</strong><span>羊毛・カシミヤヤギ由来</span></li>
+                  <li><strong>ウールキューティクル<wbr>タンパク</strong><span>羊毛由来</span></li>
+                  <li><strong>コラーゲン</strong><span>加水分解コラーゲン</span></li>
+                  <li><strong>シルク</strong><span>加水分解シルク</span></li>
+                </ul>
+                <p class="more-ingredients"><strong>保湿・エモリエント成分</strong>ユズ果実エキス、ヒアルロン酸Ｎａ、セラミドＮＧ</p>
+              </div>
             </div>
           </li>
           <li data-reveal>
@@ -148,13 +166,37 @@
               decoding="async">
             <div class="care-copy">
               <p class="label" lang="en">02 / Treatment</p>
-              <p class="ingredient" lang="en">Silk</p>
-              <h3>毛先までなじませる</h3>
-              <p>毛髪補修成分として、加水分解シルクとイソステアロイル加水分解シルクを配合。乾燥や指通りが気になる毛先を中心にケアします。</p>
+              <p class="ingredient" lang="en">Repair</p>
+              <h3>9種の補修成分とセラミドを、<br>毛先まで</h3>
+              <button class="care-toggle" type="button" aria-controls="care-detail-1"
+                aria-expanded="true">成分を見る</button>
+            </div>
+            <div class="care-detail" id="care-detail-1">
+              <div class="care-detail-inner">
+                <p class="care-detail-title">主な成分</p>
+                <ul class="key-ingredients">
+                  <li><strong>シルク由来成分</strong><span>毛髪補修成分</span></li>
+                  <li><strong>エンドウタンパク<wbr>由来成分</strong><span>毛髪補修成分</span></li>
+                  <li><strong>コメタンパク<wbr>由来成分</strong><span>毛髪補修成分</span></li>
+                  <li><strong>セラミドＮＧ</strong><span>エモリエント成分</span></li>
+                </ul>
+                <p class="more-ingredients">
+                  <strong>そのほかの毛髪補修成分</strong>パルミトイルジペプチド－１８、カルボキシメチルシステインリシン、リシンＨＣｌ、アルギン酸Ｎａ、レブリン酸、ジマレイン酸プロピレンジアンモニウム
+                </p>
+              </div>
             </div>
           </li>
         </ol>
         <p class="texture-note">泡とクリームの画像はAIによるイメージです。</p>
+        <div class="pump">
+          <img src="images/keralune_moist/pump-web.jpg" width="600" height="400" alt="ケラルーン モイストのポンプ" loading="lazy"
+            decoding="async">
+          <div class="pump-copy">
+            <p class="label" lang="en">Pump</p>
+            <h3>1プッシュ約2cc。<br>毎日に、ちょうどいい量。</h3>
+            <p>シャンプーもトリートメントも、吐出量約2ccにこだわったポンプを採用。まずは1プッシュから、忙しい日も量に迷わず使えます。髪の長さや量に合わせて、プッシュ数を調整してください。</p>
+          </div>
+        </div>
         <div class="product-reference">
           <details class="product-label">
             <summary>使用方法</summary>
@@ -225,6 +267,47 @@
       </div>
     </section>
 
+    <section class="results section" id="results" aria-labelledby="results-title">
+      <div class="shell">
+        <p class="label">使用前・使用後</p>
+        <h2 id="results-title"><span class="phrase">パサつきを抑え</span><br><span class="phrase">指通りなめらかな</span><span
+            class="phrase">仕上がり</span></h2>
+        <div class="results-grid">
+          <figure>
+            <div class="result-photo">
+              <div>
+                <img src="images/before_after/hair1-before-web.jpg" width="333" height="1702" alt="使用前の後ろ姿（明るい髪色のロングヘア）" loading="lazy" decoding="async">
+                <span aria-hidden="true">使用前</span>
+              </div>
+              <div>
+                <img src="images/before_after/hair1-after-web.jpg" width="333" height="1702" alt="使用後の後ろ姿（明るい髪色のロングヘア）" loading="lazy" decoding="async">
+                <span aria-hidden="true">使用後</span>
+              </div>
+            </div>
+          </figure>
+          <figure>
+            <div class="result-photo">
+              <div>
+                <img src="images/before_after/hair2-before-web.jpg" width="254" height="1298" alt="使用前の後ろ姿（暗い髪色のロングヘア）" loading="lazy" decoding="async">
+                <span aria-hidden="true">使用前</span>
+              </div>
+              <div>
+                <img src="images/before_after/hair2-after-web.jpg" width="254" height="1298" alt="使用後の後ろ姿（暗い髪色のロングヘア）" loading="lazy" decoding="async">
+                <span aria-hidden="true">使用後</span>
+              </div>
+            </div>
+          </figure>
+        </div>
+        <ul class="results-note">
+          <li>※MIUAH ケラルーン モイストのシャンプーとトリートメントを各1回使用。</li>
+          <li>※洗浄と保湿による一時的な仕上がりイメージです。</li>
+          <li>※使用感には個人差があり、効果・効能を保証するものではありません。</li>
+          <li>※同じ照明・撮影条件のもとで撮影しています。使用前・使用後ともにヘアアイロンを使用しています。</li>
+          <li>※使用前と使用後の写真を半分ずつ並べています。</li>
+        </ul>
+      </div>
+    </section>
+
     <section class="fragrance section" id="fragrance" aria-labelledby="fragrance-title">
       <div class="shell">
         <p class="label" lang="en">Fragrance</p>
@@ -273,7 +356,7 @@
       <div class="section-heading">
         <p class="label">Products</p>
         <h2 id="product-title">ケラルーン モイスト</h2>
-        <p>ダメージケアは髪を洗うときから。シャンプーとトリートメントの2ステップで毛先まで整えます。</p>
+        <p>毎日のシャンプーとトリートメントでデイリーリペア。ダメージ髪を2ステップで毛先まで補修ケアします。</p>
       </div>
       <div class="product-grid" id="shop">
         <article class="product featured-duo">
@@ -282,7 +365,7 @@
           <div class="product-info">
             <p class="label">Duo · 400mL + 400g</p>
             <h3><a class="product-title-link" href="duo.html">シャンプー＆<wbr>トリートメント<wbr>セット</a></h3>
-            <p>シャンプーとトリートメントを各1本。洗うときも毛先を整えるときも同じ香りを楽しめます。</p>
+            <p>毎日の補修ケアをまとめて始められる、各1本のセット。洗うときも毛先を整えるときも同じ香りを楽しめます。</p>
             <div class="product-stores" role="group" aria-label="セットの購入先"><a
                 href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML%EF%BC%8B400G-%E5%90%841%E6%9C%AC-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221673505">Qoo10</a>
               <a href="https://www.amazon.co.jp/dp/B0HT7FKJC2">Amazon</a>
@@ -297,7 +380,7 @@
           <div class="product-info">
             <p class="label">Shampoo · 400mL</p>
             <h3>シャンプー</h3>
-            <p>ケラチン系の毛髪補修成分を配合。泡で髪と頭皮を洗います。</p>
+            <p>4種のタンパク質由来の補修成分を配合。毎日の洗髪で補修ケアを。</p>
             <div class="product-stores" role="group" aria-label="シャンプーの購入先"><a
                 href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
               <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
@@ -312,7 +395,7 @@
           <div class="product-info">
             <p class="label">Treatment · 400g</p>
             <h3>トリートメント</h3>
-            <p>シルク由来の毛髪補修成分を配合。パサつきや指通りが気になる毛先のケアに。</p>
+            <p>9種の補修成分とセラミドを配合。パサつきや指通りが気になる毛先に。</p>
             <div class="product-stores" role="group" aria-label="トリートメントの購入先"><a
                 href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
               <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
@@ -339,6 +422,10 @@
         <details>
           <summary>どんな髪のためのシリーズですか？</summary>
           <p>ダメージでまとまりにくい髪の日常ケアに。毛先のパサつきや髪の広がりが気になる方に向けたシリーズです。</p>
+        </details>
+        <details>
+          <summary>毎日使えますか？</summary>
+          <p>はい。毎日のシャンプーとトリートメントとしてお使いいただけます。使用量は髪の長さや量に合わせて調整してください。</p>
         </details>
         <details>
           <summary>単品でも購入できますか？</summary>
@@ -390,7 +477,7 @@
     <div class="footer-inner shell">
       <div class="footer-brand">
         <a class="wordmark" href="#top" aria-label="MIUAH トップ"><img src="images/logo/new_logo-web2.png" alt="MIUAH"
-            width="540" height="232"></a>
+            width="710" height="169"></a>
         <p>運営　合同会社TYCHE</p>
       </div>
       <div class="footer-contact">

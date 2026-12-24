@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Meet MIUAH Keralune Moist shampoo and treatment, a daily hair care routine for damaged, hard-to-manage hair.">
+  <meta name="description" content="MIUAH Keralune Moist: a daily repair shampoo and treatment that care for damaged hair every time you wash.">
   <link rel="canonical" href="https://miuah.jp/en.html">
   <meta name="theme-color" content="#f8f5ef">
   <title>MIUAH · Soft confidence, every day.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400..700&amp;family=Noto+Serif+JP:wght@600&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
   <link rel="alternate" hreflang="ja" href="https://miuah.jp/">
   <link rel="alternate" hreflang="en" href="https://miuah.jp/en.html">
@@ -77,7 +80,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="header-inner shell">
-      <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="images/logo/new_logo-web.png" alt="MIUAH" width="540" height="232"></a>
+      <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="images/logo/new_logo-web2.png" alt="MIUAH" width="710" height="169"></a>
       <button class="menu-toggle" type="button" aria-label="Main navigation" aria-controls="header-menu" aria-expanded="false"></button>
       <div class="header-menu" id="header-menu">
         <nav aria-label="Main navigation">
@@ -96,14 +99,15 @@
   </header>
   <script src="js/header.js" defer></script>
   <script src="js/shop.js" defer></script>
+  <script src="js/formula.js" defer></script>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
   <div class="hero-inner shell">
     <div class="hero-copy">
-      <p class="label hero-label">MIUAH Keralune Moist</p>
+      <p class="label hero-label" lang="en">Daily Repair Shampoo &amp; Treatment</p>
       <h1 id="hero-title">Soft confidence,<br>every day.</h1>
-      <p class="hero-description">Daily care for damaged, hard-to-manage hair.<br>MIUAH Keralune Moist.</p>
+      <p class="hero-description">Repair care for damaged hair, with the shampoo and treatment you use every day.<br>MIUAH Keralune Moist.</p>
       <a class="button button-primary" href="#products">Explore the products</a>
     </div>
     <figure class="hero-figure">
@@ -125,28 +129,66 @@
 <section class="formula section" id="formula" aria-labelledby="formula-title">
       <div class="shell">
         <p class="label" lang="en">Formula &amp; Care</p>
-        <h2 id="formula-title">Two steps for everyday care</h2>
+        <h2 id="formula-title">Repair care with every wash.<br>Two steps, every day</h2>
         <ol class="care-steps">
           <li data-reveal>
             <img src="images/keralune_moist/foam.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
             <div class="care-copy">
               <p class="label" lang="en">01 / Shampoo</p>
-              <p class="ingredient" lang="en">Keratin</p>
-              <h3>Cleanse from scalp to ends</h3>
-              <p>This shampoo contains hydrolyzed keratin from wool and cashmere to help care for damaged hair. Work it into a lather to wash your hair and scalp.</p>
+              <p class="ingredient" lang="en">4 Proteins</p>
+              <h3>Repair care as you wash, with 4 protein-derived ingredients</h3>
+              <button class="care-toggle" type="button" aria-controls="care-detail-0"
+                aria-expanded="true">View ingredients</button>
+            </div>
+            <div class="care-detail" id="care-detail-0">
+              <div class="care-detail-inner">
+                <p class="care-detail-title">Hair repair ingredients derived from 4 proteins</p>
+                <ul class="key-ingredients">
+                  <li><strong>Keratin</strong><span>From wool and cashmere goat hair</span></li>
+                  <li><strong>Wool cuticle protein</strong><span>From wool</span></li>
+                  <li><strong>Collagen</strong><span>Hydrolyzed collagen</span></li>
+                  <li><strong>Silk</strong><span>Hydrolyzed silk</span></li>
+                </ul>
+                <p class="more-ingredients"><strong>Moisturizing and emollient ingredients</strong>Yuzu fruit extract, sodium hyaluronate, ceramide NG</p>
+              </div>
             </div>
           </li>
           <li data-reveal>
-            <img src="images/keralune_moist/cream.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
+            <img src="images/keralune_moist/cream.jpg" width="1254" height="1254" alt="" loading="lazy"
+              decoding="async">
             <div class="care-copy">
               <p class="label" lang="en">02 / Treatment</p>
-              <p class="ingredient" lang="en">Silk</p>
-              <h3>Condition the lengths and ends</h3>
-              <p>The treatment combines hydrolyzed silk and isostearoyl hydrolyzed silk. Work it through the lengths, paying particular attention to dry ends that are hard to comb.</p>
+              <p class="ingredient" lang="en">Repair</p>
+              <h3>9 repair ingredients and ceramide, down to the ends</h3>
+              <button class="care-toggle" type="button" aria-controls="care-detail-1"
+                aria-expanded="true">View ingredients</button>
+            </div>
+            <div class="care-detail" id="care-detail-1">
+              <div class="care-detail-inner">
+                <p class="care-detail-title">Key ingredients</p>
+                <ul class="key-ingredients">
+                  <li><strong>Silk-derived ingredient</strong><span>Hair repair ingredient</span></li>
+                  <li><strong>Pea protein-derived ingredient</strong><span>Hair repair ingredient</span></li>
+                  <li><strong>Rice protein-derived ingredient</strong><span>Hair repair ingredient</span></li>
+                  <li><strong>Ceramide NG</strong><span>Emollient ingredient</span></li>
+                </ul>
+                <p class="more-ingredients">
+                  <strong>Other hair repair ingredients</strong>Palmitoyl dipeptide-18, lysine carboxymethyl cysteinate, lysine HCl, sodium alginate, levulinic acid, propylenediammonium dimaleate
+                </p>
+              </div>
             </div>
           </li>
         </ol>
         <p class="texture-note">The lather and cream images are AI-generated illustrations.</p>
+        <div class="pump">
+          <img src="images/keralune_moist/pump-web.jpg" width="600" height="400" alt="Keralune Moist pump bottles" loading="lazy"
+            decoding="async">
+          <div class="pump-copy">
+            <p class="label" lang="en">Pump</p>
+            <h3>About 2 cc per pump.<br>Just right for every day.</h3>
+            <p>We chose pumps that dispense about 2 cc for both the shampoo and the treatment. Start with one pump, so there is no guesswork even on busy days, then adjust to the length and thickness of your hair.</p>
+          </div>
+        </div>
         <div class="product-reference">
         <details class="product-label">
           <summary>Directions</summary>
@@ -180,6 +222,46 @@
           </dl>
         </details>
       </div>
+      </div>
+    </section>
+
+    <section class="results section" id="results" aria-labelledby="results-title">
+      <div class="shell">
+        <p class="label">Before and after</p>
+        <h2 id="results-title">Less dryness,<br>a smoother finish</h2>
+        <div class="results-grid">
+          <figure>
+            <div class="result-photo">
+              <div>
+                <img src="images/before_after/hair1-before-web.jpg" width="333" height="1702" alt="Before use: long light brown hair seen from behind" loading="lazy" decoding="async">
+                <span aria-hidden="true">Before</span>
+              </div>
+              <div>
+                <img src="images/before_after/hair1-after-web.jpg" width="333" height="1702" alt="After use: long light brown hair seen from behind" loading="lazy" decoding="async">
+                <span aria-hidden="true">After</span>
+              </div>
+            </div>
+          </figure>
+          <figure>
+            <div class="result-photo">
+              <div>
+                <img src="images/before_after/hair2-before-web.jpg" width="254" height="1298" alt="Before use: long dark hair seen from behind" loading="lazy" decoding="async">
+                <span aria-hidden="true">Before</span>
+              </div>
+              <div>
+                <img src="images/before_after/hair2-after-web.jpg" width="254" height="1298" alt="After use: long dark hair seen from behind" loading="lazy" decoding="async">
+                <span aria-hidden="true">After</span>
+              </div>
+            </div>
+          </figure>
+        </div>
+        <ul class="results-note">
+          <li>* After one use each of MIUAH Keralune Moist shampoo and treatment.</li>
+          <li>* Shows a temporary finish from cleansing and moisturizing.</li>
+          <li>* Results vary from person to person and are not guaranteed.</li>
+          <li>* Photographed under the same lighting and conditions. A hair iron was used both before and after.</li>
+          <li>* Each image shows half of the before photo beside half of the after photo.</li>
+        </ul>
       </div>
     </section>
 
@@ -228,7 +310,7 @@
   <div class="section-heading">
     <p class="label">Products</p>
     <h2 id="product-title">Keralune Moist</h2>
-    <p>Care for damaged hair from the first wash. Shampoo and treatment make up a daily two-step routine from roots to ends.</p>
+    <p>Daily repair with the shampoo and treatment you use every day. Care for damaged hair down to the ends in two steps.</p>
   </div>
   <div class="product-grid" id="shop">
     <article class="product featured-duo">
@@ -236,7 +318,7 @@
       <div class="product-info">
         <p class="label">Duo · 400mL + 400g</p>
         <h3><a class="product-title-link" href="duo-en.html">Shampoo &amp; Treatment Duo</a></h3>
-        <p>One bottle of each, for a two-step routine with the same fragrance from the first wash to the final rinse.</p>
+        <p>One bottle of each to start your daily repair routine, with the same fragrance from the first wash to the final rinse.</p>
         <div class="product-stores" role="group" aria-label="Where to buy the duo"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML%EF%BC%8B400G-%E5%90%841%E6%9C%AC-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221673505">Qoo10</a>
           <a href="https://www.amazon.co.jp/dp/B0HT7FKJC2">Amazon</a>
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-st-01-400/">Rakuten</a></div>
@@ -247,7 +329,7 @@
       <div class="product-info">
         <p class="label">Shampoo · 400mL</p>
         <h3>Shampoo</h3>
-        <p>Formulated with keratin-based hair repair ingredients. Lather to cleanse the hair and scalp.</p>
+        <p>Formulated with repair ingredients derived from 4 proteins, for repair care with every daily wash.</p>
         <div class="product-stores" role="group" aria-label="Where to buy shampoo"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
           <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-sh-01-400/">Rakuten</a></div>
@@ -258,7 +340,7 @@
       <div class="product-info">
         <p class="label">Treatment · 400g</p>
         <h3>Treatment</h3>
-        <p>Formulated with a silk-derived hair repair ingredient to care for dry ends that are difficult to comb through.</p>
+        <p>Formulated with 9 repair ingredients and ceramide, for dry ends that are difficult to comb through.</p>
         <div class="product-stores" role="group" aria-label="Where to buy treatment"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
           <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-tr-01-400/">Rakuten</a></div>
@@ -277,6 +359,7 @@
   <h2 id="faq-title">Frequently asked questions</h2>
   <div class="faq-items">
     <details><summary>Who is this range for?</summary><p>This range is designed for daily care of damaged, hard-to-manage hair, including dry ends and hair prone to frizz.</p></details>
+    <details><summary>Can I use them every day?</summary><p>Yes. They are made to be your everyday shampoo and treatment. Adjust the amount to the length and thickness of your hair.</p></details>
     <details><summary>Can I buy the products separately?</summary><p>The 400 mL shampoo and 400 g treatment are also sold separately. <a href="#products">See all products</a></p></details>
     <details><summary>What is the fragrance, and where are the products made?</summary><p>Both products have a Rose Fruity fragrance and are made in Japan.</p></details>
   </div>
@@ -320,7 +403,7 @@ if ('IntersectionObserver' in window && 'animate' in Element.prototype && !motio
   <footer class="footer" id="contact" aria-labelledby="contact-title">
     <div class="footer-inner shell">
       <div class="footer-brand">
-        <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="images/logo/new_logo-web.png" alt="MIUAH" width="540" height="232"></a>
+        <a class="wordmark" href="#top" aria-label="MIUAH home"><img src="images/logo/new_logo-web2.png" alt="MIUAH" width="710" height="169"></a>
         <p>Operated by TYCHE LLC</p>
       </div>
       <div class="footer-contact">

@@ -13,9 +13,18 @@
     --rose: #d8a69c;
     --muted: #625e58;
     --line: #d5cec3;
-    --serif: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", "MS PMincho", serif;
-    --sans: "Helvetica Neue", "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+    --serif: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", "MS PMincho", serif;
+    --sans: "Noto Sans JP", "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
     interpolate-size: allow-keywords;
+}
+/* English pages keep the default family: it carries the Japanese ingredient list */
+:root:lang(ko) {
+    --serif: "Noto Serif KR", "Nanum Myeongjo", Batang, serif;
+    --sans: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+:root:lang(zh) {
+    --serif: "Noto Serif SC", "Songti SC", SimSun, serif;
+    --sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 *,
 *::before,
@@ -257,7 +266,7 @@ section[id],
 .hero-label {
     font-size: var(--label-size);
     font-weight: 600;
-    letter-spacing: 0.13em;
+    letter-spacing: 0.14em;
     text-transform: none;
     margin-bottom: 1.45rem;
 }
@@ -284,6 +293,9 @@ h3 {
 .hero-description {
     margin: 1.6rem 0 1.55rem;
     color: var(--muted);
+}
+.phrase {
+    display: inline-block;
 }
 .hero h1 {
     font-size: clamp(2rem, 4.65vw, 4.75rem);
@@ -330,7 +342,7 @@ h3 {
 }
 .brand-inner .label {
     margin-top: clamp(0.5rem, 1.2vw, 1rem);
-    letter-spacing: 0.2em;
+    letter-spacing: 0.14em;
     margin-bottom: 1.3rem;
 }
 .brand-inner h2 {
@@ -505,7 +517,7 @@ h3 {
     top: 0.8rem;
     left: 1rem;
     font-size: 0.7rem;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.14em;
     font-weight: 700;
     text-transform: uppercase;
 }
@@ -621,6 +633,36 @@ h3 {
     margin-bottom: 0.2rem;
     font-size: 0.875rem;
 }
+.results:lang(ko),
+.duo:lang(ko) {
+    word-break: keep-all;
+}
+.duo-points {
+    list-style: none;
+    margin: clamp(2rem, 5vw, 4rem) 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1.25rem, 3vw, 3rem);
+}
+.duo-points li {
+    border-top: 1px solid var(--line);
+    padding-top: 1rem;
+}
+.duo-points strong {
+    display: block;
+    color: #795b42;
+    font: 600 clamp(1.5rem, 2.6vw, 2.25rem)/1.3 var(--serif);
+    margin-bottom: 0.4rem;
+}
+.duo-results {
+    margin-top: clamp(3rem, 7vw, 6rem);
+}
+@media (max-width: 760px) {
+    .duo-points {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
 .duo-labels {
     margin-top: clamp(2rem, 5vw, 4rem);
     max-width: 55rem;
@@ -638,7 +680,7 @@ h3 {
 }
 summary {
     cursor: pointer;
-    font-weight: 650;
+    font-weight: 700;
 }
 summary::marker {
     color: var(--muted);
@@ -745,18 +787,251 @@ details p {
     background: var(--butter);
 }
 .ingredient {
-    font:
-        italic 400 clamp(4.25rem, 7.5vw, 7.25rem)/1.1 Georgia,
-        "Times New Roman",
-        serif;
-    letter-spacing: -0.045em;
+    font: 600 clamp(3rem, 5.2vw, 5rem)/1.15 var(--serif);
+    letter-spacing: -0.02em;
     color: #795b42;
     margin: 0.5rem 0 1.35rem;
+}
+.care-copy h3 {
+    text-wrap: balance;
 }
 .care-copy h3 + p {
     margin-top: 0.7rem;
     color: var(--muted);
     text-wrap: pretty;
+}
+.key-ingredients {
+    list-style: none;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
+}
+/* .care-steps li lays out the two steps; reset it for the nested list */
+.care-steps .key-ingredients li {
+    display: block;
+    padding-block: 0.8rem;
+    border-top: 1px solid var(--line);
+}
+.key-ingredients strong {
+    display: block;
+    line-height: 1.5;
+    word-break: keep-all;
+}
+.key-ingredients span,
+.more-ingredients {
+    color: var(--muted);
+    font-size: 0.875rem;
+}
+.more-ingredients {
+    border-top: 1px solid var(--line);
+    padding-top: 0.8rem;
+    line-height: 1.75;
+}
+.more-ingredients strong {
+    display: block;
+    color: var(--ink);
+}
+.care-toggle {
+    display: none;
+    align-items: center;
+    gap: 0.7rem;
+    min-height: 44px;
+    margin-top: 0.8rem;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font: 400 0.875rem var(--sans);
+    cursor: pointer;
+}
+.enhanced .care-toggle {
+    display: inline-flex;
+}
+.care-toggle::after {
+    content: "";
+    width: 0.8rem;
+    height: 0.8rem;
+    background:
+        linear-gradient(currentColor 0 0) center / 100% 2px no-repeat,
+        linear-gradient(currentColor 0 0) center / 2px 100% no-repeat;
+    transition: transform 420ms cubic-bezier(0.22, 0.65, 0.3, 1);
+}
+.is-open .care-toggle::after {
+    transform: rotate(45deg);
+}
+.care-detail {
+    grid-column: 1 / -1;
+}
+.care-detail-title {
+    font-weight: 700;
+}
+.care-detail .key-ingredients {
+    margin-top: 0.8rem;
+}
+.enhanced .care-detail {
+    visibility: hidden;
+    opacity: 0;
+    transition:
+        opacity 420ms ease,
+        transform 420ms cubic-bezier(0.22, 0.65, 0.3, 1),
+        grid-template-rows 420ms cubic-bezier(0.22, 0.65, 0.3, 1),
+        visibility 420ms;
+}
+.enhanced .is-open .care-detail {
+    visibility: visible;
+    opacity: 1;
+}
+@media (min-width: 761px) {
+    .care-steps.enhanced img {
+        grid-area: 1 / 1;
+    }
+    .care-steps.enhanced li:nth-child(even) img {
+        grid-area: 1 / 2;
+    }
+    .care-steps.enhanced .care-copy {
+        grid-area: 1 / 2;
+    }
+    .care-steps.enhanced li:nth-child(even) .care-copy {
+        grid-area: 1 / 1;
+    }
+    .enhanced .care-detail {
+        grid-area: 1 / 1;
+        align-self: stretch;
+        display: grid;
+        align-items: center;
+        padding: clamp(1rem, 2.5vw, 2.5rem);
+        background: rgb(48 34 24 / 82%);
+        color: #fff;
+        transform: translateY(0.65rem);
+    }
+    .care-steps.enhanced li:nth-child(even) .care-detail {
+        grid-area: 1 / 2;
+    }
+    .enhanced .is-open .care-detail {
+        transform: none;
+    }
+    .enhanced .care-detail :is(span, strong, .more-ingredients) {
+        color: inherit;
+    }
+    .care-steps.enhanced .care-detail :is(li, .more-ingredients) {
+        border-color: rgb(255 255 255 / 30%);
+    }
+}
+@media (min-width: 761px) and (max-width: 1200px) {
+    .care-steps.enhanced img {
+        aspect-ratio: 1;
+    }
+}
+@media (min-width: 761px) and (max-width: 960px) {
+    .care-steps.enhanced img {
+        aspect-ratio: 0.72;
+    }
+}
+@media (max-width: 760px) {
+    .enhanced .care-detail {
+        display: grid;
+        grid-template-rows: 0fr;
+        margin-top: -1.4rem;
+    }
+    .enhanced .is-open .care-detail {
+        grid-template-rows: 1fr;
+    }
+    .care-detail-inner {
+        min-height: 0;
+        overflow: hidden;
+    }
+    .care-detail-title {
+        padding-top: 0.8rem;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .enhanced .care-detail,
+    .care-toggle::after {
+        transition: none;
+    }
+}
+.pump {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    margin-top: clamp(2.75rem, 6vw, 5rem);
+    background: var(--ivory);
+}
+.pump img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.pump-copy {
+    padding: clamp(1.5rem, 4vw, 4rem);
+}
+.pump-copy h3 {
+    margin-block: 0.6rem 0.8rem;
+}
+.pump-copy h3 + p,
+.results-note {
+    color: var(--muted);
+}
+.results .label,
+.results h2 {
+    text-align: center;
+}
+.results h2 {
+    margin-block: 0.7rem clamp(1.75rem, 4vw, 3.5rem);
+}
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 20rem));
+    justify-content: center;
+    gap: clamp(0.5rem, 1.5vw, 1.25rem);
+}
+.result-photo {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px;
+}
+.result-photo > div {
+    position: relative;
+}
+.result-photo img {
+    width: 100%;
+    height: auto;
+}
+.result-photo span {
+    position: absolute;
+    top: 0.75rem;
+    left: 1rem;
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+.result-photo > div:last-child span {
+    right: 1rem;
+    left: auto;
+}
+@media (max-width: 760px) {
+    .result-photo span {
+        top: 0.25rem;
+        left: 0.35rem;
+        font-size: 0.6875rem;
+    }
+    .result-photo > div:last-child span {
+        right: 0.35rem;
+    }
+}
+.results-note {
+    list-style: none;
+    padding: 0;
+    width: fit-content;
+    margin: 1.5rem auto 0;
+    font-size: 0.8125rem;
+}
+.results-note li {
+    padding-left: 1em;
+    text-indent: -1em;
 }
 .texture-note {
     margin-top: 1.5rem;
@@ -765,6 +1040,9 @@ details p {
     text-align: right;
 }
 @media (max-width: 760px) {
+    .pump {
+        grid-template-columns: minmax(0, 1fr);
+    }
     .care-steps li {
         grid-template-columns: minmax(0, 1fr);
         gap: 1.4rem;
@@ -779,7 +1057,7 @@ details p {
         aspect-ratio: 1.8;
     }
     .ingredient {
-        font-size: clamp(3.25rem, 14vw, 4.5rem);
+        font-size: clamp(2.75rem, 12vw, 3.75rem);
         margin: 0.35rem 0 0.8rem;
     }
     .texture-note {

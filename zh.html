@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="了解 MIUAH 凯拉露润泽洗发水和护发素，为受损、难打理的头发提供日常护理。">
+  <meta name="description" content="MIUAH 凯拉露润泽系列：每天使用的洗发水与护发素，为受损发丝提供日常修护。">
   <link rel="canonical" href="https://miuah.jp/zh.html">
   <meta name="theme-color" content="#f8f5ef">
   <title>MIUAH｜每天护理，柔软而自信。</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400..700&amp;family=Noto+Serif+SC:wght@600&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
   <link rel="alternate" hreflang="ja" href="https://miuah.jp/">
   <link rel="alternate" hreflang="en" href="https://miuah.jp/en.html">
@@ -77,7 +80,7 @@
   <a class="skip" href="#main">跳至正文</a>
   <header class="header">
     <div class="header-inner shell">
-      <a class="wordmark" href="#top" aria-label="MIUAH 首页"><img src="images/logo/new_logo-web.png" alt="MIUAH" width="540" height="232"></a>
+      <a class="wordmark" href="#top" aria-label="MIUAH 首页"><img src="images/logo/new_logo-web2.png" alt="MIUAH" width="710" height="169"></a>
       <button class="menu-toggle" type="button" aria-label="主导航" aria-controls="header-menu" aria-expanded="false"></button>
       <div class="header-menu" id="header-menu">
         <nav aria-label="主导航">
@@ -96,14 +99,15 @@
   </header>
   <script src="js/header.js" defer></script>
   <script src="js/shop.js" defer></script>
+  <script src="js/formula.js" defer></script>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
   <div class="hero-inner shell">
     <div class="hero-copy">
-      <p class="label hero-label">Soft confidence, every day.</p>
+      <p class="label hero-label" lang="en">Daily Repair Shampoo &amp; Treatment</p>
       <h1 id="hero-title">每天呵护发丝，<br>绽放柔软自信。</h1>
-      <p class="hero-description">为受损、难打理的头发提供日常护理。<br>MIUAH 凯拉露润泽系列。</p>
+      <p class="hero-description">每天的洗发水与护发素，<span class="phrase">修护受损发丝。</span><br>MIUAH 凯拉露润泽系列。</p>
       <a class="button button-primary" href="#products">查看产品</a>
     </div>
     <figure class="hero-figure">
@@ -125,28 +129,66 @@
 <section class="formula section" id="formula" aria-labelledby="formula-title">
       <div class="shell">
         <p class="label" lang="en">Formula &amp; Care</p>
-        <h2 id="formula-title">日常护发，两步完成</h2>
+        <h2 id="formula-title">每次洗发，都是修护<br>每天两步</h2>
         <ol class="care-steps">
           <li data-reveal>
             <img src="images/keralune_moist/foam.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
             <div class="care-copy">
               <p class="label" lang="en">01 / Shampoo</p>
-              <p class="ingredient" lang="en">Keratin</p>
-              <h3>用泡沫清洁头发和头皮</h3>
-              <p>洗发水含源自羊毛和山羊绒的水解角蛋白，作为护发成分。轻揉起泡，清洁头发和头皮。</p>
+              <p class="ingredient" lang="en">4 Proteins</p>
+              <h3>4 种蛋白衍生成分，<br>洗发同时修护发丝</h3>
+              <button class="care-toggle" type="button" aria-controls="care-detail-0"
+                aria-expanded="true">查看成分</button>
+            </div>
+            <div class="care-detail" id="care-detail-0">
+              <div class="care-detail-inner">
+                <p class="care-detail-title">4 种蛋白衍生的头发修护成分</p>
+                <ul class="key-ingredients">
+                  <li><strong>角蛋白</strong><span>源自羊毛和山羊绒</span></li>
+                  <li><strong>羊毛角质层蛋白</strong><span>源自羊毛</span></li>
+                  <li><strong>胶原蛋白</strong><span>水解胶原蛋白</span></li>
+                  <li><strong>蚕丝</strong><span>水解蚕丝</span></li>
+                </ul>
+                <p class="more-ingredients"><strong>保湿与润肤成分</strong>香橙果提取物、透明质酸钠、神经酰胺 NG</p>
+              </div>
             </div>
           </li>
           <li data-reveal>
-            <img src="images/keralune_moist/cream.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
+            <img src="images/keralune_moist/cream.jpg" width="1254" height="1254" alt="" loading="lazy"
+              decoding="async">
             <div class="care-copy">
               <p class="label" lang="en">02 / Treatment</p>
-              <p class="ingredient" lang="en">Silk</p>
-              <h3>从发丝中段护理至发梢</h3>
-              <p>护发素含水解蚕丝和异硬脂酰水解蚕丝两种护发成分，着重护理干燥、难以梳理的发梢。</p>
+              <p class="ingredient" lang="en">Repair</p>
+              <h3>9 种修护成分与神经酰胺，<br>呵护至发梢</h3>
+              <button class="care-toggle" type="button" aria-controls="care-detail-1"
+                aria-expanded="true">查看成分</button>
+            </div>
+            <div class="care-detail" id="care-detail-1">
+              <div class="care-detail-inner">
+                <p class="care-detail-title">主要成分</p>
+                <ul class="key-ingredients">
+                  <li><strong>蚕丝衍生成分</strong><span>头发修护成分</span></li>
+                  <li><strong>豌豆蛋白衍生成分</strong><span>头发修护成分</span></li>
+                  <li><strong>大米蛋白衍生成分</strong><span>头发修护成分</span></li>
+                  <li><strong>神经酰胺 NG</strong><span>润肤成分</span></li>
+                </ul>
+                <p class="more-ingredients">
+                  <strong>其他头发修护成分</strong>棕榈酰二肽-18、赖氨酸羧甲基半胱氨酸盐、赖氨酸 HCl、海藻酸钠、乙酰丙酸、二马来酸丙二铵
+                </p>
+              </div>
             </div>
           </li>
         </ol>
         <p class="texture-note">泡沫与乳霜图片为 AI 生成的示意图。</p>
+        <div class="pump">
+          <img src="images/keralune_moist/pump-web.jpg" width="600" height="400" alt="凯拉露润泽系列的按压泵" loading="lazy"
+            decoding="async">
+          <div class="pump-copy">
+            <p class="label" lang="en">Pump</p>
+            <h3>每次按压约 2cc，<br>日常用量刚刚好。</h3>
+            <p>洗发水和护发素均采用精心挑选的按压泵，每次约 2cc。先从按压一次开始，忙碌的日子也不必为用量费心。请根据头发的长度和发量调整按压次数。</p>
+          </div>
+        </div>
         <div class="product-reference">
         <details class="product-label">
           <summary>使用方法</summary>
@@ -180,6 +222,46 @@
           </dl>
         </details>
       </div>
+      </div>
+    </section>
+
+    <section class="results section" id="results" aria-labelledby="results-title">
+      <div class="shell">
+        <p class="label">使用前・使用后</p>
+        <h2 id="results-title">减少干燥毛躁<br>发丝柔顺易梳</h2>
+        <div class="results-grid">
+          <figure>
+            <div class="result-photo">
+              <div>
+                <img src="images/before_after/hair1-before-web.jpg" width="333" height="1702" alt="使用前的背影（浅色长发）" loading="lazy" decoding="async">
+                <span aria-hidden="true">使用前</span>
+              </div>
+              <div>
+                <img src="images/before_after/hair1-after-web.jpg" width="333" height="1702" alt="使用后的背影（浅色长发）" loading="lazy" decoding="async">
+                <span aria-hidden="true">使用后</span>
+              </div>
+            </div>
+          </figure>
+          <figure>
+            <div class="result-photo">
+              <div>
+                <img src="images/before_after/hair2-before-web.jpg" width="254" height="1298" alt="使用前的背影（深色长发）" loading="lazy" decoding="async">
+                <span aria-hidden="true">使用前</span>
+              </div>
+              <div>
+                <img src="images/before_after/hair2-after-web.jpg" width="254" height="1298" alt="使用后的背影（深色长发）" loading="lazy" decoding="async">
+                <span aria-hidden="true">使用后</span>
+              </div>
+            </div>
+          </figure>
+        </div>
+        <ul class="results-note">
+          <li>※MIUAH 凯拉露润泽洗发水和护发素各使用一次。</li>
+          <li>※图片展示清洁与保湿带来的暂时效果。</li>
+          <li>※使用感受因人而异，不保证功效。</li>
+          <li>※在相同的灯光和拍摄条件下拍摄。使用前后均使用了直发夹板。</li>
+          <li>※图片由使用前与使用后的照片各取一半并排组成。</li>
+        </ul>
       </div>
     </section>
 
@@ -228,7 +310,7 @@
   <div class="section-heading">
     <p class="label">Products</p>
     <h2 id="product-title">凯拉露润泽系列</h2>
-    <p>从洗发开始护理受损发丝。洗发水与护发素搭配使用，每天两步呵护至发梢。</p>
+    <p>用每天的洗发水与护发素进行日常修护。两步呵护受损发丝，直至发梢。</p>
   </div>
   <div class="product-grid" id="shop">
     <article class="product featured-duo">
@@ -236,7 +318,7 @@
       <div class="product-info">
         <p class="label">Duo · 400mL + 400g</p>
         <h3><a class="product-title-link" href="duo-zh.html">洗发水与护发素套装</a></h3>
-        <p>洗发水和护发素各一瓶，从洗发到护理发梢，两步享受同一种香气。</p>
+        <p>洗发水和护发素各一瓶，一套开启每天的修护护理。从洗发到护理发梢，享受同一种香气。</p>
         <div class="product-stores" role="group" aria-label="套装购买渠道"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML%EF%BC%8B400G-%E5%90%841%E6%9C%AC-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221673505">Qoo10</a>
           <a href="https://www.amazon.co.jp/dp/B0HT7FKJC2">Amazon</a>
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-st-01-400/">乐天市场</a></div>
@@ -247,7 +329,7 @@
       <div class="product-info">
         <p class="label">Shampoo · 400mL</p>
         <h3>洗发水</h3>
-        <p>含角蛋白类护发成分。揉搓起泡后清洁头发和头皮。</p>
+        <p>含 4 种蛋白衍生修护成分，在每天洗发时修护发丝。</p>
         <div class="product-stores" role="group" aria-label="洗发水购买渠道"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
           <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-sh-01-400/">乐天市场</a></div>
@@ -258,7 +340,7 @@
       <div class="product-info">
         <p class="label">Treatment · 400g</p>
         <h3>护发素</h3>
-        <p>含丝蛋白衍生护发成分，适合护理干燥、梳理不顺的发梢。</p>
+        <p>含 9 种修护成分与神经酰胺，适合护理干燥、梳理不顺的发梢。</p>
         <div class="product-stores" role="group" aria-label="护发素购买渠道"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
           <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-tr-01-400/">乐天市场</a></div>
@@ -277,6 +359,7 @@
   <h2 id="faq-title">常见问题</h2>
   <div class="faq-items">
     <details><summary>这个系列适合什么样的头发？</summary><p>本系列面向受损、难打理的发质，适合发梢干燥或容易毛躁时的日常护理。</p></details>
+    <details><summary>可以每天使用吗？</summary><p>可以。本系列可作为每天使用的洗发水和护发素。请根据头发的长度和发量调整用量。</p></details>
     <details><summary>可以单独购买吗？</summary><p>400 毫升洗发水和 400 克护发素均可单独购买。 <a href="#products">查看产品列表</a></p></details>
     <details><summary>产品是什么香型，产自哪里？</summary><p>洗发水和护发素均为玫瑰果香，日本制造。</p></details>
   </div>
@@ -320,7 +403,7 @@ if ('IntersectionObserver' in window && 'animate' in Element.prototype && !motio
   <footer class="footer" id="contact" aria-labelledby="contact-title">
     <div class="footer-inner shell">
       <div class="footer-brand">
-        <a class="wordmark" href="#top" aria-label="MIUAH 首页"><img src="images/logo/new_logo-web.png" alt="MIUAH" width="540" height="232"></a>
+        <a class="wordmark" href="#top" aria-label="MIUAH 首页"><img src="images/logo/new_logo-web2.png" alt="MIUAH" width="710" height="169"></a>
         <p>运营方　TYCHE 合同会社</p>
       </div>
       <div class="footer-contact">

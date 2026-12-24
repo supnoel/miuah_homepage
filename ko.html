@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="손상으로 정돈하기 어려운 모발을 위한 데일리 헤어 케어, MIUAH 케라룬 모이스트 샴푸와 트리트먼트를 만나보세요.">
+  <meta name="description" content="매일 쓰는 샴푸와 트리트먼트로 손상 모발을 보수 케어하는 데일리 리페어 시리즈, MIUAH 케라룬 모이스트를 만나보세요.">
   <link rel="canonical" href="https://miuah.jp/ko.html">
   <meta name="theme-color" content="#f8f5ef">
   <title>MIUAH｜매일의 헤어 케어에, 부드러운 자신감을.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400..700&amp;family=Noto+Serif+KR:wght@600&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
   <link rel="alternate" hreflang="ja" href="https://miuah.jp/">
   <link rel="alternate" hreflang="en" href="https://miuah.jp/en.html">
@@ -77,7 +80,7 @@
   <a class="skip" href="#main">본문 바로가기</a>
   <header class="header">
     <div class="header-inner shell">
-      <a class="wordmark" href="#top" aria-label="MIUAH 홈"><img src="images/logo/new_logo-web.png" alt="MIUAH" width="540" height="232"></a>
+      <a class="wordmark" href="#top" aria-label="MIUAH 홈"><img src="images/logo/new_logo-web2.png" alt="MIUAH" width="710" height="169"></a>
       <button class="menu-toggle" type="button" aria-label="주 메뉴" aria-controls="header-menu" aria-expanded="false"></button>
       <div class="header-menu" id="header-menu">
         <nav aria-label="주 메뉴">
@@ -96,14 +99,15 @@
   </header>
   <script src="js/header.js" defer></script>
   <script src="js/shop.js" defer></script>
+  <script src="js/formula.js" defer></script>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
   <div class="hero-inner shell">
     <div class="hero-copy">
-      <p class="label hero-label">Soft confidence, every day.</p>
+      <p class="label hero-label" lang="en">Daily Repair Shampoo &amp; Treatment</p>
       <h1 id="hero-title">매일의 헤어 케어에,<br>부드러운 자신감을.</h1>
-      <p class="hero-description">손상으로 정돈하기 어려운 모발을 위한 데일리 케어.<br>MIUAH 케라룬 모이스트.</p>
+      <p class="hero-description">매일 쓰는 샴푸와 트리트먼트로 <span class="phrase">손상 모발을 보수 케어.</span><br>MIUAH 케라룬 모이스트.</p>
       <a class="button button-primary" href="#products">제품 보기</a>
     </div>
     <figure class="hero-figure">
@@ -125,28 +129,66 @@
 <section class="formula section" id="formula" aria-labelledby="formula-title">
       <div class="shell">
         <p class="label" lang="en">Formula &amp; Care</p>
-        <h2 id="formula-title">두 단계로 완성하는 데일리 헤어 케어</h2>
+        <h2 id="formula-title">감을 때마다 보수 케어<br>매일의 두 단계</h2>
         <ol class="care-steps">
           <li data-reveal>
             <img src="images/keralune_moist/foam.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
             <div class="care-copy">
               <p class="label" lang="en">01 / Shampoo</p>
-              <p class="ingredient" lang="en">Keratin</p>
-              <h3>거품으로 두피와 모발 씻기</h3>
-              <p>양모와 캐시미어 염소의 털에서 얻은 가수분해 케라틴을 모발 보수 성분으로 담았습니다. 샴푸 거품으로 두피와 모발을 씻어 주세요.</p>
+              <p class="ingredient" lang="en">4 Proteins</p>
+              <h3>4가지 단백질 유래 성분으로<br>씻으면서 보수 케어</h3>
+              <button class="care-toggle" type="button" aria-controls="care-detail-0"
+                aria-expanded="true">성분 보기</button>
+            </div>
+            <div class="care-detail" id="care-detail-0">
+              <div class="care-detail-inner">
+                <p class="care-detail-title">4가지 단백질 유래 모발 보수 성분</p>
+                <ul class="key-ingredients">
+                  <li><strong>케라틴</strong><span>양모·캐시미어 염소 털 유래</span></li>
+                  <li><strong>울 큐티클 단백질</strong><span>양모 유래</span></li>
+                  <li><strong>콜라겐</strong><span>가수분해 콜라겐</span></li>
+                  <li><strong>실크</strong><span>가수분해 실크</span></li>
+                </ul>
+                <p class="more-ingredients"><strong>보습·에몰리언트 성분</strong>유자 열매 추출물, 소듐하이알루로네이트, 세라마이드엔지</p>
+              </div>
             </div>
           </li>
           <li data-reveal>
-            <img src="images/keralune_moist/cream.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async">
+            <img src="images/keralune_moist/cream.jpg" width="1254" height="1254" alt="" loading="lazy"
+              decoding="async">
             <div class="care-copy">
               <p class="label" lang="en">02 / Treatment</p>
-              <p class="ingredient" lang="en">Silk</p>
-              <h3>모발 중간부터 끝까지 부드럽게</h3>
-              <p>가수분해 실크와 이소스테아로일 가수분해 실크를 모발 보수 성분으로 담았습니다. 건조하고 빗질이 어려운 모발 끝을 중심으로 관리해 주세요.</p>
+              <p class="ingredient" lang="en">Repair</p>
+              <h3>9가지 보수 성분과 세라마이드를<br>모발 끝까지</h3>
+              <button class="care-toggle" type="button" aria-controls="care-detail-1"
+                aria-expanded="true">성분 보기</button>
+            </div>
+            <div class="care-detail" id="care-detail-1">
+              <div class="care-detail-inner">
+                <p class="care-detail-title">주요 성분</p>
+                <ul class="key-ingredients">
+                  <li><strong>실크 유래 성분</strong><span>모발 보수 성분</span></li>
+                  <li><strong>완두 단백질 유래 성분</strong><span>모발 보수 성분</span></li>
+                  <li><strong>쌀 단백질 유래 성분</strong><span>모발 보수 성분</span></li>
+                  <li><strong>세라마이드엔지</strong><span>에몰리언트 성분</span></li>
+                </ul>
+                <p class="more-ingredients">
+                  <strong>그 밖의 모발 보수 성분</strong>팔미토일다이펩타이드-18, 라이신카복시메틸시스테이네이트, 라이신에이치씨엘, 소듐알지네이트, 레불리닉애씨드, 프로필렌다이암모늄다이말리에이트
+                </p>
+              </div>
             </div>
           </li>
         </ol>
         <p class="texture-note">거품과 크림은 AI로 제작한 제형 예시 이미지입니다.</p>
+        <div class="pump">
+          <img src="images/keralune_moist/pump-web.jpg" width="600" height="400" alt="케라룬 모이스트의 펌프" loading="lazy"
+            decoding="async">
+          <div class="pump-copy">
+            <p class="label" lang="en">Pump</p>
+            <h3>한 번 누르면 약 2cc.<br>매일 쓰기 딱 좋은 양.</h3>
+            <p>샴푸와 트리트먼트 모두 토출량 약 2cc에 신경 써서 고른 펌프를 사용했습니다. 한 번부터 시작하면 바쁜 날에도 양을 고민하지 않아도 됩니다. 모발의 길이와 숱에 맞춰 횟수를 조절해 주세요.</p>
+          </div>
+        </div>
         <div class="product-reference">
         <details class="product-label">
           <summary>사용법</summary>
@@ -180,6 +222,46 @@
           </dl>
         </details>
       </div>
+      </div>
+    </section>
+
+    <section class="results section" id="results" aria-labelledby="results-title">
+      <div class="shell">
+        <p class="label">사용 전·사용 후</p>
+        <h2 id="results-title">푸석함은 줄이고<br>손가락 사이로 부드럽게</h2>
+        <div class="results-grid">
+          <figure>
+            <div class="result-photo">
+              <div>
+                <img src="images/before_after/hair1-before-web.jpg" width="333" height="1702" alt="사용 전 뒷모습(밝은색 긴 머리)" loading="lazy" decoding="async">
+                <span aria-hidden="true">사용 전</span>
+              </div>
+              <div>
+                <img src="images/before_after/hair1-after-web.jpg" width="333" height="1702" alt="사용 후 뒷모습(밝은색 긴 머리)" loading="lazy" decoding="async">
+                <span aria-hidden="true">사용 후</span>
+              </div>
+            </div>
+          </figure>
+          <figure>
+            <div class="result-photo">
+              <div>
+                <img src="images/before_after/hair2-before-web.jpg" width="254" height="1298" alt="사용 전 뒷모습(어두운색 긴 머리)" loading="lazy" decoding="async">
+                <span aria-hidden="true">사용 전</span>
+              </div>
+              <div>
+                <img src="images/before_after/hair2-after-web.jpg" width="254" height="1298" alt="사용 후 뒷모습(어두운색 긴 머리)" loading="lazy" decoding="async">
+                <span aria-hidden="true">사용 후</span>
+              </div>
+            </div>
+          </figure>
+        </div>
+        <ul class="results-note">
+          <li>※MIUAH 케라룬 모이스트 샴푸와 트리트먼트를 각 1회 사용했습니다.</li>
+          <li>※세정과 보습에 의한 일시적인 마무리 이미지입니다.</li>
+          <li>※사용감에는 개인차가 있으며 효과·효능을 보증하지 않습니다.</li>
+          <li>※같은 조명과 촬영 조건에서 촬영했습니다. 사용 전후 모두 고데기를 사용했습니다.</li>
+          <li>※사용 전과 사용 후 사진을 절반씩 나란히 배치했습니다.</li>
+        </ul>
       </div>
     </section>
 
@@ -228,7 +310,7 @@
   <div class="section-heading">
     <p class="label">Products</p>
     <h2 id="product-title">케라룬 모이스트</h2>
-    <p>샴푸부터 시작하는 손상 모발 케어. 샴푸와 트리트먼트로 모발 끝까지 관리하는 매일의 2단계 루틴입니다.</p>
+    <p>매일 쓰는 샴푸와 트리트먼트로 데일리 리페어. 손상 모발을 두 단계로 모발 끝까지 보수 케어합니다.</p>
   </div>
   <div class="product-grid" id="shop">
     <article class="product featured-duo">
@@ -236,7 +318,7 @@
       <div class="product-info">
         <p class="label">Duo · 400mL + 400g</p>
         <h3><a class="product-title-link" href="duo-ko.html">샴푸 &amp; 트리트먼트 세트</a></h3>
-        <p>샴푸와 트리트먼트 각 1개. 머리를 감는 순간부터 모발 끝을 관리할 때까지 같은 향을 즐길 수 있습니다.</p>
+        <p>매일의 보수 케어를 한 번에 시작할 수 있는 각 1개 세트. 머리를 감는 순간부터 모발 끝을 관리할 때까지 같은 향을 즐길 수 있습니다.</p>
         <div class="product-stores" role="group" aria-label="세트 구매처"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML%EF%BC%8B400G-%E5%90%841%E6%9C%AC-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221673505">Qoo10</a>
           <a href="https://www.amazon.co.jp/dp/B0HT7FKJC2">Amazon</a>
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-st-01-400/">라쿠텐</a></div>
@@ -247,7 +329,7 @@
       <div class="product-info">
         <p class="label">Shampoo · 400mL</p>
         <h3>샴푸</h3>
-        <p>케라틴 계열의 모발 보수 성분을 함유했습니다. 거품을 내어 모발과 두피를 씻어 주세요.</p>
+        <p>4가지 단백질 유래 보수 성분을 담았습니다. 매일 머리를 감으면서 보수 케어하세요.</p>
         <div class="product-stores" role="group" aria-label="샴푸 구매처"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400ML-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221704895">Qoo10</a>
           <a href="https://www.amazon.co.jp/dp/B0HT8RP5P4">Amazon</a>
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-sh-01-400/">라쿠텐</a></div>
@@ -258,7 +340,7 @@
       <div class="product-info">
         <p class="label">Treatment · 400g</p>
         <h3>트리트먼트</h3>
-        <p>실크 유래 모발 보수 성분을 함유했습니다. 건조하고 빗질이 어려운 모발 끝을 관리해 주세요.</p>
+        <p>9가지 보수 성분과 세라마이드를 담았습니다. 푸석하고 빗질이 어려운 모발 끝을 관리해 주세요.</p>
         <div class="product-stores" role="group" aria-label="트리트먼트 구매처"><a href="https://www.qoo10.jp/item/MIUAH-%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B1%E3%82%A2-%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%88-%E3%82%B1%E3%83%A9%E3%83%AB%E3%83%BC%E3%83%B3-%E3%83%A2%E3%82%A4%E3%82%B9%E3%83%88-400G-%E6%97%A5%E6%9C%AC%E8%A3%BD/1221705625">Qoo10</a>
           <a href="https://www.amazon.co.jp/dp/B0HT94J7BZ">Amazon</a>
           <a href="https://item.rakuten.co.jp/neocosme/miu-km-tr-01-400/">라쿠텐</a></div>
@@ -277,6 +359,7 @@
   <h2 id="faq-title">자주 묻는 질문</h2>
   <div class="faq-items">
     <details><summary>어떤 모발을 위한 제품인가요?</summary><p>손상으로 정돈하기 어렵거나 모발 끝이 건조하고 부스스한 분을 위한 데일리 케어 제품입니다.</p></details>
+    <details><summary>매일 사용할 수 있나요?</summary><p>네. 매일 쓰는 샴푸와 트리트먼트로 사용할 수 있습니다. 사용량은 모발의 길이와 숱에 맞춰 조절해 주세요.</p></details>
     <details><summary>단품으로도 구입할 수 있나요?</summary><p>샴푸(400mL)와 트리트먼트(400g)는 각각 구입할 수 있습니다. <a href="#products">제품 목록 보기</a></p></details>
     <details><summary>향과 제조국을 알려 주세요.</summary><p>샴푸와 트리트먼트 모두 로즈 프루티 향이며 일본에서 제조했습니다.</p></details>
   </div>
@@ -320,7 +403,7 @@ if ('IntersectionObserver' in window && 'animate' in Element.prototype && !motio
   <footer class="footer" id="contact" aria-labelledby="contact-title">
     <div class="footer-inner shell">
       <div class="footer-brand">
-        <a class="wordmark" href="#top" aria-label="MIUAH 홈"><img src="images/logo/new_logo-web.png" alt="MIUAH" width="540" height="232"></a>
+        <a class="wordmark" href="#top" aria-label="MIUAH 홈"><img src="images/logo/new_logo-web2.png" alt="MIUAH" width="710" height="169"></a>
         <p>운영　TYCHE 합동회사</p>
       </div>
       <div class="footer-contact">

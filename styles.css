@@ -540,20 +540,6 @@ h3 {
     color: var(--muted);
     max-width: 29rem;
 }
-.product-buy {
-    border: 0;
-    cursor: pointer;
-    font: 600 0.95rem var(--sans);
-}
-.product:not(.featured-duo) .product-buy {
-    min-width: 0;
-    min-height: 44px;
-    padding: 0;
-    background: transparent;
-    color: var(--ink);
-    text-decoration: underline;
-    text-underline-offset: 0.35rem;
-}
 .featured-duo {
     grid-column: 1 / -1;
     grid-template-columns: 50% minmax(0, 1fr);
@@ -732,6 +718,101 @@ details p {
 .product-stores a:hover {
     border-color: var(--ink);
     background: var(--butter);
+}
+.buy {
+    display: grid;
+    width: min(100%, 24rem);
+    min-height: var(--button-height);
+    border: 1px solid var(--ink);
+    border-radius: var(--button-radius);
+    overflow: hidden;
+}
+.featured-duo .buy {
+    background: var(--ink);
+}
+.buy > * {
+    grid-area: 1 / 1;
+}
+.buy-toggle {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    font: 700 1rem var(--sans);
+    cursor: pointer;
+}
+.featured-duo .buy-toggle {
+    color: var(--ivory);
+}
+.buy-toggle:focus-visible,
+.buy .product-stores a:focus-visible {
+    outline-offset: -5px;
+    outline-color: currentColor;
+}
+.buy .product-stores {
+    align-self: stretch;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    background: var(--ink);
+    color: var(--ivory);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+.featured-duo .buy .product-stores {
+    background: var(--ivory);
+    color: var(--ink);
+}
+.buy .product-stores a {
+    justify-content: center;
+    min-height: 100%;
+    padding: 0;
+    border: 0;
+    font-size: clamp(0.75rem, 1.1vw, 0.9375rem);
+    white-space: nowrap;
+}
+.buy .product-stores a + a {
+    border-left: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+}
+.buy .product-stores a:hover {
+    background: var(--butter);
+    color: var(--ink);
+}
+.buy.is-open .buy-toggle {
+    opacity: 0;
+    visibility: hidden;
+}
+.buy.is-open .product-stores {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+@media (max-width: 760px) {
+    .featured-duo .buy {
+        margin-inline: auto;
+    }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .buy .product-stores,
+    .buy.is-open .buy-toggle {
+        transition:
+            opacity 240ms ease,
+            visibility 240ms;
+    }
+    /* Whatever is appearing becomes visible at once so it can take focus. */
+    .buy-toggle {
+        transition: opacity 240ms ease;
+    }
+    /* A quick click on the toggle must not land on the store that replaces it. */
+    .buy.is-open .product-stores {
+        transition:
+            opacity 240ms ease,
+            visibility 0s,
+            pointer-events 0s 240ms allow-discrete;
+    }
 }
 
 .formula {
@@ -1288,28 +1369,6 @@ details p {
         transition: none;
     }
 }
-.shop {
-    margin-top: clamp(2rem, 4vw, 4rem);
-    padding-top: 2rem;
-    border-top: 1px solid var(--line);
-}
-.shop .section-heading {
-    margin-bottom: 1rem;
-}
-.shop .shop-notes {
-    font-size: 0.875rem;
-}
-.shop .retailers {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.5rem;
-    margin-top: 0.75rem;
-}
-.shop .retailers a {
-    justify-content: center;
-    padding-inline: 0.2rem;
-    font-size: 0.9rem;
-    min-height: 50px;
-}
 .shop-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1339,96 +1398,9 @@ details p {
     color: var(--muted);
     margin-top: 1rem;
 }
-body:has(.shop-dialog[open]) {
-    overflow: hidden;
-}
-.shop-dialog {
-    width: min(32rem, 100%);
-    max-width: 100%;
-    max-height: 90dvh;
-    padding: 2rem;
-    border: 0;
-    background: var(--ivory);
-    color: var(--ink);
-    overscroll-behavior: contain;
-}
-.shop-dialog::backdrop {
-    background: rgb(28 25 20 / 46%);
-}
-.shop-dialog h2 {
-    font-size: 1.65rem;
-    margin: 0 3rem 1.25rem 0;
-}
-.close-shop {
-    position: absolute;
-    top: 1rem;
-    right: 1rem;
-    width: 44px;
-    height: 44px;
-    border: 0;
-    background: transparent;
-    color: inherit;
-    cursor: pointer;
-    font-size: 1.8rem;
-}
-.shop-picker label {
-    display: grid;
-    gap: 0.35rem;
-    font-size: 0.9rem;
-    font-weight: 600;
-}
-.shop-picker select {
-    width: 100%;
-    min-width: 0;
-    min-height: 50px;
-    padding-inline: 0.6rem;
-    background: white;
-    color: inherit;
-    border: 1px solid var(--muted);
-    font: 1rem var(--sans);
-    cursor: pointer;
-}
-.selection {
-    display: flex;
-    gap: 1rem;
-    align-items: center;
-    margin-block: 1rem;
-}
-.selection img {
-    width: 64px;
-    height: 74px;
-    object-fit: contain;
-}
-.retailers {
-    display: grid;
-    gap: 0.5rem;
-}
-.retailers a {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    min-height: 54px;
-    padding-inline: 1rem;
-    border: 1px solid var(--line);
-    text-decoration: none;
-    font-weight: 600;
-}
-.retailers a:hover {
-    background: var(--butter);
-}
-.shop-dialog > p,
-.shop-dialog .shop-notes {
-    font-size: 0.85rem;
-    margin-top: 0.8rem;
-    color: var(--muted);
-}
-@media (min-width: 761px) {
-    .shop .shop-picker {
-        display: grid;
-        grid-template-columns: minmax(18rem, 2fr) 3fr;
-        gap: 1.5rem;
-        align-items: end;
-    }
+.product-notes {
+    margin-top: clamp(1.5rem, 3vw, 2.5rem);
+    font-size: 0.8125rem;
 }
 @media (min-width: 961px) and (max-width: 1120px) {
     .header nav {
@@ -1440,24 +1412,6 @@ body:has(.shop-dialog[open]) {
     }
     .header-buy {
         padding-inline: 1rem;
-    }
-}
-@media (max-width: 760px) {
-    .shop-dialog {
-        margin: auto auto 0;
-        width: 100%;
-        padding: 1.5rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom));
-        border-radius: 1rem 1rem 0 0;
-    }
-}
-@media (prefers-reduced-motion: no-preference) and (max-width: 760px) {
-    .shop-dialog[open] {
-        animation: sheet-in 0.24s ease-out;
-    }
-    @keyframes sheet-in {
-        from {
-            transform: translateY(100%);
-        }
     }
 }
 .duo {

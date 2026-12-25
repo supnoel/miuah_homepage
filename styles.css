@@ -493,6 +493,7 @@ h3 {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(1.5rem, 3vw, 3rem);
+    margin-top: clamp(2rem, 4vw, 3.5rem);
 }
 .product {
     display: grid;
@@ -527,6 +528,12 @@ h3 {
     letter-spacing: 0.08em;
     text-transform: none;
 }
+
+.products .section-heading {
+    text-align: center;
+    margin: 0 auto;
+}
+
 .products:lang(ko) {
     word-break: keep-all;
     overflow-wrap: anywhere;
